@@ -207,16 +207,16 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                         <div class="">
 
                             <input type="checkbox" id="statusall" onclick="changeLocStatus('전체')" <?=($stx2 == "전체")?"checked":""?> value="">
-                            <label for="statusall"  onclick="changeLocStatus('전체')">신청일 기준</label>
+                            <label for="statusall"  onclick="changeLocStatus('전체')">전체</label>
 
                             <input type="checkbox" id="wait"  onclick="changeLocStatus('대기중')" <?=($stx2 == '대기중')?"checked":""?> value="normal">
                             <label for="wait" onclick="changeLocStatus('대기중')">대기</label>
 
-                            <input type="checkbox" id="wait"  onclick="changeLocStatus('처리완료')" <?=($stx2 == '처리완료')?"checked":""?> value="normal">
-                            <label for="wait" onclick="changeLocStatus('처리완료')">완료</label>
+                            <input type="checkbox" id="compdepo"  onclick="changeLocStatus('처리완료')" <?=($stx2 == '처리완료')?"checked":""?> value="normal">
+                            <label for="compdepo" onclick="changeLocStatus('처리완료')">완료</label>
 
-                            <input type="checkbox" id="wait"  onclick="changeLocStatus('취소')" <?=($stx2 == '취소')?"checked":""?> value="normal">
-                            <label for="wait" onclick="changeLocStatus('취소')">취소</label>
+                            <input type="checkbox" id="cancel"  onclick="changeLocStatus('취소')" <?=($stx2 == '취소')?"checked":""?> value="normal">
+                            <label for="cancel" onclick="changeLocStatus('취소')">취소</label>
 
                         </div>
 					</div>
