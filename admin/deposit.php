@@ -129,7 +129,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 					</div>
 					<input placeholder="총판/가맹점 아이디 검색" class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" id="recom_stx" onchange="changeLocRecommend()" value="<?=($sfl == "recommend" && $stx)?$stx:""?>" style="width: 200px;">
 
-					<input placeholder="아이디를 입력해주세요." class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" id="stx" value="<?=($sfl != "recommend" && $stx)?$stx:""?>" style="width: 210px;">
+					<input placeholder="아이디를 입력해주세요." class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" id="stx" onchange="changeLocSearch()" value="<?=($sfl != "recommend" && $stx)?$stx:""?>" style="width: 210px;">
 				</div>
 				<div class="row">
 					<div class="part">
