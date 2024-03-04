@@ -8,6 +8,11 @@ if(!$id) $id = "pragmatic_slot";
         width: 400px !important;
         height: 170px !important;
     }
+    .slot-select-container .select-container .select-box .select-item img {
+        width: 400px;
+        border-radius: 15px;
+        filter: none;
+    }
 </style>
     <link href="/css/can.css" rel="stylesheet">
     <script src="/js/can.js"></script>
