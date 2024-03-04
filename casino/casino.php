@@ -17,43 +17,54 @@ if(!$id) $id = "pragmatic_slot";
             </div>
         </div>
     </div>
+
     <div id="theme_banner_outer">
         <div id="theme_banner_check" style="visibility: visible;">
             <div class="swiper-container caSwiper">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner1.png">
+                            <img src="/img/game/casino/main_banner1.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner2.png">
+                            <img src="/img/game/casino/main_banner2.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner3.png">
+                            <img src="/img/game/casino/main_banner3.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner4.png">
+                            <img src="/img/game/casino/main_banner4.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner5.png">
+                            <img src="/img/game/casino/main_banner5.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner6.png">
+                            <img src="/img/game/casino/main_banner6.png">
                         </a>
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/slot/main_banner7.png">
+                            <img src="/img/game/casino/main_banner7.png">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a class="bannerLink" href="javascript:;">
+                            <img src="/img/game/casino/main_banner8.png">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a class="bannerLink" href="javascript:;">
+                            <img src="/img/game/casino/main_banner9.png">
                         </a>
                     </div>
                 </div>
@@ -346,9 +357,6 @@ if(!$id) $id = "pragmatic_slot";
                                     아바타UX
                                 </p>
                             </div>
-                        </div>
-                        <div class="more-btn">
-                            + 게임사 더보기 +
                         </div>
                     </div>
                 </div>
