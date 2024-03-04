@@ -16,7 +16,7 @@ if ($stx) {
 
 if (!$sst) {
     $sst = "신청일";
-    $sod = "asc";
+    $sod = "DESC";
 }
 $sql_order = " order by {$sst} {$sod} ";
 
@@ -40,7 +40,6 @@ $sql = " select *
             {$sql_order}
             limit {$from_record}, {$rows} ";
 $result = sql_query($sql);
-echo $sql;
 $date = date("Y-m-d",time());
 $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%'");
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료'");
