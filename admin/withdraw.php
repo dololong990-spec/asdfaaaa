@@ -257,188 +257,202 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                 <div class="summary_item cancel">
                     [취소 : <?=number_format($cancel['cnt'])?>건 (<?=number_format($cancel['amt'])?>원)]
                 </div>
-                <div class="summary_item cancel">
-                    [환수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
+            </div>
+            <div class="ant-table-wrapper css-1x5bhkn">
+                <div class="ant-spin-nested-loading css-1x5bhkn">
+                    <div class="ant-spin-container">
+                        <div class="ant-table ant-table-small ant-table-empty ant-table-ping-right ant-table-layout-fixed ant-table-scroll-horizontal">
+                            <div class="ant-table-container">
+                                <div class="ant-table-content" style="overflow: auto hidden;">
+                                    <table style="width: auto; min-width: 100%; table-layout: fixed;">
+                                        <colgroup><col class="ant-table-selection-col"><col style="width: 80px;"><col style="width: 110px;"><col style="width: 70px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 40px;"><col style="width: 40px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 100px;"><col style="width: 95px;"><col style="width: 95px;"><col style="width: 80px;"><col style="width: 95px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 70px;"></colgroup>
+                                        <thead class="ant-table-thead">
+                                        <tr>
+                                            <th class="ant-table-cell ant-table-selection-column" scope="col" rowspan="2">
+                                                <div class="ant-table-selection">
+                                                    <label class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled css-1x5bhkn"><span class="ant-checkbox ant-wave-target css-1x5bhkn ant-checkbox-disabled"><input aria-label="Select all" class="ant-checkbox-input" disabled="" type="checkbox"><span class="ant-checkbox-inner"></span></span></label>
+                                                </div>
+                                            </th>
+                                            <th class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="No" scope="col" rowspan="2" style="text-align: center;">
+                                                No
+                                            </th>
+                                            <th class="ant-table-cell user_id ant-table-cell-ellipsis" title="아이디" scope="col" rowspan="2" style="text-align: center;">
+                                                아이디
+                                            </th>
+                                            <th class="ant-table-cell user_category ant-table-cell-ellipsis" title="등급" scope="col" rowspan="2" style="text-align: center;">
+                                                등급
+                                            </th>
+                                            <th class="ant-table-cell user_level ant-table-cell-ellipsis" title="레벨" scope="col" rowspan="2" style="text-align: center;">
+                                                레벨
+                                            </th>
+                                            <th class="ant-table-cell charge_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
+                                                기준일<br>
+                                                충전
+                                            </th>
+                                            <th class="ant-table-cell exchange_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
+                                                기준일<br>
+                                                환전
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="마지막 충전 대비 롤링%" scope="colgroup" colspan="7" style="text-align: center;">
+                                                마지막 충전 대비 롤링%
+                                            </th>
+                                            <th class="ant-table-cell profit_amount ant-table-cell-ellipsis" title="수익" scope="col" rowspan="2" style="text-align: center;">
+                                                수익
+                                            </th>
+                                            <th class="ant-table-cell after_amount ant-table-cell-ellipsis" title="출금후" scope="col" rowspan="2" style="text-align: center;">
+                                                출금후
+                                            </th>
+                                            <th class="ant-table-cell before_amount ant-table-cell-ellipsis" title="출금전" scope="col" rowspan="2" style="text-align: center;">
+                                                출금전
+                                            </th>
+                                            <th class="ant-table-cell current_bet_amount ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
+                                                신청시점<br>
+                                                진행중<br>
+                                                베팅금
+                                            </th>
+                                            <th class="ant-table-cell account_bank ant-table-cell-ellipsis" title="은행명" scope="col" rowspan="2" style="text-align: center;">
+                                                은행명
+                                            </th>
+                                            <th class="ant-table-cell account_number ant-table-cell-ellipsis" title="계좌번호" scope="col" rowspan="2" style="text-align: center;">
+                                                계좌번호
+                                            </th>
+                                            <th class="ant-table-cell amount ant-table-cell-ellipsis" title="출금액" scope="col" rowspan="2" style="text-align: center;">
+                                                출금액
+                                            </th>
+                                            <th class="ant-table-cell account_owner ant-table-cell-ellipsis" title="예금주" scope="col" rowspan="2" style="text-align: center;">
+                                                예금주
+                                            </th>
+                                            <th class="ant-table-cell ip ant-table-cell-ellipsis" title="IP" scope="col" rowspan="2" style="text-align: center;">
+                                                IP
+                                            </th>
+                                            <th class="ant-table-cell request_date ant-table-cell-ellipsis" title="신청일시" scope="col" rowspan="2" style="text-align: center;">
+                                                신청일시
+                                            </th>
+                                            <th class="ant-table-cell result_date ant-table-cell-ellipsis" title="처리일시" scope="col" rowspan="2" style="text-align: center;">
+                                                처리일시
+                                            </th>
+                                            <th class="ant-table-cell money_status ant-table-cell-ellipsis" title="상태" scope="col" rowspan="2" style="text-align: center;">
+                                                상태
+                                            </th>
+                                            <th class="ant-table-cell message ant-table-cell-ellipsis" title="쪽지" scope="col" rowspan="2" style="text-align: center;">
+                                                쪽지
+                                            </th>
+                                        </tr>
+                                        <tr>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="적합 여부" scope="col" style="text-align: center;">
+                                                적합 여부
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="전체" scope="col" style="text-align: center;">
+                                                전체
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
+                                                스포츠<br>
+                                                (단폴)
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
+                                                스포츠<br>
+                                                (다폴)
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
+                                                미니<br>
+                                                게임
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="카지노" scope="col" style="text-align: center;">
+                                                카지노
+                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="슬롯" scope="col" style="text-align: center;">
+                                                슬롯
+                                            </th>
+                                        </tr>
+                                        </thead>
+                                        <tbody class="ant-table-tbody">
+                                        <tr class="ant-table-row ant-table-row-level-0 bg_blue" data-row-key="9911">
+                                            <td class="ant-table-cell ant-table-selection-column"><label class="ant-checkbox-wrapper css-1x5bhkn"><span class="ant-checkbox ant-wave-target css-1x5bhkn"><input class="ant-checkbox-input" type="checkbox"><span class="ant-checkbox-inner"></span></span></label></td>
+                                            <td class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="9911" style="text-align: center;">9911</td>
+                                            <td class="ant-table-cell user_id ant-table-cell-ellipsis" style="text-align: center;"><span title="zkfk1(카라1)" class="modal_member_trigger" style="cursor: pointer;">zkfk1(카라1)</span></td>
+                                            <td class="ant-table-cell user_category ant-table-cell-ellipsis" title="대기" style="text-align: center;"><span class="color_gray">대기</span></td>
+                                            <td class="ant-table-cell user_level ant-table-cell-ellipsis" title="1" style="text-align: center;">1</td>
+                                            <td class="ant-table-cell charge_count ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="color_red">[0]</div>
+                                                <div>0</div>
+                                            </td>
+                                            <td class="ant-table-cell exchange_count ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="color_red">[4]</div>
+                                                <div>150,000</div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="is_bonus_row">
+                                                    <span class="ant-tag ant-tag-blue tag_in_row css-1x5bhkn">
+                                                        <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="icon_info blue" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"></path>
+                                                        </svg>
+                                                        적합
+                                                    </span>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;"><span class="color_dark_blue">1.5%</span></td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="bonus_rate_wrap">
+                                                    <div class="color_dark_blue">1%</div>
+                                                    <div class="target_bonus_rate"><span class="ant-tag ant-tag-geekblue-inverse css-1x5bhkn" style="margin: 0px; width: 100%; text-align: center;">0%</span></div>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="bonus_rate_wrap">
+                                                    <div class="color_dark_blue">0%</div>
+                                                    <div class="target_bonus_rate"><span class="ant-tag ant-tag-geekblue-inverse css-1x5bhkn" style="margin: 0px; width: 100%; text-align: center;">0%</span></div>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="bonus_rate_wrap">
+                                                    <div class="color_dark_blue">0.5%</div>
+                                                    <div class="target_bonus_rate"><span class="ant-tag ant-tag-geekblue-inverse css-1x5bhkn" style="margin: 0px; width: 100%; text-align: center;">0%</span></div>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="bonus_rate_wrap">
+                                                    <div class="color_dark_blue">0%</div>
+                                                    <div class="target_bonus_rate"><span class="ant-tag ant-tag-geekblue-inverse css-1x5bhkn" style="margin: 0px; width: 100%; text-align: center;">0%</span></div>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="bonus_rate_wrap">
+                                                    <div class="color_dark_blue">0%</div>
+                                                    <div class="target_bonus_rate"><span class="ant-tag ant-tag-geekblue-inverse css-1x5bhkn" style="margin: 0px; width: 100%; text-align: center;">0%</span></div>
+                                                </div>
+                                            </td>
+                                            <td class="ant-table-cell profit_amount ant-table-cell-ellipsis" title="880,000" style="text-align: center;"><span class="color_blue">880,000</span></td>
+                                            <td class="ant-table-cell after_amount ant-table-cell-ellipsis" title="1,019,910" style="text-align: center;"><span class="color_blue">1,019,910</span></td>
+                                            <td class="ant-table-cell before_amount ant-table-cell-ellipsis" title="1,029,910" style="text-align: center;"><span class="color_blue">1,029,910</span></td>
+                                            <td class="ant-table-cell current_bet_amount ant-table-cell-ellipsis" title="0" style="text-align: center;">0</td>
+                                            <td class="ant-table-cell account_bank ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div>SC제일</div>
+                                                <div>333344445555</div>
+                                            </td>
+                                            <td class="ant-table-cell amount ant-table-cell-ellipsis" title="-10,000" style="text-align: center;"><span class="color_red">-10,000</span></td>
+                                            <td class="ant-table-cell account_owner ant-table-cell-ellipsis" title="카라" style="text-align: center;">카라</td>
+                                            <td class="ant-table-cell ip ant-table-cell-ellipsis" title="183.109.127.35" style="text-align: center;"><span class="color_blue">183.109.127.35</span></td>
+                                            <td class="ant-table-cell request_date ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div>2024-03-04</div>
+                                                <div>15:10:58</div>
+                                            </td>
+                                            <td class="ant-table-cell result_date ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div>2024-03-04</div>
+                                                <div>15:11:04</div>
+                                            </td>
+                                            <td class="ant-table-cell money_status ant-table-cell-ellipsis" style="text-align: center;">
+                                                <div class="btn_group"><span>확정</span><button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" style="border-radius: 4px;"><span>숨기기</span></button></div>
+                                            </td>
+                                            <td class="ant-table-cell message ant-table-cell-ellipsis" style="text-align: center;"><button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_note" style="cursor: pointer;"><span>쪽지</span></button></td>
+                                        </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-			<div class="ant-table-wrapper css-1x5bhkn">
-				<div class="ant-spin-nested-loading css-1x5bhkn">
-					<div class="ant-spin-container">
-						<div class="ant-table ant-table-small ant-table-layout-fixed ant-table-scroll-horizontal">
-							<div class="ant-table-container">
-								<div class="ant-table-content" style="overflow: auto hidden;">
-									<table style="width: auto; min-width: 100%; table-layout: fixed;">
-									<colgroup><col style="width: 80px;"><col style="width: 110px;"><col style="width: 110px;"><col style="width: 70px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 100px;"><col style="width: 110px;"><col style="width: 100px;"><col style="width: 80px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 70px;"></colgroup>
-									<thead class="ant-table-thead">
-									<tr>
-										<th class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="No" scope="col" style="text-align: center;">
-											No
-										</th>
-										<th class="ant-table-cell user_id ant-table-cell-ellipsis" title="아이디" scope="col" style="text-align: center;">
-											아이디
-										</th>
-										<th class="ant-table-cell user_nickname ant-table-cell-ellipsis" title="닉네임" scope="col" style="text-align: center;">
-											닉네임
-										</th>
-										<th class="ant-table-cell user_category ant-table-cell-ellipsis" title="등급" scope="col" style="text-align: center;">
-											등급
-										</th>
-										<th class="ant-table-cell user_level ant-table-cell-ellipsis" title="레벨" scope="col" style="text-align: center;">
-											레벨
-										</th>
-										<th class="ant-table-cell charge_count ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-											기준일<br>
-											충전
-										</th>
-										<th class="ant-table-cell exchange_count ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-											기준일<br>
-											환전
-										</th>
-										<th class="ant-table-cell account_owner ant-table-cell-ellipsis" title="가입입금자명" scope="col" style="text-align: center;">
-											가입입금자명
-										</th>
-										<th class="ant-table-cell personal_account ant-table-cell-ellipsis" title="전용계좌" scope="col" style="text-align: center;">
-											계좌
-										</th>
-										<th class="ant-table-cell charge_bonus_info ant-table-cell-ellipsis" title="충전보너스 유형" scope="col" style="text-align: center;">
-											충전보너스 유형
-										</th>
-										<th class="ant-table-cell expect_point ant-table-cell-ellipsis" title="포인트 지급" scope="col" style="text-align: center;">
-											포인트 지급
-										</th>
-										<th class="ant-table-cell amount ant-table-cell-ellipsis" title="충전금액" scope="col" style="text-align: center;">
-											충전금액
-										</th>
-										<th class="ant-table-cell ip ant-table-cell-ellipsis" title="IP" scope="col" style="text-align: center;">
-											IP
-										</th>
-										<th class="ant-table-cell request_date ant-table-cell-ellipsis" title="신청일" scope="col" style="text-align: center;">
-											신청일
-										</th>
-										<th class="ant-table-cell result_date ant-table-cell-ellipsis" title="처리일" scope="col" style="text-align: center;">
-											처리일
-										</th>
-										<th class="ant-table-cell money_status ant-table-cell-ellipsis" title="상태" scope="col" style="text-align: center;">
-											상태
-										</th>
-										<th class="ant-table-cell ant-table-cell-ellipsis" title="메세지" scope="col" style="text-align: center;">
-											메세지
-										</th>
-									</tr>
-									</thead>
-									<tbody class="ant-table-tbody">
-										<?php 
-                                    while($row = sql_fetch_array($result)){
-										$mb = get_member($row['아이디']);
-										?>
-									<tr class="ant-table-row ant-table-row-level-0 bg_red" data-row-key="<?=$row['idx']?>">
-										<td class="ant-table-cell money_history_no ant-table-cell-ellipsis ant-table-cell-row-hover" title="<?=$row['idx']?>" style="text-align: center;">
-										<?=$row['idx']?>
-										</td>
-										<td class="ant-table-cell user_id ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<span title="<?=$mb['mb_id']?>" class="modal_member_trigger" style="cursor: pointer;"><?=$mb['mb_id']?></span>
-										</td>
-										<td class="ant-table-cell user_nickname ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<span title="<?=$mb['mb_name']?>" class="modal_member_trigger" style="cursor: pointer;"><?=$mb['mb_name']?></span>
-										</td>
-										<td class="ant-table-cell user_category ant-table-cell-ellipsis ant-table-cell-row-hover" title="<?=$row['상태']?>" style="text-align: center;">
-											<span class="color_gray"><?=$row['상태']?></span>
-										</td>
-										<td class="ant-table-cell user_level ant-table-cell-ellipsis ant-table-cell-row-hover" title="1" style="text-align: center;">
-                                            <?=$mb['mb_level_2']?>
-										</td>
-										<td class="ant-table-cell charge_count ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<div class="color_red">
-                                                <?php
-                                                $userDep = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 아이디 = '{$member['mb_id']}' AND 상태 = '처리완료'");
-                                                ?>
-												[<?=number_format($userDep['cnt'])?>]
-											</div>
-											<div>
-                                                <?=number_format($userDep['amt'])?>
-											</div>
-										</td>
-										<td class="ant-table-cell exchange_count ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-                                            <div class="color_red">
-                                                <?php
-                                                $userWith = sql_fetch("SELECT SUM(출금액) as amt, count(*) as cnt FROM 출금 WHERE 신청일 LIKE '{$date}%' AND 아이디 = '{$member['mb_id']}' AND 상태 = '처리완료'");
-                                                ?>
-                                                [<?=number_format($userWith['cnt'])?>]
-                                            </div>
-                                            <div>
-                                                <?=number_format($userWith['amt'])?>
-                                            </div>
-										</td>
-										<td class="ant-table-cell account_owner ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
-                                            <?=$mb['mb_name']?>
-										</td>
-										<td class="ant-table-cell personal_account ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
-                                            <?=$mb['mb_2']?>-<?=$mb['mb_3']?>
-										</td>
-										<td class="ant-table-cell charge_bonus_info ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
-                                            <?=$row['충전보너스유형']?>
-										</td>
-										<td class="ant-table-cell expect_point ant-table-cell-ellipsis ant-table-cell-row-hover" title="-" style="text-align: center;">
-											<?=number_format($row['포인트지급'])?>
-										</td>
-										<td class="ant-table-cell amount ant-table-cell-ellipsis ant-table-cell-row-hover" title="10,000" style="text-align: center;">
-											<span class="color_blue"><?=number_format($row['충전금액'])?></span>
-										</td>
-										<td class="ant-table-cell ip ant-table-cell-ellipsis ant-table-cell-row-hover" title="183.109.127.35" style="text-align: center;">
-											<?=$row['IP']?>
-										</td>
-										<td class="ant-table-cell request_date ant-table-cell-ellipsis ant-table-cell-row-hover" title="2024-02-26 13:21:45 " style="text-align: center;">
-                                            <?=$row['신청일']?>
-										</td>
-										<td class="ant-table-cell result_date ant-table-cell-ellipsis ant-table-cell-row-hover" title="2024-02-26 13:21:55 " style="text-align: center;">
-                                            <?=$row['처리일']?>
-										</td>
-										<td class="ant-table-cell money_status ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-                                            <?php
-                                            if($row['상태'] == "대기중"){?>
-                                                <div class="btn_group">
-                                                    <button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="acceptReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>승인</span></button>
-                                                    <button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="cancelReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>취소</span></button>
-                                                </div>
-                                                <?php
-                                            } else if($row['상태'] == "처리완료"){?>
-
-                                                <div class="btn_group">
-                                                    처리완료<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="returnReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>환수</span></button>
-                                                </div>
-                                                <?php
-                                            } else if($row['상태'] == "취소"){?>
-                                                <div class="btn_group">
-                                                    취소<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="hideReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>숨기기</span></button>
-                                                </div>
-                                            <?php
-                                            } else {?>
-                                                <div class="btn_group">
-                                                    환수<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="hideReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>숨기기</span></button>
-                                                </div>
-                                                <?php
-                                            }
-                                            ?>
-
-										</td>
-										<td class="ant-table-cell ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_note" style="cursor: pointer;"><span>쪽지</span></button>
-										</td>
-									</tr>
-									<?php } ?>
-									</tbody>
-									</table>
-								</div>
-							</div>
-						</div>
-						<ul class="ant-pagination ant-pagination-mini ant-table-pagination ant-table-pagination-center css-1x5bhkn">
-							<li title="이전 페이지" class="ant-pagination-prev ant-pagination-disabled" aria-disabled="true"><button class="ant-pagination-item-link" type="button" tabindex="-1" disabled=""><span role="img" aria-label="left" class="anticon anticon-left"><svg viewbox="64 64 896 896" focusable="false" data-icon="left" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"></path></svg></span></button></li>
-							<li title="1" class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active" tabindex="0"><a rel="nofollow">1</a></li>
-							<li title="다음 페이지" class="ant-pagination-next ant-pagination-disabled" aria-disabled="true"><button class="ant-pagination-item-link" type="button" tabindex="-1" disabled=""><span role="img" aria-label="right" class="anticon anticon-right"><svg viewbox="64 64 896 896" focusable="false" data-icon="right" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"></path></svg></span></button></li>
-						</ul>
-					</div>
-				</div>
-			</div>
 		</div>
 	</div>
 </div>
