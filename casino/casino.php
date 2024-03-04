@@ -373,7 +373,7 @@ if(!$id) $id = "pragmatic_slot";
             </div>
         </div>
         <script>
-            function accessGames(src,code){
+            function accessGame (src,code){
                 console.log("/slot/gameOpen/"+src+"/"+code);
                 $.ajax({
                     type: "post",
