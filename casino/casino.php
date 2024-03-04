@@ -5,12 +5,13 @@ if(!$id) $id = "pragmatic_slot";
 ?>
 <style>
     .slot-select-container .select-container .select-box .select-item {
-        width: 400px !important;
-        height: 170px !important;
+        width: 220px !important;
+        height: 100px !important;
     }
     .slot-select-container .select-container .select-box .select-item img {
-        width: 400px !important;
-        border-radius: 15px !important;;
+        width: 220px !important;
+        height: 100px !important;
+        border-radius: 15px !important;
         filter: none !important;
         border: 2px solid #ccc;
     }
@@ -103,16 +104,6 @@ if(!$id) $id = "pragmatic_slot";
         <div class="main-container">
             <div class="main-content">
                 <div class="slot-select-container">
-                    <div class="selected-box">
-                        <div class="selected-item">
-                            <div class="inner-box img_act">
-                                <img src="/slot_img/pragmatic_on.png">
-                            </div>
-                        </div>
-                        <p class="title">
-                            에볼루션 카지노
-                        </p>
-                    </div>
                     <div class="select-container">
                         <div class="select-box" style="max-height: 1047px;">
                             <div>
