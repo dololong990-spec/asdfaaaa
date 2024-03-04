@@ -173,7 +173,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 						</div>
 						<div class="">
 
-                            <input type="checkbox" id="sfl_all" onclick="changeLocReq('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == "신청일")?"checked":""?>value="">
+                            <input type="checkbox" id="sfl_all" onclick="changeLocReq('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == "신청일")?"checked":""?> value="">
                             <label for="sfl_all"  onclick="changeLocReq('<?=($sod == 'DESC')?"ASC":"DESC"?>')">신청일 기준</label>
 
                             <input type="checkbox" id="sfl_normal"  onclick="changeLocApprov('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == '처리일')?"checked":""?> value="normal">
