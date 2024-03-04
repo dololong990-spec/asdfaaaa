@@ -16,7 +16,8 @@ switch ($exec){
     case "return":
         $exist = sql_fetch("SELECT * FROM g5_money WHERE po_rel_table = '@deposit' AND po_rel_action='{$idx}'");
         if($exist){
-            $a = insert_money($exist['아이디'],$exist['충전금액'] * -1,date("Y-m-d H:i:s")." 입금 환수", '@moneyminus', "admin", time().mt_rand(0,999));
+            $now = date("Y-m-d H:i:s");
+            $a = insert_money($exist['아이디'],$exist['충전금액'] * -1,date("Y-m-d H:i:s")." 입금 환수", '@depminus', "admin", time().mt_rand(0,999));
             sql_query("UPDATE 입금 SET 처리일 = '{$now}', 상태='환수' WHERE idx = '{$idx}'");
             die("처리완료");
         } else {
