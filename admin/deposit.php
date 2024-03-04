@@ -8,6 +8,9 @@ $sql_search = " where (disp_adm=1)  ";
 if ($stx) {
     $sql_search .= " and ( ";
     switch ($sfl) {
+        case "recommend":
+            $sql_search .= "아이디 IN (SELECT mb_id FROM g5_member WHERE mb_recommend = '{$stx}')";
+            break;
         default:
             $sql_search .= " ({$sfl} like '%{$stx}%') ";
             break;
@@ -82,11 +85,11 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 			<div class="filter_area">
 				<div class="row">
 					<div class="easy_filter_group">
-						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_3?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>3달</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_1?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>1달</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$week_1?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>일주일</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$yesterday?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>어제</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$today?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>오늘</span></button>
+						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_3?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>3달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>1달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$week_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>일주일</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$yesterday?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>어제</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$today?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>오늘</span></button>
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
@@ -104,15 +107,29 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                             function changeLoc(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                            }
+                            function changeLocRecommend(){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                var recom_stx = $("#recom_stx").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=recommend&stx=${recom_stx}`;
+
+                            }
+                            function changeLocSearch(){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                var stx = $("#stx").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=아이디&stx=${stx}`;
+
                             }
                         </script>
 
 						<span class="ant-picker-suffix"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path fill="none" d="M0 0h24v24H0V0z"></path><path d="M7 11h2v2H7v-2zm14-5v14c0 1.1-.9 2-2 2H5a2 2 0 01-2-2l.01-14c0-1.1.88-2 1.99-2h1V2h2v2h8V2h2v2h1c1.1 0 2 .9 2 2zM5 8h14V6H5v2zm14 12V10H5v10h14zm-4-7h2v-2h-2v2zm-4 0h2v-2h-2v2z"></path></svg></span><span class="ant-picker-clear" role="button"><span role="img" aria-label="close-circle" class="anticon anticon-close-circle"><svg fill-rule="evenodd" viewbox="64 64 896 896" focusable="false" data-icon="close-circle" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"></path></svg></span></span>
 					</div>
-					<input placeholder="총판/가맹점 아이디 검색" class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" value="" style="width: 200px;">
+					<input placeholder="총판/가맹점 아이디 검색" class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" id="recom_stx" onchange="changeLocRecommend()" value="<?=($sfl == "recommend" && $stx)?$stx:""?>" style="width: 200px;">
 
-					<input placeholder="검색어를 입력해주세요." class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" value="" style="width: 210px;"><button type="button" class="ant-btn css-1x5bhkn ant-btn-default filter_area_btn_default" style="width: 100px; background: linear-gradient(rgb(0, 134, 204), rgb(0, 69, 204));"><span>검색</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-primary filter_area_btn_refresh"><span>새로고침</span></button>
+					<input placeholder="아이디를 입력해주세요." class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" id="stx" value="<?=($sfl != "recommend" && $stx)?$stx:""?>" style="width: 210px;">
 				</div>
 				<div class="row">
 					<div class="part">
@@ -241,7 +258,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 											<span class="color_gray"><?=$row['상태']?></span>
 										</td>
 										<td class="ant-table-cell user_level ant-table-cell-ellipsis ant-table-cell-row-hover" title="1" style="text-align: center;">
-                                            <?=$row['mb_level_2']?>
+                                            <?=$mb['mb_level_2']?>
 										</td>
 										<td class="ant-table-cell charge_count ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
 											<div class="color_red">
