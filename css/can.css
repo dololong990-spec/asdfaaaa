@@ -1,0 +1,2410 @@
+:root {
+    --common-color: #9f9573;
+    --main-color: #39E5B3;
+    --subMain-color: #39E5B3;
+    --main-border-color: #2f6a56;
+    --objective-color: #063246;
+    --quick-link: #009884;
+    --bg-h: #14141b;
+    --bg-c: #18242c;
+    --play-btn-color: #00ff1c;
+    --default-text-color: #fff;
+    --gradient-color1: #18242c;
+    --gradient-color2: #262937;
+    --main-logo: url(/img/game/caniso/main_logo/wbc_new_logo.png);
+    --main-footer_logo: url(/img/game/caniso/footer_logo/wbc_footer_logo.png);
+    --main-loading_icon: url(/img/game/caniso/loading_icon/wbc_loading_icon.gif);
+    --main-bg_logo: url(/img/game/caniso/background_logo/wbc_bg_logo.gif);
+    --main-font: "NotoSansKR";
+    --sub-font: "NotoSansKR"
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sub_section {
+    padding: 0;
+}
+
+.sub_section .sub_contents {
+    position: relative;
+    padding-bottom: 70px;
+    margin: 0 auto
+}
+
+.sub_section .sub_contents.game_contents {
+    /* padding-top: 0!important */
+	padding-top: 20px;
+}
+
+.sub_section .sub_contents .location {
+    position: absolute;
+    top: 10px;
+    left: -252px;
+    width: 240px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-wrap: normal;
+    overflow: hidden;
+    color: #777;
+    font-size: 12px
+}
+
+.sub_section .sub_contents .location>span {
+    color: #777;
+    font-size: 12px;
+    text-decoration: underline
+}
+
+.sub_section .sub_contents .bg_vis_change {
+    position: absolute;
+    width: 180px;
+    height: 220px;
+    top: 30px;
+    right: 1300px;
+    background: url(/img/game/caniso/mini_monkey_01.png) right top no-repeat
+}
+
+.sub_section .sub_contents .bg_vis1 {
+    position: absolute;
+    width: 275px;
+    height: 279px;
+    top: 900px;
+    left: 42px;
+    background: url(/img/game/caniso/monkey2.png) 0 0 no-repeat
+}
+
+.sub_section .sub_contents .bg_vis2 {
+    position: absolute;
+    width: 254px;
+    height: 363px;
+    top: 856px;
+    left: 1221px;
+    background: url(/img/game/caniso/monkey3.png) 0 0 no-repeat
+}
+
+.sub_section .sport_wrap {
+    width: 100%;
+    background: url(/img/game/caniso/bg_sports_black.jpg) 50% 100% no-repeat;
+    background-size: cover
+}
+
+.sub_section .sport_wrap .sport_con {
+    width: 1148px;
+    margin: 0 auto
+}
+
+.sub_section .sub_contents .game_list1 {
+    position: relative;
+    padding-bottom: 0
+}
+
+.sub_section .sub_contents .game_list1.game_list_recent {
+    padding-bottom: 0
+}
+
+.sub_section .sub_contents .game_list1 .bg_line {
+    position: absolute;
+    bottom: -87px;
+    width: 100%;
+    height: 87px;
+    background: url(/img/game/caniso/bg_sub_line.png) 50% top no-repeat
+}
+
+.sub_section .sub_contents .game_list1 .inner {
+    width: 1148px;
+    margin: 0 auto
+}
+
+.titlebox {
+    position: relative;
+    padding: 20px 0 4px;
+    display: flex;
+    justify-content: space-between
+}
+
+.titlebox h4 {
+    height: 45px;
+    padding: 0 0 0 22px;
+    font-size: 24px;
+    color:#fff;
+    line-height: 41px;
+    border-left: 8px solid#fff;
+    font-weight: 700
+}
+
+.titlebox .bt_all_1, .bt_all_2, .bt_all_3, .bt_all_4 {
+    position: absolute;
+    right: 0;
+    bottom: 4px;
+    width: auto;
+    height: 40px;
+    line-height: 40px;
+    padding-left: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    border: 2px solid#fff;
+    color:#fff;
+    background: 0 0;
+    border-radius: 5px;
+    min-width: 105px;
+	cursor: pointer;
+}
+
+.titlebox .bt_all_1:hover, .bt_all_2:hover,  .bt_all_3:hover,  .bt_all_4:hover {
+    color:#fff;
+    border: 2px solid#fff
+}
+
+.game_list1 {
+    position: relative
+}
+
+.game_list>li {
+    position: relative
+}
+
+.game_list.in_main>li {
+    margin-top: 15px
+}
+
+.game_list.in_main>li:first-child {
+    margin-top: 8px
+}
+
+.game_list_wrap {
+    position: relative;
+}
+
+.game_list_wrap .align_box_l .big_banner {
+    position: relative;
+    float: left;
+    margin-top: 8px
+}
+
+.game_list_wrap .align_box_l .game_list {
+    float: left;
+    width: 696px
+}
+
+.game_list_wrap .align_box_l .game_list>li {
+    position: relative;
+    float: left;
+    margin: 8px 0 0 10px;
+    border: 1px solid transparent;
+    cursor: pointer
+}
+
+.game_list_wrap .align_box_r .big_banner {
+    position: relative;
+    float: left;
+    margin-top: 8px;
+    border: 1px solid transparent
+}
+
+.game_list_wrap .align_box_r .big_banner img {
+    width: 100%
+}
+
+.game_list_wrap .align_box_r .game_list {
+    float: left;
+    width: 694px
+}
+
+.game_list_wrap .align_box_r .game_list>li {
+    position: relative;
+    float: left;
+    margin: 8px 0 0 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+	width: 221px;
+    height: 252px;
+}
+
+.game_list_wrap .align_box_r .game_list>li:nth-child(3n+1) {
+    margin-left: 0
+}
+
+.game_list_wrap .align_box_justi .big_banner {
+    position: relative;
+    float: left;
+    margin-top: 8px;
+    border: 1px solid transparent
+}
+
+.game_list_wrap .align_box_justi .game_list {
+    float: left;
+    width: 232px
+}
+
+.game_list_wrap .align_box_justi .game_list>li {
+    position: relative;
+    float: left;
+    margin: 8px 0 0 10px;
+    border: 1px solid transparent;
+    cursor: pointer
+}
+
+.game_list_wrap .align_box_justi .big_banner.scond {
+    float: left;
+    margin-left: 8px
+}
+
+.game_list_wrap .game_list.outer>li {
+    position: relative;
+    float: left;
+    width: 191px;
+    border: 1px solid transparent;
+    cursor: pointer
+}
+
+.game_list_wrap .game_list.outer>li:nth-child(5n+1) {
+    margin-left: 0
+}
+
+.game_list_wrap .game_list.outer>li.hide_list {
+    display: none
+}
+
+.game_list_wrap .game_list.outer>li img:before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    background: var(--main-bg_logo) 100% no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 100%
+}
+
+.game_list_wrap .align_box_justi .big_banner img:before {
+    content: ' ';
+    display: block;
+    position: absolute;
+    background: var(--main-bg_logo) 100% no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 100%
+}
+
+.game_sl {
+    width: 100%;
+    position: relative;
+    margin-top: 5px
+}
+
+.game_sl .sl>li {
+    position: relative;
+    border: 1px solid #767676
+}
+
+.layer_item {
+    position: absolute;
+    width: 306px;
+    height: 306px;
+    box-sizing: border-box;
+    z-index: 10;
+    box-shadow: 10px 10px 25px #000;
+    display: none;
+    top: -10px;
+    left: -36px
+}
+
+.layer_item .thumb {
+    position: relative;
+    width: 100%;
+    height: 100%
+}
+
+.layer_item .thumb>img {
+    width: 100%
+}
+
+.layer_item .thumb>a {
+    display: block;
+    height: 100%;
+    background-size: 100%
+}
+
+.layer_item .thumb * {
+    outline: 0!important
+}
+
+.layer_item .thumb .iframe_wrap {
+    width: 306px;
+    height: 306px
+}
+
+.layer_item .thumb .iframe_wrap iframe {
+    border: none;
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%
+}
+
+.layer_item .thumb .item_img {
+    width: 306px;
+    height: 306px
+}
+
+.layer_item .thumb .bt_wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 230px;
+    z-index: 2
+}
+
+.layer_item .thumb .bt_wrap .bt_play {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    width: 179px;
+    height: 50px;
+    margin-left: -90px;
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item .thumb .bt_wrap .bt_ex {
+    position: absolute;
+    top: 110px;
+    left: 50%;
+    width: 122px;
+    height: 39px;
+    margin-left: -61px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 39px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px
+}
+
+.layer_item .thumb .bt_wrap .bt_ex:hover {
+    background: url(/img/game/caniso/bg_wh_20.png) 0 0 repeat
+}
+
+.layer_item .infobox {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 28px 10px;
+    width: 100%;
+    height: 80px;
+    box-sizing: border-box;
+    z-index: 3;
+    background: url(/img/game/caniso/info_back.png) repeat-x
+}
+
+.layer_item .infobox .title {
+    font-size: 17px;
+    color: #fff;
+    font-weight: 700;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 195px
+}
+
+.layer_item .infobox .title_en {
+    margin-top: 0;
+    font-size: 13px;
+    color: #afafaf
+}
+
+.layer_item .infobox .bt_ex {
+    position: absolute;
+    top: 40px;
+    right: 9px;
+    width: 83px;
+    height: 30px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 30px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px
+}
+
+.layer_item .infobox .bt_ex:hover {
+    background-color: rgba( 255,255,255,0.2 )
+}
+
+.layer_item .btns {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    z-index: 100
+}
+
+.layer_item .btns>li>a {
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item .btns>li .bt_favor {
+    display: block;
+    width: 25px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_favor.png) 0 0 repeat;
+    margin-bottom: 16px
+}
+
+.layer_item .btns>li .bt_favor:hover {
+    background: url(/img/game/caniso/bt_favor_hover.png) 0 0 repeat
+}
+
+.layer_item .btns>li .bt_favor.on {
+    background: url(/img/game/caniso/bt_favor_on.png) 0 0 repeat!important
+}
+
+.layer_item .btns>li .bt_caution {
+    display: block;
+    width: 29px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat
+}
+
+.layer_item .btns>li .bt_caution:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat
+}
+
+.layer_item .gameLinkArea {
+    width: 306px;
+    height: 306px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer
+}
+
+.layer_item_big {
+    position: absolute;
+    width: 452px;
+    height: 452px;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: 10;
+    box-shadow: 10px 10px 25px #000;
+    top: -1px;
+    left: -1px
+}
+
+.layer_item_big .thumb {
+    position: relative;
+    width: 100%;
+    cursor: pointer
+}
+
+.layer_item_big .thumb * {
+    outline: 0!important
+}
+
+.layer_item_big .thumb>img {
+    width: 100%
+}
+
+.layer_item_big .thumb>a {
+    display: block;
+    height: 100%;
+    background-size: 100%
+}
+
+.layer_item_big .thumb .iframe_wrap {
+    width: 495px;
+    height: 495px
+}
+
+.layer_item_big .thumb .iframe_wrap iframe {
+    border: none;
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%
+}
+
+.layer_item_big .thumb .item_big_img {
+    width: 495px;
+    height: 495px
+}
+
+.layer_item_big .thumb .bt_wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 414px;
+    background: url(/img/game/caniso/bg_black60.png) 0 0 repeat;
+    z-index: 2
+}
+
+.layer_item_big .thumb .bt_wrap .bt_play {
+    position: absolute;
+    top: 160px;
+    left: 50%;
+    width: 179px;
+    height: 50px;
+    margin-left: -90px;
+    background: url(/img/game/caniso/btn_play_red.png) 0 0 repeat;
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item_big .thumb .bt_wrap .bt_play:hover {
+    background: url(/img/game/caniso/btn_play_red_on.png) 0 0 repeat
+}
+
+.layer_item_big .thumb .bt_wrap .bt_ex {
+    position: absolute;
+    top: 219px;
+    left: 50%;
+    width: 122px;
+    height: 39px;
+    margin-left: -61px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 39px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px
+}
+
+.layer_item_big .thumb .bt_wrap .bt_ex:hover {
+    background: url(/img/game/caniso/bg_wh_20.png) 0 0 repeat
+}
+
+.layer_item_big .infobox {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 28px 10px;
+    width: 100%;
+    height: 80px;
+    background: url(/img/game/caniso/info_back.png) repeat-x;
+    box-sizing: border-box;
+    z-index: 3
+}
+
+.layer_item_big .infobox .title {
+    font-size: 17px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 430px
+}
+
+.layer_item_big .infobox .title_en {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #afafaf;
+    font-weight: 700
+}
+
+.layer_item_big .infobox .bt_ex {
+    position: absolute;
+    top: 40px;
+    right: 9px;
+    width: 83px;
+    height: 30px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 30px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px
+}
+
+.layer_item_big .infobox .bt_ex:hover {
+    background-color: rgba( 255,255,255,0.2 )
+}
+
+.layer_item_big .btns {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    z-index: 100
+}
+
+.layer_item_big .btns>li>a {
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item_big .btns>li .bt_favor {
+    display: block;
+    width: 25px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_favor.png) 0 0 repeat;
+    margin-bottom: 16px
+}
+
+.layer_item_big .btns>li .bt_favor:hover {
+    background: url(/img/game/caniso/bt_favor_hover.png) 0 0 repeat
+}
+
+.layer_item_big .btns>li .bt_favor.on {
+    background: url(/img/game/caniso/bt_favor_on.png) 0 0 repeat!important
+}
+
+.layer_item_big .btns>li .bt_caution {
+    display: block;
+    width: 29px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat
+}
+
+.layer_item_big .btns>li .bt_caution:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat
+}
+
+.layer_item_big .gameLinkArea {
+    width: 495px;
+    height: 495px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer
+}
+
+.txt_type_layer {
+    width: 400px;
+    left: 50%
+}
+
+.txt_type_layer .bt_close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    width: 40px;
+    height: 40px;
+    background: url(/img/game/caniso/bt_close.png) 0 0 no-repeat;
+    font-size: 0;
+    text-indent: -99px
+}
+
+.txt_type_layer .inbox {
+    box-shadow: 1px 5px 10px #0c0c0c;
+    -moz-border-radius: 20px;
+    -webkit-border-radius: 20px;
+    background: #fff;
+    border-radius: 20px;
+    margin-top: 50px;
+    padding-bottom: 24px;
+    position: relative;
+    text-align: center;
+    width: 401px
+}
+
+.txt_type_layer .inbox .icochk {
+    padding-top: 24px;
+    text-align: center;
+    left: 50%
+}
+
+.txt_type_layer .inbox .txt_big {
+    padding-top: 15px;
+    font-size: 18px;
+    color: #444;
+    line-height: 35px;
+    font-weight: 700
+}
+
+.txt_type_layer .inbox .txt_big>span {
+    color: var(--main-color)
+}
+
+.txt_type_layer .inbox .txt {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #777;
+    line-height: 24px
+}
+
+.txt_type_layer .inbox .txt span {
+    display: block;
+    color: #444;
+    font-weight: 700
+}
+
+.txt_type_layer .layerbot_btn {
+    margin-top: 10px;
+    text-align: center
+}
+
+.txt_type_layer .layerbot_btn .bt_yellow {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: var(--main-color);
+    border: 1px solid var(--main-color);
+    line-height: 32px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #fff;
+    font-weight: 700;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_yellow:hover {
+    background: #e37d19;
+    border: 1px solid #e37d19
+}
+
+.txt_type_layer .layerbot_btn .bt_grey {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: #eaeaea;
+    border: 1px solid #eaeaea;
+    line-height: 32px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #777;
+    font-weight: 700;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_grey:hover {
+    background: #dbdbdb;
+    border: 1px solid #dbdbdb
+}
+
+.txt_type_layer .layerbot_btn .bt_grey:focus {
+    outline: none
+}
+
+.txt_type_layer .layerbot_btn .bt_grey_bd {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: #fff;
+    border: 2px solid #d0d0d0;
+    line-height: 30px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #777;
+    font-weight: 700;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_grey_bd:hover {
+    border: 2px solid #aaa;
+    color: #444
+}
+
+.game_list_wrap .align_box_r ul > li img  {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.game_list_wrap .align_box_r ul > li .play-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.7);
+    opacity: 0;
+    transition: opacity .5s;
+    border-radius: 20px
+}
+
+.game_list_wrap .align_box_r ul > li .play-overlay .play-btn {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(-50%,50%);
+    transition: bottom .5s;
+    padding: 5px 25px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.game_list_wrap .align_box_r ul > li > img:hover .play-overlay {
+    opacity: 1
+}
+
+.game_list_wrap .align_box_r ul > li > img:hover .play-overlay .play-btn {
+    bottom: 50%
+}
+
+.game_list_wrap .gameInfo {
+    position: relative;
+    height: 32px;
+    background: #222
+}
+
+.game_list_wrap .gameInfo p {
+    width: 187px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden
+}
+
+.game_list_wrap .gameInfo p.gameTitle {
+    font-size: 14px;
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 16px
+}
+
+.game_list_wrap .gameInfo p.gameTitleEn {
+    font-size: 12px;
+    color: #ccc;
+    padding: 0 0 0 16px
+}
+
+.game_list_wrap .gameInfo {
+    position: relative;
+    height: 32px;
+    background: #222
+}
+
+.game_list_wrap .gameInfo p {
+    width: 187px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden
+}
+
+.game_list_wrap .gameInfo p.gameTitle {
+    font-size: 14px;
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 16px
+}
+
+.game_list_wrap .gameInfo p.gameTitleEn {
+    font-size: 12px;
+    color: #ccc;
+    padding: 0 0 0 16px
+}
+
+.game_list_wrap .gameInfo span.gameFavor {
+    display: none;
+    position: absolute;
+    top: -25px;
+    right: 3px;
+    width: 22px;
+    height: 22px;
+    background: url(/img/game/caniso/wbc__ico_favor.png) left top no-repeat;
+    font-size: 0;
+    text-indent: -999px;
+    z-index: 15
+}
+
+.game_list_wrap .gameInfo span.gameFavor.on {
+    display: block;
+    background: url(/img/game/caniso/m_icon_fav_hd.png) 0 0 no-repeat;
+    z-index: 15;
+    background-size: contain
+}
+
+.game_list_wrap .gameInfo span.gameDetailInfo {
+    position: absolute;
+    top: 18px;
+    right: 10px;
+    width: 24px;
+    height: 24px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat;
+    font-size: 0;
+    text-indent: -999px;
+    background-size: 24px;
+    z-index: 15
+}
+
+.game_list_wrap .gameInfo span.gameDetailInfo:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat;
+    background-size: 24px;
+    z-index: 15
+}
+
+.game_list_wrap .big_banner .gameInfo {
+    position: relative;
+    height: 58px;
+    background: #222
+}
+
+.game_list_wrap .big_banner .gameInfo p.gameTitle {
+    font-size: 20px;
+    color: #fff;
+    font-weight: 700;
+    padding: 18px 20px;
+    width: 412px;
+    cursor: pointer
+}
+
+.game_list_wrap .big_banner .gameInfo p.gameTitleEn {
+    font-size: 14px;
+    color: #ccc;
+    padding: 10px 0 0 20px;
+    width: 412px
+}
+
+.game_list_wrap .big_banner .gameInfo span.gameFavor {
+    display: none;
+    position: absolute;
+    top: -26px;
+    right: 3px;
+    width: 22px;
+    height: 22px;
+    background: url(/img/game/caniso/wbc__ico_favor.png) left top no-repeat;
+    font-size: 0;
+    text-indent: -999px;
+    z-index: 15
+}
+
+.game_list_wrap .big_banner .gameInfo span.gameFavor.on {
+    display: block;
+    background: url(/img/game/caniso/m_icon_fav_hd.png) 0 0 no-repeat;
+    z-index: 15;
+    background-size: contain
+}
+
+.game_list_wrap .big_banner .gameInfo span.gameDetailInfo {
+    position: absolute;
+    top: 60px;
+    cursor: pointer;
+    right: 10px;
+    width: 24px;
+    height: 24px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat;
+    font-size: 0;
+    text-indent: -999px;
+    background-size: 24px;
+    z-index: 15
+}
+
+.game_list_wrap .big_banner .gameInfo span.gameDetailInfo:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat;
+    background-size: contain;
+    z-index: 15
+}
+
+.sub_contents .user_guide_btn a {
+    background: url(/img/game/caniso/user_guide_btn_dark.png) 115px 50% no-repeat;
+    background-size: 18px;
+    background-color: var(--main-color);
+    width: 130px;
+    padding: 8px;
+    color: #000;
+    position: absolute;
+    font-size: 12px;
+    left: calc(50% - 73px);
+    z-index: 1
+}
+
+.layer_item_set {
+    position: absolute;
+    width: 191px;
+    height: 130px;
+    box-sizing: border-box;
+    box-shadow: 0 0 1px 1px #222
+}
+
+.layer_item_set .thumb {
+    position: relative;
+    width: 100%;
+    height: 100%
+}
+
+.layer_item_set .thumb>img {
+    width: 100%
+}
+
+.layer_item_set .thumb>a {
+    display: block;
+    height: 100%;
+    background-size: 100%
+}
+
+.layer_item_set .thumb * {
+    outline: 0!important
+}
+
+.layer_item_set .thumb .bt_play {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 80px;
+    height: 24px;
+    line-height: 24px;
+    margin-left: -50px;
+    color: #fff;
+    font-size: 12px;
+    border: 1px solid #fff;
+    text-align: center;
+    background-color: rgba(0,0,0,.3);
+    z-index: 100
+}
+
+.layer_item_set .thumb .bt_ex {
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    width: 122px;
+    height: 39px;
+    margin-left: -61px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: NotoSansKRBold;
+    text-align: center;
+    line-height: 39px;
+    box-sizing: border-box;
+    z-index: 100
+}
+
+.layer_item_set .thumb .bt_play:hover {
+    background-color: rgba(0,0,0,.6);
+    color: var(--main-color);
+    border: 1px solid var(--main-color)
+}
+
+.layer_item_set .thumb .bt_ex:hover {
+    color: var(--main-color)
+}
+
+.layer_item_set .infobox {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 28px 10px;
+    width: 100%;
+    height: 80px;
+    box-sizing: border-box;
+    z-index: 3;
+    background: url(/img/game/caniso/info_back.png) repeat-x
+}
+
+.layer_item_set .infobox .title {
+    font-size: 17px;
+    color: #fff;
+    font-family: NotoSansKRBold
+}
+
+.layer_item_set .infobox .title_en {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #afafaf;
+    font-family: NotoSansKRBold
+}
+
+.layer_item_set .infobox .bt_ex {
+    position: absolute;
+    top: 40px;
+    right: 9px;
+    width: 83px;
+    height: 30px;
+    color: #fff;
+    font-size: 12px;
+    font-family: NotoSansKRBold;
+    text-align: center;
+    line-height: 30px;
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    border-radius: 5px
+}
+
+.layer_item_set .infobox .bt_ex:hover {
+    background-color: rgba( 255,255,255,0.2 )
+}
+
+.layer_item_set .btns {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    z-index: 100
+}
+
+.layer_item_set .btns>li {
+}
+
+.layer_item_set .btns>li>a {
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item_set .btns>li .bt_favor {
+    display: block;
+    width: 25px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_favor.png) 0 0 repeat;
+    margin-bottom: 16px
+}
+
+.layer_item_set .btns>li .bt_favor:hover {
+    background: url(/img/game/caniso/bt_favor_hover.png) 0 0 repeat
+}
+
+.layer_item_set .btns>li .bt_favor.on {
+    background: url(/img/game/caniso/bt_favor_on.png) 0 0 repeat!important
+}
+
+.layer_item_set .btns>li .bt_caution {
+    display: block;
+    width: 29px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat
+}
+
+.layer_item_set .btns>li .bt_caution:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat
+}
+
+.layer_item_set .gameLinkArea {
+    width: 218px;
+    height: 218px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer
+}
+
+.layer_item_set:before,.layer_item_set:after,.game_list>li:after,.game_list>li:before {
+    /*
+	transition: all .3s ease;
+    display: block;
+    content: '';
+    position: absolute;
+    background: var(--main-color);
+    z-index: 100
+	*/
+}
+
+.layer_item_set:before {
+    top: 0;
+    left: 0;
+    right: 100%;
+    height: 1px
+}
+
+.layer_item_set:after {
+    top: 0;
+    right: 0;
+    bottom: 100%;
+    width: 1px
+}
+
+.layer_item_set:hover:before {
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+    right: 0
+}
+
+.layer_item_set:hover:after {
+    -webkit-transition-delay: .2s;
+    transition-delay: .2s;
+    bottom: 0
+}
+
+.game_list>li:after {
+    bottom: 32px;
+    right: 0;
+    left: 100%;
+    height: 1px
+}
+
+.game_list>li:before {
+    bottom: 32px;
+    left: 0;
+    top: 100%;
+    width: 1px
+}
+
+.game_list>li:hover:after {
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+    left: 0
+}
+
+.game_list>li:hover:before {
+    -webkit-transition-delay: .2s;
+    transition-delay: .2s;
+    top: 0
+}
+
+.layer_item_big_set {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    padding: 0;
+    box-sizing: border-box;
+    box-shadow: 0 0 1px 1px
+}
+
+.layer_item_big_set .thumb {
+    position: relative;
+    width: 100%;
+    cursor: pointer
+}
+
+.layer_item_big_set .thumb * {
+    outline: 0!important
+}
+
+.layer_item_big_set .thumb>img {
+    width: 100%
+}
+
+.layer_item_big_set .thumb>a {
+    display: block;
+    height: 100%;
+    background-size: 100%
+}
+
+.layer_item_big_set .thumb .bt_wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 414px;
+    background: url(/img/game/caniso/bg_black60.png) 0 0 repeat;
+    z-index: 2
+}
+
+.layer_item_big_set .thumb .bt_play {
+    position: absolute;
+    top: 210px;
+    left: 50%;
+    width: 100px;
+    height: 30px;
+    line-height: 30px;
+    margin-left: -50px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #fff;
+    text-align: center;
+    z-index: 100
+}
+
+.layer_item_big_set .thumb .bt_ex {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 80px;
+    height: 24px;
+    line-height: 24px;
+    margin-left: -50px;
+    color: #fff;
+    font-size: 12px;
+    border: 1px solid #fff;
+    text-align: center;
+    background-color: rgba(0,0,0,.3);
+    z-index: 100
+}
+
+.layer_item_big_set .thumb .bt_play:hover {
+    background: url(/img/game/caniso/bg_wh_20.png) 0 0 repeat;
+    color: var(--main-color);
+    border: 1px solid var(--main-color)
+}
+
+.layer_item_big_set .thumb .bt_ex:hover {
+    background-color: rgba(0,0,0,.6);
+    color: var(--main-color);
+    border: 1px solid var(--main-color)
+}
+
+.layer_item_big_set .infobox {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 28px 10px;
+    width: 100%;
+    height: 80px;
+    background: url(/img/game/caniso/info_back.png) repeat-x;
+    box-sizing: border-box;
+    z-index: 3
+}
+
+.layer_item_big_set .infobox .title {
+    font-size: 17px;
+    color: #fff;
+    font-family: NotoSansKRBold
+}
+
+.layer_item_big_set .infobox .title_en {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #afafaf;
+    font-family: NotoSansKRBold
+}
+
+.layer_item_big_set .btns {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    z-index: 100
+}
+
+.layer_item_big_set .btns>li {
+}
+
+.layer_item_big_set .btns>li>a {
+    font-size: 0;
+    text-indent: -99px
+}
+
+.layer_item_big_set .btns>li .bt_favor {
+    display: block;
+    width: 25px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_favor.png) 0 0 repeat;
+    margin-bottom: 16px
+}
+
+.layer_item_big_set .btns>li .bt_favor:hover {
+    background: url(/img/game/caniso/bt_favor_hover.png) 0 0 repeat
+}
+
+.layer_item_big_set .btns>li .bt_favor.on {
+    background: url(/img/game/caniso/bt_favor_on.png) 0 0 repeat!important
+}
+
+.layer_item_big_set .btns>li .bt_caution {
+    display: block;
+    width: 29px;
+    height: 29px;
+    background: url(/img/game/caniso/bt_caution.png) 0 0 repeat
+}
+
+.layer_item_big_set .btns>li .bt_caution:hover {
+    background: url(/img/game/caniso/bt_caution_hover.png) 0 0 repeat
+}
+
+.layer_item_big_set .gameLinkArea {
+    width: 450px;
+    height: 450px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer
+}
+
+.layer_item_big_set:before,.layer_item_big_set:after,.game_list_wrap .big_banner:after,.game_list_wrap .big_banner:before {
+    /*
+	transition: all .3s ease;
+    display: block;
+    content: '';
+    position: absolute;
+    background: var(--main-color);
+    z-index: 100
+	*/
+}
+
+.layer_item_big_set:before {
+    top: 0;
+    left: 0;
+    right: 100%;
+    height: 1px
+}
+
+.layer_item_big_set:after {
+    top: 0;
+    right: 0;
+    bottom: 100%;
+    width: 1px
+}
+
+.layer_item_big_set:hover:before {
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+    right: 0
+}
+
+.layer_item_big_set:hover:after {
+    -webkit-transition-delay: .2s;
+    transition-delay: .2s;
+    bottom: 0
+}
+
+.game_list_wrap .big_banner:after {
+    bottom: 64px;
+    right: 0;
+    left: 100%;
+    height: 1px
+}
+
+.game_list_wrap .big_banner:before {
+    bottom: 64px;
+    left: 0;
+    top: 100%;
+    width: 1px
+}
+
+.game_list_wrap .big_banner:hover:after {
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+    left: 0
+}
+
+.game_list_wrap .big_banner:hover:before {
+    -webkit-transition-delay: .2s;
+    transition-delay: .2s;
+    top: 0
+}
+
+.game_sl {
+    width: 100%;
+    position: relative;
+    margin-top: 5px
+}
+
+.game_sl .sl>li {
+    position: relative;
+    border: 1px solid #767676
+}
+
+.txt_type_layer {
+    width: 400px;
+    box-shadow: 1px 5px 10px #0c0c0c
+}
+
+.txt_type_layer .bt_close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    width: 40px;
+    height: 40px;
+    background: url(/img/game/caniso/bt_close.png) 0 0 no-repeat;
+    font-size: 0;
+    text-indent: -99px
+}
+
+.txt_type_layer .inbox {
+    width: 401px;
+    padding-bottom: 24px;
+    margin-top: 50px;
+    background: #fff;
+    position: relative;
+    text-align: center;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    border-radius: 20px
+}
+
+.txt_type_layer .inbox .icochk {
+    padding-top: 24px;
+    text-align: center
+}
+
+.txt_type_layer .inbox .txt_big {
+    padding-top: 15px;
+    font-size: 18px;
+    color: #444;
+    line-height: 35px;
+    font-family: NotoSansKRBold
+}
+
+.txt_type_layer .inbox .txt_big>span {
+    color: var(--main-color)
+}
+
+.txt_type_layer .inbox .txt {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #777;
+    line-height: 24px
+}
+
+.txt_type_layer .inbox .txt span {
+    display: block;
+    color: #444;
+    font-family: NotoSansKRBold
+}
+
+.txt_type_layer .layerbot_btn {
+    margin-top: 10px;
+    text-align: center
+}
+
+.txt_type_layer .layerbot_btn .bt_yellow {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: var(--main-color);
+    border: 1px solid var(--main-color);
+    line-height: 32px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #000;
+    font-weight: 700;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_yellow:hover {
+    background: 0 0;
+    border: 1px solid var(--main-color);
+    color: var(--main-color)
+}
+
+.txt_type_layer .layerbot_btn .bt_grey {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: #eaeaea;
+    border: 1px solid #eaeaea;
+    line-height: 32px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #777;
+    font-family: NotoSansKRBold;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_grey:hover {
+    background: #dbdbdb;
+    border: 1px solid #dbdbdb
+}
+
+.txt_type_layer .layerbot_btn .bt_grey:focus {
+    outline: none
+}
+
+.txt_type_layer .layerbot_btn .bt_grey_bd {
+    display: inline-block;
+    width: 128px;
+    height: 32px;
+    background: #fff;
+    border: 2px solid #d0d0d0;
+    line-height: 30px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #777;
+    font-family: NotoSansKRBold;
+    box-sizing: border-box
+}
+
+.txt_type_layer .layerbot_btn .bt_grey_bd:hover {
+    border: 2px solid #aaa;
+    color: #444
+}
+
+.game_list_wrap.six_games_row .game_list.outer>li>img {
+    width: 181px!important;
+    height: 181px!important
+}
+
+.game_list_wrap.six_games_row .game_list.outer>li:nth-child(5n+1) {
+    margin-left: 8px!important
+}
+
+.game_list_wrap.six_games_row .game_list.outer>li:nth-child(6n+1) {
+    margin-left: 0!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set {
+    width: 181px!important;
+    height: 181px!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set .gameLinkArea {
+    width: 181px!important;
+    height: 181px!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set .thumb>a>img {
+    width: 181px!important;
+    height: 181px!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set .thumb>a {
+    background-size: 100%!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set .infobox .title {
+    width: 155px!important
+}
+
+.game_list_wrap.six_games_row .layer_item_set .infobox .title_en {
+    width: 155px!important
+}
+
+.game_list_wrap.six_games_row .gameInfo p {
+    width: 149px
+}
+
+.tab_wrap .tab_list>li:first-child,.tab_wrap .tab_list>li:nth-child(10) {
+    margin-left: 0
+}
+
+.game_list_wrap .game_list.outer>li .badgeCoupon {
+    position: absolute;
+    bottom: 70px;
+    left: 10px;
+    width: 50px;
+    height: 50px;
+    background: url(/img/game/caniso/badge_coupongame.svg?24.1) 100% no-repeat;
+    background-size: contain
+}
+
+.game_list_wrap .game_list .original-list {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.game_list_wrap .game_list .original-list .play-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.7);
+    opacity: 0;
+    transition: opacity .5s;
+    border-radius: 20px
+}
+
+.game_list_wrap .game_list .original-list .play-overlay .play-btn {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(-50%,50%);
+    transition: bottom .5s;
+    padding: 5px 21px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.game_list_wrap .game_list .original-list:hover .play-overlay {
+    opacity: 1
+}
+
+.game_list_wrap .game_list .original-list:hover .play-overlay .play-btn {
+    bottom: 50%
+}
+
+
+.game_list_wrap .big_banner {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.game_list_wrap .big_banner .play-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.7);
+    opacity: 0;
+    transition: opacity .5s;
+    border-radius: 20px
+}
+
+.game_list_wrap .big_banner .play-overlay .play-btn {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(-50%,50%);
+    transition: bottom .5s;
+    padding: 5px 25px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.game_list_wrap .big_banner:hover .play-overlay {
+    opacity: 1
+}
+
+.game_list_wrap .big_banner:hover .play-overlay .play-btn {
+    bottom: 50%
+}
+
+.game_list_wrap .bt_all_1_tab {
+	display:none;
+}
+
+.game_list_wrap .bt_all_2_tab {
+	display:none;
+}
+
+.game_list_wrap .bt_all_3_tab {
+	display:none;
+}
+
+.game_list_wrap .bt_all_4_tab {
+	display:none;
+}
+
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.notice_area {
+    width: 100%;
+    margin: 0 auto;
+    height: 52px;
+    padding-top: 10px;
+    /*border: 1px solid #444;
+    border-width: 1px 0;*/
+	background:#222;
+    clear: both
+}
+
+.notice_area .inner {
+    width: 1148px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative
+}
+
+.notice_area .inner>.tit {
+    float: left;
+    padding-left: 8px;
+    margin-top: -1px;
+    width: 10%
+}
+
+.notice_area .inner>.tit img {
+    display: none
+}
+
+.notice_area .inner>.tit span {
+    position: absolute;
+    top: 3px;
+    left: -1px;
+    width: auto;
+    height: 28px;
+    padding: 0 10px 0 30px;
+    background: #444 url(/img/game/casino/megaphone.png) 10px 50% no-repeat;
+    background-size: 15px;
+    border-radius: 25px;
+    line-height: 28px;
+    color: #fff;
+    font-size: 12px;
+    text-align: center;
+    z-index: 1
+}
+
+.notice_area .inner>.txt_roll {
+    float: left;
+    width: 1100px
+}
+
+.notice_area .inner>.txt_roll .txt {
+    width: 100%
+}
+
+.notice_area .bx-wrapper {
+    width: 1100px;
+    float: left
+}
+
+.notice_area .bx-wrapper .txt {
+    font-size: 12px;
+    color: #fff;
+    line-height: 36px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-wrap: normal;
+    overflow: hidden
+}
+
+.marquee {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    animation: marquee 20s linear infinite;
+    margin-left: 10px
+}
+
+.marquee>div {
+    width: fit-content;
+    height: 36px;
+    min-width: 100%
+}
+
+.marquee p {
+    color: #fff;
+    line-height: 36px;
+    opacity: .7
+}
+
+@keyframes marquee {
+    0% {
+        text-indent: 100%
+    }
+
+    100% {
+        text-indent: -100%
+    }
+}
+
+#theme_banner_outer {
+    position: relative
+}
+
+#theme_banner_outer .swiper-slide {
+    width: 1148px;
+    height: auto
+}
+
+#theme_banner_outer .swiper-slide .bannerLink {
+    display: block;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    filter: blur(5px) brightness(.5);
+    height: auto
+}
+
+#theme_banner_outer .swiper-slide .bannerLink img {
+	margin-right: 200px;
+	width: 1148px;
+	height: auto;
+}
+
+#theme_banner_outer .swiper-pagination-fraction {
+    bottom: 35px;
+    left: auto;
+    right: 15px;
+    width: 80px
+}
+
+#theme_banner_outer .swiper-container {
+    width: 1148px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto
+}
+
+#theme_banner_outer .swiper-btns {
+    width: 1148px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    margin-left: -574px
+}
+
+#theme_banner_outer .swiper-btns .swiper-button-prev {
+    color: var(--main-color);
+    left: -35px
+}
+
+#theme_banner_outer .swiper-btns .swiper-button-next {
+    color: var(--main-color);
+    right: -35px
+}
+
+.swiper-button-next,.swiper-container-rtl .swiper-button-prev {
+    color: #ccc;
+    right: calc(17% - 7px)
+}
+
+.swiper-button-prev,.swiper-container-rtl .swiper-button-next {
+    color: #ccc;
+    left: calc(18% - 13px)
+}
+
+#theme_banner_outer .swiper-slide.swiper-slide-active .bannerLink {
+    filter: none;
+    height: auto;
+    margin-top: 0
+}
+
+.swiper-pagination-fraction,.swiper-pagination-custom,.swiper-container-horizontal>.swiper-pagination-bullets {
+    background-color: rgba(0,0,0,.5);
+    border-radius: 25px;
+    bottom: 35px;
+    color: #fff;
+    left: inherit;
+    padding: 10px 20px;
+    right: 21%;
+    width: 30px
+}
+
+.main_section .contents {
+    padding: 0 0 30px
+}
+
+.main_section .contents .mainEvent {
+    width: 100%
+}
+
+.main_section .contents .mainEvent .inner {
+    width: 1148px;
+    margin: 0 auto;
+    position: relative
+}
+
+.main_section .contents .mainEvent .inner .addTab {
+    border-bottom: 1px solid #333;
+    padding: 40px 0 16px
+}
+
+.main_section .contents .mainEvent .inner .addTab .main_event_area {
+    position: absolute;
+    top: 45px;
+    left: 125px;
+    overflow: hidden;
+    height: 43px;
+    width: 900px
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus {
+    height: 40px;
+    position: absolute;
+    top: 0;
+    left: 0
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus li {
+    float: left;
+    padding: 0 25px;
+    height: 100%;
+    text-align: center
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus li a {
+    font-size: 16px;
+    color: #ccc
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus li:hover a {
+    color: #fff;
+    font-weight: 700
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus li.on {
+    border-bottom: 3px solid var(--main-color)
+}
+
+.main_section .contents .mainEvent .inner .addTab .tabMenus li.on a {
+    color: #fff;
+    font-weight: 700
+}
+
+.main_section .contents .mainEvent .inner .addTab .btnPrev {
+    display: block;
+    position: absolute;
+    right: 50px;
+    top: 35px;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 0;
+    text-indent: -999px;
+    background: url(/img/game/caniso/wbc__tab_move_prev.png) 50% 50% no-repeat
+}
+
+.main_section .contents .mainEvent .inner .addTab .btnPrev:hover {
+    border: 1px solid var(--main-color)
+}
+
+.main_section .contents .mainEvent .inner .addTab .btnNext {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 0;
+    text-indent: -999px;
+    background: url(/img/game/caniso/wbc__tab_move_next.png) 50% 50% no-repeat
+}
+
+.main_section .contents .mainEvent .inner .addTab .btnNext:hover {
+    border: 1px solid var(--main-color)
+}
+
+.main_section .contents .mainEvent .tabContainer {
+    margin-top: 32px;
+    padding-bottom: 60px;
+    position: relative
+}
+
+.main_section .contents .mainEvent .tabContainer .tabCon.on {
+    display: block
+}
+
+.main_section .contents .mainEvent .tabContainer .tabCon .eventList {
+    overflow: hidden;
+    gap: 25px
+}
+
+.main_section .contents .mainEvent .tabContainer .tabCon .eventList li {
+    min-width: 368px
+}
+
+.main_section .contents .mainEvent .tabContainer .tabCon .eventList li p {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 700
+}
+
+.main_section .contents .mainEvent .tabContainer .tabCon .eventList li em {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #ccc
+}
+
+.event_arrows_wrap {
+    position: absolute;
+    width: 1148px;
+    top: 50%;
+    left: 0
+}
+
+.event_arrows_wrap .prev_arrow {
+    position: absolute;
+    left: -35px;
+    margin-top: -28px
+}
+
+.event_arrows_wrap .next_arrow {
+    position: absolute;
+    right: -35px;
+    margin-top: -28px
+}
+
+.main_section .greybox .boxtit {
+    padding: 0 20px;
+    height: 48px;
+    font-size: 20px;
+    color: #fff;
+    line-height: 48px;
+    text-align: center;
+    border-bottom: 1px solid #000;
+    font-weight: 700
+}
+
+.main_section .contents .status .jackpot {
+    width: 377px
+}
+
+.main_section .contents .status .jackpot .bx-viewport {
+    height: 340px!important;
+    width: 487px!important
+}
+
+.main_section .contents .status .jackpot .jackpot_list {
+    width: 365px
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li {
+    position: relative;
+    width: 360px!important;
+    margin-top: 5px;
+    cursor: pointer;
+    height: auto
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li:first-child {
+    margin-top: 0
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li.on {
+    height: 87px
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .thumb {
+    box-shadow: 1px 4px 24px #1d1a1a
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal {
+    display: none;
+    position: relative;
+    height: 36px;
+    background: #222;
+    border-radius: 3px
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li.on .normal {
+    display: none
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal .name {
+    float: left;
+    padding: 0 0 0 10px;
+    margin: 0 10px 0 0;
+    font-size: 12px;
+    color: #fff;
+    line-height: 34px;
+    text-align: left
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal .game {
+    float: left;
+    font-size: 12px;
+    color: #fff;
+    font-weight: 700;
+    line-height: 34px;
+    text-align: left
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal .money {
+    position: absolute;
+    right: 8px;
+    top: 0;
+    font-size: 12px;
+    font-family: NotoSansKRBold;
+    color: #fff;
+    line-height: 34px
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal .thumb {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    top: -20px;
+    right: -106px;
+    z-index: 3
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .normal .thumb img {
+    width: 100%
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 190px;
+    padding: 25px 20px 0 180px;
+    box-sizing: border-box
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li.on .hoverbox {
+    display: block
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .img_money {
+    display: none
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .name {
+    position: absolute;
+    top: 35px;
+    left: 180px;
+    font-size: 13px;
+    color: #fff;
+    line-height: 1.8;
+    text-align: left
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .money {
+    position: absolute;
+    top: 60px;
+    left: 180px;
+    font-size: 15px;
+    color: var(--main-color)
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .money1 {
+    position: absolute;
+    top: 73px;
+    left: 180px;
+    font-size: 15px;
+    color: var(--main-color)
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .money2 {
+    position: absolute;
+    top: 85px;
+    left: 180px;
+    font-size: 15px;
+    color: var(--main-color)
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .game {
+    position: absolute;
+    top: 107px;
+    left: 180px;
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.8;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-wrap: normal;
+    width: 190px;
+    overflow: hidden
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .edge {
+    position: absolute;
+    top: 136px;
+    left: 180px;
+    display: block;
+    width: 80px;
+    height: 28px;
+    border: 1px solid #fff;
+    color: #fff;
+    text-align: center;
+    line-height: 28px;
+    box-sizing: border-box
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .edge:after {
+    content: 'PLAY';
+    position: absolute;
+    top: 0;
+    left: 23px;
+    display: block
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .edge:hover {
+    border: 1px solid #fff;
+    background: #fff
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .edge:hover:after {
+    content: 'PLAY';
+    position: absolute;
+    top: 0;
+    left: 23px;
+    display: block;
+    color: #000
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .thumb {
+    position: absolute;
+    top: 25px;
+    left: 20px
+}
+
+.main_section .contents .status .jackpot .jackpot_list>li .hoverbox .thumb img {
+    width: 140px;
+    height: 140px;
+    border-radius: 10px
+}
+
+.main_section .contents .recent {
+    position: relative;
+    width: 1148px;
+    margin: 0 auto
+}
+
+.main_section .contents .recent .titlebox .favorbox_main {
+    position: absolute;
+    left: 50%;
+    top: 24px;
+    margin-left: -100px
+}
+
+.main_section .contents .recent .recent_sl {
+    margin-top: 8px
+}
+
+.main_section .contents .recent .recent_sl .sl li {
+    float: left;
+    border: 1px solid #767676
+}
+
+.main_section .contents .recent .recent_sl .bx-controls-direction>a {
+    position: absolute;
+    display: block;
+    width: 54px;
+    height: 54px;
+    top: 50%;
+    font-size: 0
+}
+
+.main_section .contents .recent .recent_sl .bx-controls-direction>a.bx-prev {
+    left: -90px;
+    background: url(/img/game/caniso/bt_snb_prev2.jpg) 0 0 no-repeat
+}
+
+.main_section .contents .recent .recent_sl .bx-controls-direction>a.bx-prev:hover {
+    background: url(/img/game/caniso/bt_snb_prev2_on.jpg) 0 0 no-repeat
+}
+
+.main_section .contents .recent .recent_sl .bx-controls-direction>a.bx-next {
+    right: -90px;
+    background: url(/img/game/caniso/bt_snb_next2.jpg) 0 0 no-repeat
+}
+
+.main_section .contents .recent .recent_sl .bx-controls-direction>a.bx-next:hover {
+    background: url(/img/game/caniso/bt_snb_next2_on.jpg) 0 0 no-repeat
+}
+
+.main_section .contents .recent .tabcontainer>div.on {
+    display: block
+}
+
+.ca_best {
+    background: url(/img/game/casino/flag_best.png) 0 0 no-repeat;
+    width: 112px;
+    height: 82px;
+    position: absolute;
+    top: -1px;
+    left: -4px;
+    font-size: 0;
+    text-indent: -999px;
+	z-index:1;
+}
+
+.ca_hot {
+    background: url(/img/game/casino/flag_hot.png) 0 0 no-repeat;
+    width: 112px;
+    height: 82px;
+    position: absolute;
+    top: -1px;
+    left: -4px;
+    font-size: 0;
+    text-indent: -999px;
+	z-index:1;
+}
+
+.ca_new {
+    background: url(/img/game/casino/flag_new.png) 0 0 no-repeat;
+    width: 112px;
+    height: 82px;
+    position: absolute;
+    top: -1px;
+    left: -4px;
+    font-size: 0;
+    text-indent: -999px;
+	z-index:1;
+}
+
+.swiper-slide.swiper-slide-prev img,.swiper-slide.swiper-slide-next img {
+    display: none;
+}

@@ -1,0 +1,942 @@
+@charset "utf-8";
+
+div {margin:0; padding:0; -webkit-box-sizing:border-box; box-sizing:border-box; -moz-box-sizing:border-box; vertical-align:top; -webkit-appearance:none; appearance:none; -moz-appearance:none; resize:none; outline:0}
+
+h1, h2, h3, h4, h5, h6{font-weight:normal; font-size:inherit}
+b, strong{font-weight:bold}
+address, caption, cite, code, dfn, em, var{font-style:normal; font-weight:normal}
+abbr, acronym, img, button{border:0;}
+span,em,strong{vertical-align:top}
+input[type="radio"], input[type="checkbox"] {vertical-align:middle}
+
+ul, ol, dl, li {list-style:none; display:block;}
+li {float:left;}
+
+button{cursor:pointer}
+button, input, select, textarea{border:0 none; outline:0 none; }
+textarea{vertical-align:top; border:solid 1px #ccc}
+
+table{border-collapse:collapse; empty-cells:show; border-spacing:0; table-layout:fixed}
+table caption {overflow:hidden; visibility:hidden; width:0; height:0; font-size:0; line-height:0; text-indent:-9999em}
+fieldset legend{display:block; overflow:hidden; position:absolute; top:-1000em; left:0}
+
+.select {width:145px; height:27px; color:#434343; font-size:12px; border:1px solid #d6d4d4; border-radius:3px; -webkit-border-radius:3px; -moz-border-radius:3px; background:url("../img/common/ico_select.png") 95% 50% no-repeat}
+.select:focus {border-color:#33a6ff}
+
+input.Ipt {height:20px; padding:2px 5px; font-size:12px;color:#674d38; border:1px solid #d6d4d4; border-radius:2px; -webkit-border-radius:2px; -moz-border-radius:2px}
+input.Ipt:focus {border-color:dodgerBlue; box-shadow:0 0 8px 0 dodgerBlue;}
+
+#price{font-weight:bold;font-size:14px; width:144px; line-height:23px;}
+#divd{border:none;font-weight:bold; font-size:14px; line-height:23px;}
+#eprice{border:none;font-weight:bold; font-size:14px; line-height:23px;}
+
+.CartIpt {width:85px;  text-align:right;}
+input.NoIpt {height:24px; padding:2px 5px; background-color:transparent; border:#333333; color:#3CF; font-weight:bold; font-family:'나눔고딕', nanum gothic,'Malgun Gothic','맑은고딕','돋움',Dotum;}
+input.NoIpt:focus {border:#333333;}
+
+
+
+.textarea {width:100%; padding:10px; color:#333; font-size:12px; border:1px solid #d6d4d4; border-radius:2px; -webkit-border-radius:2px; -moz-border-radius:2px}
+.textarea:focus {border-color:#33a6ff}
+
+#Wrap {width:100%;  overflow:auto; display:block; min-width:1400px;}
+
+#Container {width:100%; clear:both;}
+#Container .MainViewer {position:relative; width:100%; min-width:1400px; height:230px; text-align:center; border-bottom:1px solid #313030; background:/*url(/images/my/main_bg.png) top center no-repeat*/ #282727; background-size:cover;}
+#Container .MainViewer .MainVewInner {width:1400px; background-position:70px 30px; height:220px; margin:0px auto;}
+#Container .MainViewer .MainVewInner .MainClock {width:900px; margin-left:200px; padding-top:60px; }
+#Container .MainViewer .LeftImg {position:absolute; top:0; left:0; z-index:100; width:100%; min-width:1400px; position:relative;}
+#Container .MainViewer .RightImg { position:absolute; top:0; right:0; z-index:100;}
+
+#Container .Content { background:#434343; text-align:center; overflow:hidden; display:block; position:relative; height:725px; text-align:center; }
+#Container .Content .ContentInner {width:1400px; margin:50px auto; }
+#Container .Content .ContentA {color:#db533e; float:left; width:49.5%; text-align:left;}
+#Container .Content .ContentB {color:#f9b947; float:right; width:49.5%; text-align:left;}
+#Container .Content .ContentInner p {font-size:26px; font-weight:bold; padding-bottom:10px;}
+
+#LatestTable { border-top:2px solid #282727; border-bottom:1px solid #282727; border-left:1px solid #282727;}
+#LatestTable td { border-right:1px solid #282727; border-bottom:1px solid #282727; font-size:11px; letter-spacing:-1px; word-break:break-all; line-height:26px; height:26px; color:#c9c9c9;}
+#LatestTable .LeagueImg {max-height:17px; margin:5px 3px 0 5px;}
+#LatestTable .over-clip {width:100px; white-space:nowrap; text-overflow:clip; overflow:hidden;}  
+#LatestTable .WinTd {background-color:#007ad8;}
+
+
+
+#ContainerSub {width:100%; background-repeat: repeat;position:relative; display:block; color:#efefef; overflow:hidden; text-align:center; }
+#ContainerSub .Content .ContentLeft {float: left;width: 100%;max-width: 1110px;}
+#ContainerSub .Content .ContentRight {float:right; /*width:210px;*/width:248px; margin-left:20px; display:block; }
+#ContainerSub .Content .ContentRight p {padding:3px 0;}
+#ContainerSub .MidMenu {display:block; overflow:hidden; text-align:right;}
+
+
+#ContainerSubInner {/*width:1240px;*/ width:1378px; margin:0px auto 50px auto; overflow:hidden; display:block; clear:both; }
+#ContainerSubInner .NoticeBar {background-image: url(/images/bgbody.png);background-repeat: repeat; height:43px;}
+
+#ContainerSubInner h1 {color:FC0; font-size:24px; font-weight:bold; padding:15px 0; text-align:left;}
+#ContainerSubInner h2 {color:#fafafa; font-size:14px; font-weight:bold; line-height:230%; clear:both; padding-bottom:10px;}
+#ContainerSubInner h3 {color:#fafafa; font-size:24px; font-weight:bold; float:left; padding-right:20px;}
+#ContainerSubInner h4 {color:#434343; font-size:16px; font-weight:bold; background-color:#f1f1f3; padding:7px 10px; margin:15px 0; text-align:left; clear:both;}
+#ContainerSubInner label {clear:both; display:block; }
+#ContainerSubInner label p {display:block; float:left; line-height:230%;}
+
+
+
+
+#TableBox {font-size:12px;  display:inline-table; margin-top:10px;}
+#TableBox th {background:#434343; color:#fafafa; border-bottom:1px solid #383838; padding:10px 7px; }
+#TableBox td {background:#242323; color:#a3a1a1; border-bottom:1px solid #383838; padding:10px 7px;}
+#TableBox td.TdA {background:#1e1e1e; color:#36C; border-right:1px solid #383838; border-left:1px solid #383838; }
+#TableBox td.TdB {background:#2c2c2c;}
+
+.BoxA {display:block; overflow:hidden; clear:both; margin:20px 0 30px 0; text-align:left; color:#c9c9c9;}
+
+.BoxB {display:block; overflow:hidden; clear:both; margin:20px 0 30px 0; text-align:left; color:#c9c9c9;}
+.BoxB p {background-color:#007ad8; color:#FFF; font-weight:bold; font-size:14px; padding:7px; text-align:left; border-bottom:1px solid #2d2d2d; border-bottom:1px solid #2d2d2d; }
+.BoxB h5 {font-size:14px;  line-height:23px; width:100%; background-color:#425a71; padding:10px; color:#b4d3f2; font-weight:bold; border-radius: 3px 3px 0px 0px;}
+
+.BoxC {display:block; overflow:hidden; clear:both; margin:20px 0 5px 0; text-align:left; color:#c9c9c9;}
+
+
+
+/*베팅*/
+#BetTable { border-top:1px solid #383838; border-bottom:1px solid #383838;}
+#BetTable th { border-right:1px solid #323232; border-bottom:1px solid #383838; background:#242323; text-align:center; vertical-align:middle; line-height:40px; color:#FC0; font-size:15px; height:40px;}
+#BetTable td { border-right:1px solid #282727; border-bottom:1px solid #282727; /*background:#434343;*/ color:#c9c9c9; font-size:13px; padding:11px 0;}
+#BetTable .Betleague {background:#74f7f178; border-radius: 8px 8px 0px 0px / 8px 8px 0px 0px; solid #656565; border-bottom:1px solid #121212; padding-top:4px; padding-bottom:4px; padding-left:7px; color:#FFF; font-weight:bold;line-height:19px;}
+#BetTable .Betleague4 {background:#1d1d1d; border-top:5px solid #333; border-bottom:5px solid #1b1b1b; padding-top:5px; padding-bottom:2px; padding-left:7px; color:#FFF; font-weight:bold;}
+
+#BetTable .Power{}
+#BetTable .Power td{border-right:1px solid #474747; border-bottom:1px solid #474747; padding-top:15px; padding-bottom:15px; color:#}
+
+#BetTable .no_border {border-right:none;}
+
+#BetTableA { border-top:1px solid #383838; border-bottom:1px solid #383838;}
+#BetTableA th { border-right:1px solid #323232; border-bottom:1px border-top:1px solid #383838; background:#242323;  line-height:140%;  color:#FC0; font-size:13px; vertical-align:middle!important;}
+#BetTableA td { border-right:1px solid #282727; border-bottom:1px border-top:1px solid #282727; line-height:140%; color:#c9c9c9; font-size:13px; vertical-align:middle !important;}
+#BetTableA .no_border {border-right:none;}
+
+
+
+
+.btlist { background-color: #1c1c1c; }
+.guess { color : #ff00b4; font-weight: bold;}
+.noguess { color: #837beb; font-weight: bold;} 
+.finish { background-color: #400000; } /* 마감 */
+.einish { background-color: #2e2e2e; } /* 베팅마감시 */
+.ginish { background-color: #232323; } /* 대기1 */
+.jinish { background-color: #313131; } /* 베팅 */
+.minish { background-color: #333333; } /* 베팅 */
+
+
+.BetType {margin:0 auto;}
+.BetType td {}
+.BetType a:link {display:block; font-size:11px; height:70px; width:80px; text-align:center; color:#fff; }
+.BetType a:visited {color:#fff; }
+.BetType a:hover {/*background:#232323; color:#bbe3ff;*/ }
+
+.BetType img {padding-top:3px; padding-bottom:7px;}
+.BetTypeA {display:block; overflow:hidden; margin:20px 0 10px 0;}
+
+.PageBox {text-align:center; clear:both; overflow:hidden; display:block; margin-top:30px;}
+.PageBox span {padding:0 10px;} 
+.PageBox a {color:#FFF;}
+
+/*베팅카트*/
+#CartBox {clear:both; display:block; overflow:hidden; /*width:209px;*/width:247px;}
+#CartBox .CartBoxTop {margin-top: 20px;background-color: #ff0000;height: 47px;text-align: right;border-top-left-radius: 10px;border-top-right-radius: 10px;}
+#CartBox .CartBoxTop span {padding-right:5px;}
+#CartBox .CartBoxInner {clear: both;display: block;overflow: hidden;width: 246px;box-shadow: 5px 5px 5px -4px #615a5a;background: #f8f8f8 !important;padding-left: 7px;padding-right: 7px;}
+#CartBox .CartBoxInner ul {}
+#CartTable th { font-size:12px; color:#000; font-weight:bold; line-height:21px;}
+#CartTable td { font-size:12px; color:#000; font-weight:bold; line-height:21px;}
+#CartTable .Tright{ font-size:14px; }
+
+/*베팅게임*/
+.cartDiv{
+    position: relative;
+    margin: 4px 8px 0px 0px;
+    background-color: #dfdfdf;
+    box-shadow: rgba(0, 0, 0, 0.35) -3px 6px 6px -3px;
+    padding: 0.3rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(58, 58, 66);
+    border-image: initial;
+    border-radius: 5px;
+}
+#CartTable2{ background-color: #dfdfdf; border-radius:5px}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) { /*크롬만 익스에서 제대로 안먹힘*/
+	#CartTable2 tr:first-child td:first-child{border-radius:4px 0 0 0;}
+	#CartTable2 tr:first-child td:last-child{border-radius:0 4px 0 0;}
+	#CartTable2 tr:last-child td:first-child{border-radius:0 0 0 4px;}
+	#CartTable2 tr:last-child td:last-child{border-radius:0 0 4px 0;}
+}
+
+#CartTable2 td {
+	font-size: 13px; 
+	font-weight:bold;
+	line-height:25px;
+	height:25px;}
+
+.CartTd1 {color: #000;}
+.CartTd2 {color: #000; background-color:#dad6d6}
+.CartTd3 li{
+	position: relative;
+    color:#000;
+    background-color:#dad6d6;
+    border-radius: 5px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(70, 70, 80);
+    border-image: initial;
+    text-align: center;
+}
+.CartTd3 .betSel{
+	background-color:#ff5050;
+	color: rgb(0, 0, 0);
+	border-color: #171790;
+}
+
+.kjlhRI {
+    position: relative;
+    width: 25px;
+    height: 25px;
+    font-size: 1.5rem;
+    color: #fff;
+    background-color: rgb(46, 46, 53);
+    box-shadow: rgba(0, 0, 0, 0.35) -3px 6px 6px -3px;
+    cursor: pointer;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(58, 58, 66);
+    border-image: initial;
+    border-radius: 5px;
+    outline: none;
+}
+
+.kjlhRI::before, .kjlhRI::after {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 60%;
+    top: 50%;
+    left: 50%;
+    background-color:#fff;
+}
+
+.kjlhRI::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.kjlhRI::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.remove-market {
+    position: absolute;
+    top: -3px;
+    right: -1px;
+}
+
+
+.ResultBox {display:block; overflow:hidden;  margin:0px 0 5px 0; background-color:#222; padding:15px 0px; height:60px;}
+.ResultBox li span {padding-right:15px; padding-left:15px;}
+
+.bet_slip{ 
+	float: left;
+    color: #fff;
+    font-weight: bold;
+    font-size: 23px;
+    padding-left: 17px;
+    line-height: 15px;
+	padding-top:5px;}
+
+/*게시판*/
+.Bno{padding-top:8px;}
+.Bsubject img { max-height:20px;}
+.BoardBet {background-color:#1c1c1c; display:block; overflow:hidden; margin-bottom:30px; }
+
+
+#BankBox {clear:both; display:block; overflow:hidden; width:209px; margin-bottom:20px;}
+#BankBox .BankBoxTop {background-color:#806047; border-bottom:1px solid #9e7e65; text-align:left; color:#ece0d1; font-size:14px; font-weight:bold; padding:7px;}
+
+#BankBox .BankBoxInner {clear:both; display:block; overflow:hidden; background-color:#ece0d1; border-top:1px solid #d5c4af; border-bottom:1px solid #6f4e35; padding:7px; text-align:left; color:#674d38; }
+#BankBox .BankBoxInner label {border-bottom:2px solid #a8866b; padding:7px 0; line-height:17px; }
+#BankBox .BankBoxInner label span {font-size:11px; }
+#BankBox .BankBoxInner label h6 {font-size:12px; padding:0px; font-weight:bold; width:100%; border-bottom:1px solid #d5c4af; margin-bottom:5px; }
+
+
+
+
+/*메인*/
+
+
+
+
+
+
+/*하단*/
+
+#Footer {width:100%; background:#2f2f32; text-align:center;}
+#Footer .FooterInner {width:1400px; padding:10px 0; display:block; margin:0 auto;  background-position:0px 30px; font-family:Arial, Helvetica, sans-serif;}
+#Footer p {padding-bottom:10px; color:#999; font-weight:700; font-size:12px; text-align:center;}
+#Footer .Copyright {line-height:21px; display:inline-block; color:#8a8b8d; font-size:11px; text-align:center;}
+
+
+
+
+
+
+
+/*공용*/
+.Left {float:left;}
+.Right {float:right;}
+.Tleft {text-align:left;}
+.Tright {text-align:right;}
+.Tcenter {text-align:center;}
+
+
+.F18 {font-size:18px;}
+.F14 {font-size:14px;}
+.F13 {font-size:13px;}
+.F12 {font-size:12px;}
+.F11 {font-size:11px;}
+
+
+.p7 {padding-left:7px; padding-right:7px;}
+.p10 {padding:10px;}
+
+
+.Bold {font-weight:bold;}
+.700 {font-weight:700;}
+.900 {font-weight:900;}
+
+.Red {color:#ff0000;}
+.Red a {color:#ff0000;}
+.Red a:hover{color:#fd575c;}
+
+.Sky {color:#0096a3;}
+.Sky a {color:#0096a3;}
+.Sky a:hover{color:#68e6f1;}
+
+.Orange {color:#FE7200;}
+.Orange a {color:#FE7200;}
+.Orange a:hover{color:#ff9641;}
+
+.Yellow {color:#FC0;}
+.Yellow a {color:#FC0;}
+.Yellow a:hover{color:#f8dd70;}
+
+.Green1 {color:#74cd00;}
+.Green1 a {color:#74cd00;}
+.Green1 a:hover{color:#87e95b;}
+
+.Pink {color:#ff00b4;}
+.Pink a {color:#ff00b4;}
+.Pink a:hover {color:#ff5dcf;}
+
+.Blue1 {color:#007AD8;}
+.Blue1 a {color:#007AD8;}
+.Blue1 a:hover {color:#005ca3;}
+
+.White {color:#FFF;}
+.White a {color:#FFF;}
+.White a:hover {color:#e8f9ff;}
+
+.Gray {color:#e0f2ff;}
+.Gray a {color:#e0f2ff;}
+.Gray a:hover {color:#81919e;}
+
+.Black {color:#000;}
+.Black a {color:#000;}
+.Black a:hover {color:#222;}
+
+.Navy {color:#6d6d8c;}
+.Navy a {color:#6d6d8c;}
+.Navy a:hover {color:#51516d;}
+
+.text-yellow{color:#FFA604;}
+
+
+/* 버튼 */
+.button {
+  border: 0 none;
+  border-radius: 2px 2px 2px 2px;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-block;
+  line-height:100%;
+
+  text-transform: none;
+  transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -webkit-transition: all 0.3s ease 0s;
+  /* auto */
+  text-align: center;
+  /* DELETE WHEN WIDTH AUTO */
+}
+
+.button.red1 {
+  background: none repeat scroll 0 0 #E0645C;
+  color: #FFFFFF;
+}
+.button.red1:hover {
+  background: none repeat scroll 0 0 #999999;
+  color: #FFFFFF;
+}
+.button.dark {
+  background: none repeat scroll 0 0 #444444;
+  color: #FFFFFF;
+}
+.button.dark:hover {
+  background: none repeat scroll 0 0 #2DB6CF;
+  color: #FFFFFF;
+}
+.button.light {
+  background: none repeat scroll 0 0 #999999;
+  color: #FFFFFF;
+}
+.button.light:hover {
+  background: none repeat scroll 0 0 #444444;
+  color: #FFFFFF;
+}
+.button.nyellow {
+  background: none repeat scroll 0 0 #f2bc00;
+  color: #FFFFFF;
+}
+.button.nyellow:hover {
+  background: none repeat scroll 0 0 #444444;
+  color: #FFFFFF;
+}
+.button.green {
+  background: none repeat scroll 0 0 #46b98a;
+  color: #FFFFFF;
+}
+.button.green:hover {
+  background: none repeat scroll 0 0 #444444;
+  color: #FFFFFF;
+}
+.button.blue {
+  background: none repeat scroll 0 0 #2DB6CF;
+  color: #FFFFFF;
+}
+.button.blue:hover {
+  background: none repeat scroll 0 0 #444444;
+  color: #FFFFFF;
+}
+
+
+
+.BtnLogin {
+  border: 0 none;
+  border-radius: 0px 0px 3px 3px;
+  color: #425a71;
+  cursor: pointer;
+  display: inline-block;
+  line-height:100%;
+  font-size:16px;
+  font-weight:bold;
+  text-transform: none;
+  transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -webkit-transition: all 0.3s ease 0s;
+  letter-spacing:1.8;
+  /* auto */
+  text-align: center;
+  /* DELETE WHEN WIDTH AUTO */
+
+  background: none repeat scroll 0 0 #b4d3f2;
+  background-position:45px 10px;
+  width:100%;
+  margin-bottom:20px;
+  padding:16px 0;
+}
+.BtnLogin:hover {
+  background: none repeat scroll 0 0 #425a71;
+  background-position:30px 10px;
+  color: #b4d3f2;
+}
+
+
+.BtnBet {
+  margin-top:4px;
+  box-shadow:inset 0px 1px 0px 0px #bee2f9;
+  background-color:#ff0000;
+  border-radius:6px;
+  display:inline-block;
+  line-height:100%;
+  cursor:pointer;
+  color:#fff;
+  font-size:16px;
+  font-weight:bold;
+  text-transform: none;
+  padding:15px 0 15px 0;
+  text-decoration:none;
+  text-align: center;
+  width:100%;
+  margin-bottom:4px;
+}
+.BtnBet:hover {
+  background:linear-gradient(to bottom, #ff5050 5%, #ff5050 100%);
+  background-color:#ff5050;
+  color:#fff;
+}
+.BtnBet:active {
+	position:relative;
+	top:1px;
+}
+
+
+
+.BtnNavy {
+	-moz-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #007dc1), color-stop(1, #0061a7));
+	background:-moz-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-webkit-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-o-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-ms-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:linear-gradient(to bottom, #007dc1 5%, #0061a7 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#007dc1', endColorstr='#0061a7',GradientType=0);
+	background-color:#007dc1;
+	-moz-border-radius:2px;
+	-webkit-border-radius:2px;
+	border-radius:2px;
+	border:1px solid #124d77;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	text-decoration:none;
+}
+.BtnNavy:hover {
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #0061a7), color-stop(1, #007dc1));
+	background:-moz-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-webkit-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-o-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-ms-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:linear-gradient(to bottom, #0061a7 5%, #007dc1 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#0061a7', endColorstr='#007dc1',GradientType=0);
+	background-color:#0061a7;
+}
+.BtnNavy:active {
+	position:relative;
+	top:1px;
+}
+
+
+
+
+.BtnS {padding:3px 10px; font-size:11px;}
+.BtnM {padding:7px 25px; font-size:12px; font-weight:bold;}
+.BtnL {padding:15px 50px; font-size:14px; font-weight:bold;}
+.BtnXL {padding:30px 75px; font-size:16px; font-weight:bold;}
+
+
+.cartCbtn { 
+	width: 74px;
+    height: 25px;
+    margin:0 0 3px 0;
+	line-height:20px;
+}
+
+/*메인화면*/
+.mainbox{width:1400px; margin:0 auto;}
+	/*.mainbox .box{width:250px; height:250px; float:left; padding:10px;}*/
+	.mainbox .box{width:200px; height:215px; float:left; margin-top:25px;}
+	.mainbox .box > a > img{width:180px; height:190px;}
+
+.pop_icon{position: relative;}
+.pop_icon:hover{border: 1px solid #deb879; border-radius: 10px; box-sizing: border-box;}
+.pop_icon:hover .sub_play_bg, .pop_icon:hover .sub_play_bg02{opacity: 1;}
+.sub_play_bg{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	z-index: 10;
+	background: url('/images/mainicon/sub_play_bg.png') center center no-repeat;
+	background-size: 100% 100%;
+	opacity: 0;
+	transition: .7s;
+}
+.sub_play_bg02{
+	position: absolute;
+	z-index: 20;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	opacity: 0;
+	transition: .7s;
+}
+	
+/*분석*/
+/* 마스크 뛰우기 */
+#mask {  
+    position:absolute;  
+    z-index:9000;  
+    background-color:#000;  
+	display:none;  
+    left:0;
+    top:0;
+} 
+/* 팝업으로 뜨는 윈도우 css  */ 
+.window{
+    display: none;
+    position:fixed;  
+    left:50%;
+    top:100px;
+    margin-left: -447px;
+    width:894px;
+    height:700px;
+    background-color:#FFF;
+    z-index:10000;   
+ }
+
+#score_loading{
+	width:100%; height:100%; background-color:#fff;position:absolute; z-index:100;
+}
+
+#score_loading > img {
+	width: 80px;
+	height: 80px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin: -40px 0px 0 -40px;
+}
+
+.close > p{
+	text-align: center;
+	color: #fff;
+	background: #2d5191;
+	padding: 10px;
+	font-weight: bold;
+	font-size: 13px;	
+}	
+
+
+/**
+ * ================================
+ * slideThree
+ * ================================
+ */
+
+.slideThree > section input[type="checkbox"] {
+    visibility: hidden;
+}
+
+.slideThree > section {
+    width: 82px;
+   display: inline-block;
+    position: relative;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset;
+}                               
+
+.ANIMATE {
+    width: 80px;
+    height: 26px;
+    background: #333;
+    border-radius: 50px;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.5), 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.ANIMATE:before,
+.ANIMATE:after {
+    position: absolute;
+    z-index: 0;
+    font:bold 12px/26px Arial, sans-serif;
+    color: #fff;
+}
+.ANIMATE:before {
+    content: 'ON';
+    color: #27ae60;
+    position: absolute;
+    left: 10px;
+}
+.ANIMATE:after {
+    content: "OFF";
+    right: 10px;
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, .15);
+}
+.ANIMATE label {
+    display: block;
+    width: 34px;
+    height: 20px;
+    cursor: pointer;
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    z-index: 1;
+    background: #fcfff4;
+    border-radius: 50px;
+    background: -webkit-linear-gradient(top, #fcfff4 0%, #dfe5d7 40%, #b3bead 100%);
+    background: linear-gradient(to bottom, #fcfff4 0%, #dfe5d7 40%, #b3bead 100%);
+    box-shadow: inset 0 -2px 1px 0 rgba(0, 0, 0, 0.5);
+    -webkit-transition: all .4s ease;
+    transition: all .4s ease;
+}
+.ANIMATE input[type="checkbox"]:checked + label {
+    left: 43px;
+}
+.pagination {
+    display: inline-block;
+    padding-left: 0;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.pagination>li {
+    display: inline;
+}
+
+
+.pagination>li>a, .pagination>li>span {
+    position: relative;
+    float: left;
+    padding: 6px 12px;
+    margin-left: -1px;
+    line-height: 1.42857143;
+    color: #428bca;
+    text-decoration: none;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+.pagination-sm>li>a, .pagination-sm>li>span {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.pagination>.active>a, .pagination>.active>span, .pagination>.active>a:hover, .pagination>.active>span:hover, .pagination>.active>a:focus, .pagination>.active>span:focus {
+    z-index: 2;
+    color: #fff;
+    cursor: default;
+    background-color: #428bca;
+    border-color: #428bca;
+}
+
+.pagination>li:first-child>a, .pagination>li:first-child>span {
+    margin-left: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.pagination-sm>li:first-child>a, .pagination-sm>li:first-child>span {
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+.btn .dropdown { 
+	
+	position: absolute;
+    /* top: 100%; */
+    /* left: 0; */
+	color:#000;
+    z-index: 100;
+    background: #FFFFFF;
+    width: 150px;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: 0.3s ease;
+    transition: 0.3s ease;
+
+} 
+.btn:focus .dropdown, .btn:active .dropdown { 
+	-webkit-transform: translate(0, 20px); 
+	transform: translate(0, 20px); 
+	opacity: 1; 
+	visibility: visible; 
+}
+
+.dropdown li{
+
+	float:none;
+
+}
+
+
+/*다중선택 박스*/
+input[type=checkbox].css-checkbox {
+	position:absolute; 
+	z-index:-1000; 
+	left:-1000px; 
+	overflow: hidden; 
+	clip: rect(0 0 0 0); 
+	height:1px; width:1px; 
+	margin:-1px; padding:0; 
+	border:0;
+}
+
+input[type=checkbox].css-checkbox + label.css-label {
+	/*padding-left:33px;
+	height:28px;
+	display:inline-block;
+	line-height:28px;
+	cursor:pointer;
+	vertical-align:middle;
+	*/
+	background-repeat:no-repeat;
+	background-position: 0 0;
+	font-size:14px;
+	background-size: 16px;
+	padding-left: 20px;
+	margin-left: 15px;
+	line-height: 16px;
+	display: inline !important;
+}
+
+input[type=checkbox].css-checkbox:checked + label.css-label {
+	background-position: 0 -16px;
+}
+label.css-label {
+	background-image:url(/img_kan/csscheckbox.png);
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+
+/* 셀렉트 튜닝 */
+.dropdown2 {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  background: #f2f2f2;
+  border: 1px solid;
+  border-color: white #f7f7f7 whitesmoke;
+  border-radius: 3px;
+  background-image: -webkit-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+  background-image: -moz-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+  background-image: -o-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+  background-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.06));
+  -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+}
+
+.dropdown2:before, .dropdown2:after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 4px;
+  right: 10px;
+  width: 0;
+  height: 0;
+  border: 4px dashed;
+  border-color: #888888 transparent;
+  pointer-events: none;
+}
+
+.dropdown2:before {
+  border-bottom-style: solid;
+  border-top: none;
+}
+
+.dropdown2:after {
+  margin-top: 7px;
+  border-top-style: solid;
+  border-bottom: none;
+}
+
+.sel {
+  position: relative;
+  width: 130%;
+  margin: 0;
+  padding: 2px 8px 0px 10px;
+  line-height: 16px;
+  font-size: 12px;
+  color: #62717a;
+  text-shadow: 0 1px white;
+  background: #f2f2f2; /* Fallback for IE 8 */
+  background: rgba(0, 0, 0, 0) !important; /* "transparent" doesn't work with Opera */
+  border: 0;
+  border-radius: 0;
+  -webkit-appearance: none;
+}
+
+.sel:focus {
+  z-index: 3;
+  width: 100%;
+  color: #394349;
+  outline: 2px solid #49aff2;
+  outline: 2px solid -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+
+.sel > option {
+  margin: 3px;
+  padding: 6px 8px;
+  text-shadow: none;
+  background: #f2f2f2;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* Fix for IE 8 putting the arrows behind the select element.*/
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+	.sel{padding-top:0px;}
+}
+.lt-ie9 .dropdown2 {
+  z-index: 1;
+}
+
+.lt-ie11 .sel {
+  z-index: -1;
+}
+
+.lt-ie9 .sel:focus {
+  z-index: 3;
+}
+
+.TextCancle {
+	text-decoration: line-through; color: red !important;
+}
+
+.title-info {
+    color: #3574a7;
+    /* background-color: #b7dbf9; */
+    border-color: #a5d3f7;
+}
+/* 지금부터 */
+#notice_tb td{text-align:center; border:none;}
+#notice_tb .notice_subj{background-color:#ffcc00; border-radius:8px 8px 0px 0px / 8px 8px 0px 0px; color:#fff;border:none; height:32px; line-height:32px; padding:0 0 0 7px; text-align:left; font-weight:bold; font-size: 13px;}
+#notice_tb .top_notice{background:#434343;font-weight:bold;color:#c9c9c9;font-size:13px;padding:8px 0;}
+#prematch{/*background-color:#272c32;padding:10px 10px 5px 10px;*/}
+.prematch_div{/* padding-bottom: 10px; */margin-bottom: 20px;background-color: #ff5050;position: relative;border-top-left-radius: 10px;border-top-right-radius: 10px;border-bottom-left-radius: 10px;border-bottom-right-radius: 10px;background: #f8f8f8 !important;/* box-shadow: 0 4px 5px -4px #262626!important; */margin-top: 20px;}
+.league_div{font-size: 13px;font-weight: bold;background-color: #dfdfdf;height: 40px;line-height: 40px;color: #000;padding: 0 15px 0 20px;border-top-left-radius: 10px;border-top-right-radius: 10px;}
+.league_div .sport_img{width:17px;height:17px;margin-right:7px;vertical-align:middle;}
+.league_div .league_img{width:25px;height:17px;margin-right:3px;vertical-align:middle;}
+.league_div .gtime{float:right;}
+ .multi_game_toggle_flus{display: inline-block;width: 857px;height: 32px;background-color: #ff0000;line-height: 32px;border-radius: 6px;text-align: center;color: #fff;font-size: 13px;cursor: pointer;margin: 4px 134px;}
+.all_game_toggle, .multi_game_toggle{display:inline-block;width:64px;height:24px;line-height:24px;text-align:center;background-color:#ff0000;border-radius:6px;cursor:pointer;color:#fff;margin-top:-2px;font-size:12px}
+.game_div{margin-top:4px;}
+.game_div .game_name{display:inline-block;border-radius:6px;width:130px;height:32px;line-height:32px;text-align:center;font-size:13px;color:#000}
+.game_div .bet_div{display:inline-block;width:360px;height:32px;background-color:#dad6d6;line-height:32px;border-radius:6px;text-align:center;padding:0 30px;color:#000;font-size:13px;cursor:pointer;}
+.game_div .bet_div:hover, .game_div .bonus_div:hover, .game_div .focus{background: #ff5050 !important;}
+.game_div .bonus_div{display: none;height: 32px;line-height: 30px;border-radius: 6px;text-align: center;padding: 0 16px;color: #000;font-size: 13px;cursor: pointer;border: 2px solid #dad6d6 !important;}
+.bonus_div .odds{margin-left:10px;}
+.game_div .game_tie{width:130px;}
+.game_div .not_click, .game_div .not_click:hover, .game_div .not_click .odds{background-color:#dad6d6;cursor:default;color:#000;box-shadow: inset 0 0 0 0;pointer-events: none;}
+.game_disable .bet_div{background-color:#dad6d6;cursor:default;color:#000;box-shadow: inset 0 0 0 0;pointer-events: none;}
+.game_div .analysis{display:inline-block;text-align:center;width:88px;height:32px;padding-top:6px;}
+.g_item2{display:none;}	
+.odds{color:#000;}
+.bet_chk{display:none;}
+.bet_div .home_img{float:left;width: 20px;height: 20px;margin: 6px 0 0 10px;}
+.bet_div .away_img{float:right;width: 20px;height: 20px;margin: 6px 10px 0 0;}
+#CartTable2 .home_img {width: 20px;height: 20px;margin-right: 7px;vertical-align: middle;}
+#CartTable2 .away_img{width: 20px;height: 20px;margin-right: 7px;vertical-align: middle;}	
+.CartTd3 ul li{width:33.33%;margin-top:1px;}
+.wait::before {content: "";position: absolute;margin: 15px 0 0 133px;width: 887px;height: 1px;background: red;}
+.wait .bet_div{background-color: #dad6d6; color: #-000;}
+.wait .bet_div:hover{background-color: #dad6d6; cursor: default; color: #000;}
+.game_div #tw_777{display:inline-block}.game_div #tt_777{display:inline-block}.game_div #tl_777{display:inline-block}.game_div .bonus_div{width: 283px;}

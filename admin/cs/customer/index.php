@@ -1,0 +1,202 @@
+<?php
+include_once('../../../admin/admin_head.php'); 
+?>
+<div class="admin_contents">
+	<div class="content__wrapper content_cs_customer">
+		<div class="title-area">
+			<div class="title">
+				고객 센터
+			</div>
+		</div>
+		<div class="content-area">
+			<div class="filter_area">
+				<div class="row">
+					<div class="easy_filter_group">
+						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>3달</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>1달</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>일주일</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>어제</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>오늘</span></button>
+					</div>
+					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
+						<div class="ant-picker-input ant-picker-input-active">
+							<input readonly="" placeholder="시작일" size="12" autocomplete="off" value="2024-02-26">
+						</div>
+						<div class="ant-picker-range-separator">
+							~
+						</div>
+						<div class="ant-picker-input">
+							<input readonly="" placeholder="종료일" size="12" autocomplete="off" value="2024-02-26">
+						</div>
+						<div class="ant-picker-active-bar" style="left: 0px; width: 121px; position: absolute;">
+						</div>
+						<span class="ant-picker-suffix"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path fill="none" d="M0 0h24v24H0V0z"></path><path d="M7 11h2v2H7v-2zm14-5v14c0 1.1-.9 2-2 2H5a2 2 0 01-2-2l.01-14c0-1.1.88-2 1.99-2h1V2h2v2h8V2h2v2h1c1.1 0 2 .9 2 2zM5 8h14V6H5v2zm14 12V10H5v10h14zm-4-7h2v-2h-2v2zm-4 0h2v-2h-2v2z"></path></svg></span><span class="ant-picker-clear" role="button"><span role="img" aria-label="close-circle" class="anticon anticon-close-circle"><svg fill-rule="evenodd" viewbox="64 64 896 896" focusable="false" data-icon="close-circle" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"></path></svg></span></span>
+					</div>
+					<input placeholder="검색(닉네임, 아이디, 회원고유번호, 제목, 내용, 답변)" class="ant-input ant-input-sm css-1x5bhkn filter_area_search_input" type="text" value="" style="width: 300px; margin-right: 5px;"><button type="button" class="ant-btn css-1x5bhkn ant-btn-default filter_area_btn_default" style="width: 100px; background: linear-gradient(rgb(0, 134, 204), rgb(0, 69, 204));"><span>검색</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-primary filter_area_btn_refresh"><span>새로고침</span></button>
+				</div>
+				<div class="row">
+					<div class="part">
+						<div class="top_label">
+							정렬
+						</div>
+						<div class="ant-radio-group ant-radio-group-outline filter_area_radio_normal css-1x5bhkn">
+							<label class="ant-radio-wrapper ant-radio-wrapper-checked css-1x5bhkn"><span class="ant-radio ant-wave-target ant-radio-checked"><input class="ant-radio-input" type="radio" value="[]" checked=""><span class="ant-radio-inner"></span></span><span>전체</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="[3,4]"><span class="ant-radio-inner"></span></span><span>일반회원</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="[1,5]"><span class="ant-radio-inner"></span></span><span>대기/테스트회원</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="[2]"><span class="ant-radio-inner"></span></span><span>무료회원</span></label>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="ant-table-wrapper css-1x5bhkn">
+				<div class="ant-spin-nested-loading css-1x5bhkn">
+					<div class="ant-spin-container">
+						<div class="ant-table ant-table-small ant-table-empty ant-table-ping-right ant-table-layout-fixed ant-table-scroll-horizontal">
+							<div class="ant-table-container">
+								<div class="ant-table-content" style="overflow: auto hidden;">
+									<table style="width: 1600px; min-width: 100%; table-layout: fixed;">
+									<colgroup><col style="width: 100px;"><col style="width: 50px;"><col style="width: 500px;"><col style="width: 100px;"><col style="width: 110px;"><col style="width: 110px;"><col style="width: 170px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 110px;"><col style="width: 110px;"></colgroup>
+									<thead class="ant-table-thead">
+									<tr>
+										<th class="ant-table-cell customer_service_status ant-table-cell-ellipsis" title="상태" scope="col" style="text-align: center;">
+											상태
+										</th>
+										<th class="ant-table-cell customer_service_no ant-table-cell-ellipsis" title="No" scope="col" style="text-align: center;">
+											No
+										</th>
+										<th class="ant-table-cell customer_service_content ant-table-cell-ellipsis" title="제목" scope="col" style="text-align: left;">
+											제목
+										</th>
+										<th class="ant-table-cell access_domain ant-table-cell-ellipsis" title="접속도메인" scope="col" style="text-align: center;">
+											접속도메인
+										</th>
+										<th class="ant-table-cell user_nickname ant-table-cell-ellipsis" title="닉네임" scope="col" style="text-align: center;">
+											닉네임
+										</th>
+										<th class="ant-table-cell user_id ant-table-cell-ellipsis" title="아이디" scope="col" style="text-align: center;">
+											아이디
+										</th>
+										<th class="ant-table-cell personal_account ant-table-cell-ellipsis" title="전용계좌" scope="col" style="text-align: center;">
+											전용계좌
+										</th>
+										<th class="ant-table-cell user_id_array ant-table-cell-ellipsis" title="상위" scope="col" style="text-align: center;">
+											상위
+										</th>
+										<th class="ant-table-cell reg_date ant-table-cell-ellipsis" title="작성일" scope="col" style="text-align: center;">
+											작성일
+										</th>
+										<th class="ant-table-cell reply_read_date ant-table-cell-ellipsis" title="답변읽은날짜" scope="col" style="text-align: center;">
+											답변읽은날짜
+										</th>
+										<th class="ant-table-cell ip ant-table-cell-ellipsis" title="아이피" scope="col" style="text-align: center;">
+											아이피
+										</th>
+										<th class="ant-table-cell manage ant-table-cell-ellipsis" title="관리" scope="col" style="text-align: center;">
+											관리
+										</th>
+									</tr>
+									</thead>
+									<tbody class="ant-table-tbody">
+									<tr aria-hidden="true" class="ant-table-measure-row" style="height: 0px; font-size: 0px;">
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+										<td style="padding: 0px; border: 0px; height: 0px;">
+											<div style="height: 0px; overflow: hidden;">
+												&nbsp;
+											</div>
+										</td>
+									</tr>
+									<tr class="ant-table-placeholder">
+										<td class="ant-table-cell" colspan="12">
+											<div class="ant-table-expanded-row-fixed" style="width: 1900px; position: sticky; left: 0px; overflow: hidden;">
+												<div class="css-1x5bhkn ant-empty ant-empty-normal">
+													<div class="ant-empty-image">
+														<svg width="64" height="41" viewbox="0 0 64 41" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 1)" fill="none" fill-rule="evenodd"><ellipse fill="#f5f5f5" cx="32" cy="33" rx="32" ry="7"></ellipse><g fill-rule="nonzero" stroke="#d9d9d9"><path d="M55 12.76L44.854 1.258C44.367.474 43.656 0 42.907 0H21.093c-.749 0-1.46.474-1.947 1.257L9 12.761V22h46v-9.24z"></path><path d="M41.613 15.931c0-1.605.994-2.93 2.227-2.931H55v18.137C55 33.26 53.68 35 52.05 35h-40.1C10.32 35 9 33.259 9 31.137V13h11.16c1.233 0 2.227 1.323 2.227 2.928v.022c0 1.605 1.005 2.901 2.237 2.901h14.752c1.232 0 2.237-1.308 2.237-2.913v-.007z" fill="#fafafa"></path></g></g></svg>
+													</div>
+													<div class="ant-empty-description">
+														데이터 없음
+													</div>
+												</div>
+											</div>
+										</td>
+									</tr>
+									</tbody>
+									</table>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div class="ant-tooltip ant-tooltip-hidden tooltip_connect css-1x5bhkn ant-tooltip-placement-bottom" style="--arrow-x: 125px; --arrow-y: -6px; inset: 122.5px auto auto 966.094px; box-sizing: border-box; pointer-events: none;">
+<div class="ant-tooltip-arrow" style="position: absolute; left: 125px; top: 0px;">
+</div>
+<div class="ant-tooltip-content">
+<div class="ant-tooltip-inner" role="tooltip">
+	<div class="connect_users_wrap">
+		<div class="connect_users_item">
+			번호 : 104 / 아이디 : k2 / 닉네임 : k2
+		</div>
+		<div class="connect_users_item">
+			번호 : 105 / 아이디 : wontest / 닉네임 : 원테스트
+		</div>
+	</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
