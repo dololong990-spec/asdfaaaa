@@ -11,7 +11,15 @@ if(!$id) $id = "pragmatic_slot";
     .slot-select-container .select-container .select-box .select-item img {
         width: 400px !important;
         border-radius: 15px !important;;
-        filter: none !important;;
+        filter: none !important;
+        border: 2px solid #ccc;
+    }
+    .white .slot-select-container .select-box {
+        background: #1a1a1a !important;
+        box-shadow: none !important;
+    }
+    .slot-select-container .select-container .select-box .provider-title {
+        color: #ffffff !important;
     }
 </style>
     <link href="/css/can.css" rel="stylesheet">
