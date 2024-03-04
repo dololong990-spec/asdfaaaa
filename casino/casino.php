@@ -9,9 +9,9 @@ if(!$id) $id = "pragmatic_slot";
         height: 170px !important;
     }
     .slot-select-container .select-container .select-box .select-item img {
-        width: 400px;
-        border-radius: 15px;
-        filter: none;
+        width: 400px !important;
+        border-radius: 15px !important;;
+        filter: none !important;;
     }
 </style>
     <link href="/css/can.css" rel="stylesheet">
