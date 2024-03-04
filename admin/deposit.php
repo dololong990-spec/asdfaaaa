@@ -87,13 +87,13 @@ $today = date("Y-m-d");
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
-							<input readonly="" placeholder="시작일" size="12" id="fr_date" autocomplete="off" value="2024-02-26">
+							<input readonly="" placeholder="시작일" size="12" id="fr_date" autocomplete="off"  value="<?=($fr_date)?$fr_date:date("Y-m-d")?>">
 						</div>
 						<div class="ant-picker-range-separator">
 							~
 						</div>
 						<div class="ant-picker-input">
-							<input readonly="" placeholder="종료일" size="12" id="to_date" onchange="changeLoc()" autocomplete="off" value="2024-02-26">
+							<input readonly="" placeholder="종료일" size="12" id="to_date" onchange="changeLoc()" autocomplete="off" value="<?=($to_date)?$to_date:date("Y-m-d")?>">
 						</div>
 						<div class="ant-picker-active-bar" style="left: 0px; width: 121px; position: absolute;">
 						</div>
