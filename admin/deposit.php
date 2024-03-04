@@ -178,7 +178,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                     [취소 : <?=number_format($cancel['cnt'])?>건 (<?=number_format($cancel['amt'])?>원)]
                 </div>
                 <div class="summary_item cancel">
-                    [환수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
+                    [회수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
                 </div>
             </div>
 			<div class="ant-table-wrapper css-1x5bhkn">
