@@ -90,7 +90,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
-							<input readonly="" placeholder="시작일" size="12" id="fr_date" autocomplete="off"  value="<?=($fr_date)?$fr_date:date("Y-m-d")?>">
+							<input readonly="" placeholder="시작일" size="12" id="fr_date" autocomplete="off" onchange="changeLoc()" value="<?=($fr_date)?$fr_date:date("Y-m-d")?>">
 						</div>
 						<div class="ant-picker-range-separator">
 							~
