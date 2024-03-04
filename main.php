@@ -71,27 +71,23 @@
 								<img class="label" src="/img/main/sportlabel.png" alt="label">
 								<img class="bg" src="/img/main/sportbg.png" alt="bg">
 							</div>
-							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/board.php?bo_table=a13&amp;b_type=4&amp;pva=esports')" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="500" data-aos-anchor="#main_services">
+							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/casino/casino.php')" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="500" data-aos-anchor="#main_services">
 								<img class="label" src="/img/main/casinolabel.png" alt="label">
 								<img class="bg" src="/img/main/casinobg.png" alt="bg">
 							</div>
-							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/casino.php?pva=casino')" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="500" data-aos-anchor="#main_services">
+							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/casino/slot.php')" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="500" data-aos-anchor="#main_services">
 								<img class="label" src="/img/main/slotlabel.png" alt="label">
 								<img class="bg" src="/img/main/slotbg.png" alt="bg">
 							</div>
-							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/board.php?bo_table=a91&amp;pva=bet365&amp;pvb=bet365_sports')" data-aos="zoom-in" data-aos-delay="300" data-aos-duration="500" data-aos-anchor="#main_services">
-								<img class="label" src="/img/main/virtlabel.png" alt="label">
-								<img class="bg" src="/img/main/virtbg.png" alt="bg">
-							</div>
-							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/board.php?bo_table=a10&amp;b_type=3&amp;pva=sports')" data-aos="zoom-in" data-aos-delay="400" data-aos-duration="500" data-aos-anchor="#main_services">
+							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/mini_game.php')" data-aos="zoom-in" data-aos-delay="400" data-aos-duration="500" data-aos-anchor="#main_services">
 								<img class="label" src="/img/main/minilabel.png" alt="label">
 								<img class="bg" src="/img/main/minibg.png" alt="bg">
 							</div>
-							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/poker.php?pva=poker')" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="500" data-aos-anchor="#main_services">
+							<div class="service_item sound-mouseenter aos-init aos-animate" onclick="" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="500" data-aos-anchor="#main_services">
 								<img class="label" src="/img/main/eventlabel.png" alt="label">
 								<img class="bg" src="/img/main/eventbg.png" alt="bg">
 							</div>
-							<div class="service_item mini_off sound-mouseenter aos-init aos-animate" onclick="location.replace('/bbs/board.php?bo_table=a13&amp;b_type=1&amp;pva=sports')" data-aos="zoom-in" data-aos-delay="600" data-aos-duration="500" data-aos-anchor="#main_services">
+							<div class="service_item mini_off sound-mouseenter aos-init aos-animate" onclick="" data-aos="zoom-in" data-aos-delay="600" data-aos-duration="500" data-aos-anchor="#main_services">
 								<img class="label" src="/img/main/cslabel.png" alt="label">
 								<img class="bg" src="/img/main/csbg.png" alt="bg">
 							</div>
