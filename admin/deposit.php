@@ -5,6 +5,17 @@ include_once('./datepicker.php');
 
 $sql_common = " from 입금 ";
 $sql_search = " where (disp_adm=1)  ";
+if(!$stx2) $stx2 = "전체";
+if($stx2){
+    switch($stx2){
+        case "전체":
+            break;
+        case "대기중":
+        case "처리완료":
+        case "취소":
+            $sql_search .= " and 상태 = '{$stx2}' ";
+    }
+}
 if ($stx) {
     $sql_search .= " and ( ";
     switch ($sfl) {
@@ -122,42 +133,48 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                             function changeLoc(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocRecommend(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
                                 var recom_stx = $("#recom_stx").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=recommend&stx=${recom_stx}`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=recommend&stx=${recom_stx}&stx2=<?=$stx2?>`;
 
                             }
                             function changeLocSearch(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
                                 var stx = $("#stx").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=아이디&stx=${stx}`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=아이디&stx=${stx}&stx2=<?=$stx2?>`;
 
                             }
                             function changeLocMem(val){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=member&stx=${val}`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=member&stx=${val}&stx2=<?=$stx2?>`;
                             }
                             function changeLocReq(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=신청일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=신청일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocApprov(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=처리일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=처리일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocAmount(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
+                            function changeLocStatus(sod){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=${sod}`;
+                            }
+
                         </script>
 
 						<span class="ant-picker-suffix"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path fill="none" d="M0 0h24v24H0V0z"></path><path d="M7 11h2v2H7v-2zm14-5v14c0 1.1-.9 2-2 2H5a2 2 0 01-2-2l.01-14c0-1.1.88-2 1.99-2h1V2h2v2h8V2h2v2h1c1.1 0 2 .9 2 2zM5 8h14V6H5v2zm14 12V10H5v10h14zm-4-7h2v-2h-2v2zm-4 0h2v-2h-2v2z"></path></svg></span><span class="ant-picker-clear" role="button"><span role="img" aria-label="close-circle" class="anticon anticon-close-circle"><svg fill-rule="evenodd" viewbox="64 64 896 896" focusable="false" data-icon="close-circle" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"></path></svg></span></span>
@@ -187,23 +204,35 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 						<div class="top_label">
 							상태
 						</div>
-						<div class="ant-radio-group ant-radio-group-outline filter_area_radio_normal css-1x5bhkn">
-							<label class="ant-radio-wrapper ant-radio-wrapper-checked css-1x5bhkn"><span class="ant-radio ant-wave-target ant-radio-checked"><input class="ant-radio-input" type="radio" value="null" checked=""><span class="ant-radio-inner"></span></span><span>전체</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="3"><span class="ant-radio-inner"></span></span><span>대기</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="1"><span class="ant-radio-inner"></span></span><span>완료</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="4"><span class="ant-radio-inner"></span></span><span>취소</span></label>
-						</div>
+                        <div class="">
+
+                            <input type="checkbox" id="statusall" onclick="changeLocStatus('전체')" <?=($stx2 == "전체")?"checked":""?> value="">
+                            <label for="statusall"  onclick="changeLocStatus('전체')">신청일 기준</label>
+
+                            <input type="checkbox" id="wait"  onclick="changeLocStatus('대기중')" <?=($stx2 == '대기중')?"checked":""?> value="normal">
+                            <label for="wait" onclick="changeLocStatus('대기중')">대기</label>
+
+                            <input type="checkbox" id="wait"  onclick="changeLocStatus('처리완료')" <?=($stx2 == '처리완료')?"checked":""?> value="normal">
+                            <label for="wait" onclick="changeLocStatus('처리완료')">완료</label>
+
+                            <input type="checkbox" id="wait"  onclick="changeLocStatus('취소')" <?=($stx2 == '취소')?"checked":""?> value="normal">
+                            <label for="wait" onclick="changeLocStatus('취소')">취소</label>
+
+                        </div>
 					</div>
 					<div class="part">
 						<div class="top_label">
 							회원상태
 						</div>
 						<div class="">
-                            <input type="checkbox" id="sfl_all" onclick="changeLocMem('')" <?=($sfl == "")?"checked":""?>value="">
-                            <label for="sfl_all" onclick="changeLocMem('')">전체</label>
+                            <input type="checkbox" id="locmem" onclick="changeLocMem('')" <?=($stx == "")?"checked":""?> value="">
+                            <label for="locmem" onclick="changeLocMem('')">전체</label>
 
-                            <input type="checkbox" id="sfl_normal" onclick="changeLocMem('normal')" <?=($sfl == "normal")?"checked":""?> value="normal">
-                            <label for="sfl_normal" onclick="changeLocMem('normal')">일반 회원</label>
+                            <input type="checkbox" id="locmemnor" onclick="changeLocMem('normal')" <?=($stx == "normal")?"checked":""?> value="normal">
+                            <label for="locmemnor" onclick="changeLocMem('normal')">일반 회원</label>
 
-                            <input type="checkbox" id="sfl_test"  onclick="changeLocMem('test')" <?=($sfl == "test")?"checked":""?> value="test">
-                            <label for="sfl_test" onclick="changeLocMem('test')">테스트 회원</label>
+                            <input type="checkbox" id="locmemtest"  onclick="changeLocMem('test')" <?=($stx == "test")?"checked":""?> value="test">
+                            <label for="locmemtest" onclick="changeLocMem('test')">테스트 회원</label>
 
 						</div>
 					</div>
