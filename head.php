@@ -113,7 +113,7 @@ include_once("/var/www/toto/_/common.php");
 	<div class="nav-contents">
 		<div class="nav-box">
 			<div class="logo-box">
-				<a href="/sports/"><img src="/img/head/logo3.png"></a>
+				<a href="/"><img src="/img/head/logo3.png"></a>
 			</div>
 			<div class="right-box">
 				<div class="game-nav-box">
