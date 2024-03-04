@@ -51,6 +51,9 @@ $month_1 = date("Y-m-d",time() - 2592000);
 $week_1 =  date("Y-m-d",time() - 604800);
 $yesterday =  date("Y-m-d",time() - 86400);
 $today = date("Y-m-d");
+if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
+    alert("날짜 기준이 잘못되었습니다");
+}
 ?>
 
 
