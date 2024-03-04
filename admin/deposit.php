@@ -50,6 +50,7 @@ $result = sql_query($sql);
 $date = date("Y-m-d",time());
 $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE  {$sql_search} and 신청일 LIKE '{$date}%' {$sql_order}");
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '처리완료'  {$sql_order}");
+var_dump("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '처리완료'  {$sql_order}");
 $request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '대기중'  {$sql_order}");
 $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE  {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '취소' {$sql_order}");
 $month_3 = date("Y-m-d",time() - 7776000);
