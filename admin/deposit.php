@@ -45,6 +45,7 @@ $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료'");
 $request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'");
 $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소'");
+echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'";
 
 ?>
 
@@ -137,7 +138,7 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 
             <div class="summary_head">
                 <div class="summary_item">
-                    [전체 : <?=number_format($complete['cnt'])?>>건 (<?=number_format($complete['amt'])?>원)]
+                    [전체 : <?=number_format($complete['cnt'])?>건 (<?=number_format($complete['amt'])?>원)]
                 </div>
                 <div class="summary_item complete">
                     [승인 : <?=number_format($approval['cnt'])?>건 (<?=number_format($approval['amt'])?>원)]
