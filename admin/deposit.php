@@ -45,10 +45,10 @@ $sql = " select *
             limit {$from_record}, {$rows} ";
 $result = sql_query($sql);
 $date = date("Y-m-d",time());
-$complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' $sql_search");
-$approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료' $sql_search");
-$request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중' $sql_search");
-$cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소' $sql_search");
+$complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' {$sql_search} {$sql_order}");
+$approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료' {$sql_search} {$sql_order}");
+$request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중' {$sql_search} {$sql_order}");
+$cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소' {$sql_search} {$sql_order}");
 $month_3 = date("Y-m-d",time() - 7776000);
 $month_1 = date("Y-m-d",time() - 2592000);
 $week_1 =  date("Y-m-d",time() - 604800);
