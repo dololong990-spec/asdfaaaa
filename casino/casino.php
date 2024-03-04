@@ -355,23 +355,6 @@ if(!$id) $id = "pragmatic_slot";
             </div>
         </div>
     </div>
-    <div class="sub_section">
-        <div class="sub_contents game_contents">
-            <div class="sub_contents">
-                <div id="gameList">
-                    <div class="game_list1">
-                        <div class="sport inner">
-                            <div class="titlebox">
-                                <h4>모든게임</h4>
-                                <a class="bt_all_4">+&nbsp;&nbsp;&nbsp;모두보기</a>
-                            </div>
-                            <div class="game_list_wrap">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
         <script>
             function accessGame (src,code){
                 console.log("/slot/gameOpen/"+src+"/"+code);
