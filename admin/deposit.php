@@ -39,11 +39,17 @@ $sql = " select *
             {$sql_search}
             {$sql_order}
             limit {$from_record}, {$rows} ";
-            echo $sql;
 $result = sql_query($sql);
-
+$date = date("Y-m-d",time());
+$complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%'");
+$approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '처리완료'");
+$request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '대기중'");
+$cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '취소'");
 
 ?>
+
+
+
 <div class="admin_contents">
 	<div class="content__wrapper content_recharge_charge">
 		<div class="title-area">
@@ -127,23 +133,22 @@ $result = sql_query($sql);
 					</div>
 				</div>
 			</div>
-			<div class="summary_head">
-				<div class="summary_item">
-					[전체 : 1건 (10,000원)]
-				</div>
-				<div class="summary_item complete">
-					[승인 : 0건 (0원)]
-				</div>
-				<div class="summary_item confirm">
-					[신청 : 0건 (0원)]
-				</div>
-				<div class="summary_item cancel">
-					[취소 : 1건 (10,000원)]
-				</div>
-				<div class="summary_item ready">
-					[대기 : 0건 (0원)]
-				</div>
-			</div>
+
+
+            <div class="summary_head">
+                <div class="summary_item">
+                    [전체 : <?=$complete['cnt']?>>건 (<?=number_format($complete['amt'])?>원)]
+                </div>
+                <div class="summary_item complete">
+                    [승인 : <?=$approval['cnt']?>건 (<?=number_format($approval['amt'])?>원)]
+                </div>
+                <div class="summary_item confirm">
+                    [신청 : <?=$request['cnt']?>건 (<?=number_format($request['amt'])?>원)]
+                </div>
+                <div class="summary_item cancel">
+                    [취소 : <?=$cancel['cnt']?>건 (<?=number_format($cancel['amt'])?>원)]
+                </div>
+            </div>
 			<div class="ant-table-wrapper css-1x5bhkn">
 				<div class="ant-spin-nested-loading css-1x5bhkn">
 					<div class="ant-spin-container">
