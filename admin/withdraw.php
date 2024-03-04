@@ -266,7 +266,6 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                                 <div class="ant-table-content" style="overflow: auto hidden;">
                                     <table style="width: auto; min-width: 100%; table-layout: fixed;">
                                         <colgroup>
-                                            <col class="ant-table-selection-col">
                                             <col style="width: 80px;">
                                             <col style="width: 110px;">
                                             <col style="width: 70px;">
@@ -327,7 +326,6 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                                         </thead>
                                         <tbody class="ant-table-tbody">
                                         <tr class="ant-table-row ant-table-row-level-0 bg_blue" data-row-key="9911">
-                                            <td class="ant-table-cell ant-table-selection-column"><label class="ant-checkbox-wrapper css-1x5bhkn"><span class="ant-checkbox ant-wave-target css-1x5bhkn"><input class="ant-checkbox-input" type="checkbox"><span class="ant-checkbox-inner"></span></span></label></td>
                                             <td class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="9911" style="text-align: center;">9911</td>
                                             <td class="ant-table-cell user_id ant-table-cell-ellipsis" style="text-align: center;"><span title="zkfk1(카라1)" class="modal_member_trigger" style="cursor: pointer;">zkfk1(카라1)</span></td>
                                             <td class="ant-table-cell user_category ant-table-cell-ellipsis" title="대기" style="text-align: center;"><span class="color_gray">대기</span></td>
