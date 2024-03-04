@@ -97,7 +97,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                         </div>
                         <p class="title">
-                            프라그마틱 슬롯
+                            에볼루션 카지노
                         </p>
                     </div>
                     <div class="select-container">
@@ -112,255 +112,84 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item habanero" onclick="getGames('habanero_slot')">
-                                    <img src="/slot_img/habanero_off.png">
-                                    <span style="display:none">프라그마틱 플레이</span>
+                                <div class="select-item pragmatic active" onclick="accessGame('pragmatic_casino','lobby1000')">
+                                    <img src="/slot_img/pragmatic_on.png">
+                                    <span style="display:none">프라그마틱 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    하바네로
+                                    프라그마틱 카지노
+                                </p>
+                            </div>
+                            <div>
+                                <div class="select-item habanero" onclick="getGames('habanero_slot')">
+                                    <img src="/slot_img/habanero_off.png">
+                                    <span style="display:none">플레이텍 카지노</span>
+                                </div>
+                                <p class="provider-title">
+                                    플레이텍 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item micro" onclick="getGames('microgaming_slot')">
                                     <img src="/slot_img/micro_off.png">
-                                    <span style="display:none">마이크로 게이밍</span>
+                                    <span style="display:none">스카이윈드 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    마이크로 게이밍
+                                    스카이윈드 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item quickspin" onclick="getGames('quickspin_slot')">
                                     <img src="/slot_img/quickspin_off.png">
-                                    <span style="display:none">퀵스핀</span>
+                                    <span style="display:none">타이산 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    퀵스핀
+                                    타이산 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item blueprint" onclick="getGames('blueprint_slot')">
                                     <img src="/slot_img/blueprint_off.png">
-                                    <span style="display:none">블루프린트</span>
+                                    <span style="display:none">마이크로게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    블루프린트
+                                    마이크로게이밍 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item relax" onclick="getGames('relax_slot')">
                                     <img src="/slot_img/rela_off.png">
-                                    <span style="display:none">릴렉스</span>
+                                    <span style="display:none">빅게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    릴렉스
+                                    빅게이밍 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item cq9" onclick="getGames('cq9_slot')">
                                     <img src="/slot_img/cq9_off.png">
-                                    <span style="display:none">씨큐나인 슬롯</span>
+                                    <span style="display:none">CQ9 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    씨큐나인 슬롯
+                                    CQ9 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item red_tiger" onclick="getGames('redtiger_slot')">
                                     <img src="/slot_img/red_tiger_off.png">
-                                    <span style="display:none">레드타이거</span>
+                                    <span style="display:none">이주기 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    레드타이거
+                                    이주기 카지노
                                 </p>
                             </div>
                             <div>
                                 <div class="select-item dragoon_soft" onclick="getGames('dragoon_slot')">
                                     <img src="/slot_img/dragoon_soft_off.png">
-                                    <span style="display:none">드래곤 소프트</span>
+                                    <span style="display:none">아시안게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
-                                    드래곤 소프트
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item spearhead" onclick="getGames('spearhead_slot')">
-                                    <img src="/slot_img/spearhead_off.png">
-                                    <span style="display:none">스피어헤드</span>
-                                </div>
-                                <p class="provider-title">
-                                    스피어헤드
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item elysium" onclick="getGames('elysium_slot')">
-                                    <img src="/slot_img/elysium_off.png">
-                                    <span style="display:none">엘리시움</span>
-                                </div>
-                                <p class="provider-title">
-                                    엘리시움
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item gmw" onclick="getGames('gmw_slot')">
-                                    <img src="/slot_img/gmw_off.png">
-                                    <span style="display:none">GMW</span>
-                                </div>
-                                <p class="provider-title">
-                                    GMW
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item booongo" onclick="getGames('booongo_slot')">
-                                    <img src="/slot_img/booongo_off.png">
-                                    <span style="display:none">부운고</span>
-                                </div>
-                                <p class="provider-title">
-                                    부운고
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item playson" onclick="getGames('playson_slot')">
-                                    <img src="/slot_img/playson_off.png">
-                                    <span style="display:none">플레이손</span>
-                                </div>
-                                <p class="provider-title">
-                                    플레이손
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item game_art" onclick="getGames('gameart_slot')">
-                                    <img src="/slot_img/game_art_off.png">
-                                    <span style="display:none">게임아트</span>
-                                </div>
-                                <p class="provider-title">
-                                    게임아트
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item netent" onclick="getGames('netent_slot')">
-                                    <img src="/slot_img/netent_off.png">
-                                    <span style="display:none">넷엔트</span>
-                                </div>
-                                <p class="provider-title">
-                                    넷엔트
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item btg" onclick="getGames('btg_slot')">
-                                    <img src="/slot_img/btg_off.png">
-                                    <span style="display:none">BTG</span>
-                                </div>
-                                <p class="provider-title">
-                                    BTG
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item pgsoft" onclick="getGames('pgsoft_slot')">
-                                    <img src="/slot_img/pg_off.png">
-                                    <span style="display:none">PG 소프트</span>
-                                </div>
-                                <p class="provider-title">
-                                    PG 소프트
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item aspect" onclick="getGames('aspect_slot')">
-                                    <img src="/slot_img/aspect_off.png">
-                                    <span style="display:none">Aspect</span>
-                                </div>
-                                <p class="provider-title">
-                                    Aspect
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item betsoft" onclick="getGames('betsoft_slot')">
-                                    <img src="/slot_img/bet_soft_off.png">
-                                    <span style="display:none">벳소프트</span>
-                                </div>
-                                <p class="provider-title">
-                                    벳소프트
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item skywind" onclick="getGames('skywind_slot')">
-                                    <img src="/slot_img/skywind_off.png">
-                                    <span style="display:none">스카이윈드</span>
-                                </div>
-                                <p class="provider-title">
-                                    스카이윈드
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item ftg" onclick="getGames('ftg_slot')">
-                                    <img src="/slot_img/ftg_off.png">
-                                    <span style="display:none">FTG</span>
-                                </div>
-                                <p class="provider-title">
-                                    FTG
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item net" onclick="getGames('netgaming_slot')">
-                                    <img src="/slot_img/net_off.png">
-                                    <span style="display:none">넷 게이밍</span>
-                                </div>
-                                <p class="provider-title">
-                                    넷 게이밍
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item naga" onclick="getGames('naga_slot')">
-                                    <img src="/slot_img/naga_off.png">
-                                    <span style="display:none">NAGA</span>
-                                </div>
-                                <p class="provider-title">
-                                    NAGA
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item nextspin" onclick="getGames('nextspin_slot')">
-                                    <img src="/slot_img/nextspin_off.png">
-                                    <span style="display:none">넥스트스핀</span>
-                                </div>
-                                <p class="provider-title">
-                                    넥스트스핀
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item playngo" onclick="getGames('png_slot')">
-                                    <img src="/slot_img/playngo_off.png">
-                                    <span style="display:none">플레이엔고</span>
-                                </div>
-                                <p class="provider-title">
-                                    플레이엔고
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item nolimit" onclick="getGames('nlc_slot')">
-                                    <img src="/slot_img/nolimit_off.png">
-                                    <span style="display:none">노리밋시티</span>
-                                </div>
-                                <p class="provider-title">
-                                    노리밋시티
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item hacksaw" onclick="getGames('hs_slot')">
-                                    <img src="/slot_img/hacksaw_off.png">
-                                    <span style="display:none">핵쏘우 게이밍</span>
-                                </div>
-                                <p class="provider-title">
-                                    핵쏘우 게이밍
-                                </p>
-                            </div>
-                            <div>
-                                <div class="select-item avata_ux" onclick="getGames('aux_slot')">
-                                    <img src="/slot_img/avata_ux_off.png">
-                                    <span style="display:none">아바타UX</span>
-                                </div>
-                                <p class="provider-title">
-                                    아바타UX
+                                    아시안게이밍 카지노
                                 </p>
                             </div>
                         </div>
