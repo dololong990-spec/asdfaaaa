@@ -3,7 +3,7 @@ include_once('./admin_head.php');
 
 
 $sql_common = " from 입금 ";
-$sql_search = " where (1)  ";
+$sql_search = " where (disp_adm=1)  ";
 if ($stx) {
     $sql_search .= " and ( ";
     switch ($sfl) {
@@ -45,7 +45,6 @@ $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료'");
 $request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'");
 $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소'");
-echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'";
 
 ?>
 
@@ -175,10 +174,6 @@ echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청�
 										<th class="ant-table-cell user_level ant-table-cell-ellipsis" title="레벨" scope="col" style="text-align: center;">
 											레벨
 										</th>
-										<th class="ant-table-cell is_all_game ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-											전체 <br>
-											베팅차단
-										</th>
 										<th class="ant-table-cell charge_count ant-table-cell-ellipsis" scope="col" style="text-align: center;">
 											기준일<br>
 											충전
@@ -191,7 +186,7 @@ echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청�
 											가입입금자명
 										</th>
 										<th class="ant-table-cell personal_account ant-table-cell-ellipsis" title="전용계좌" scope="col" style="text-align: center;">
-											전용계좌
+											계좌
 										</th>
 										<th class="ant-table-cell charge_bonus_info ant-table-cell-ellipsis" title="충전보너스 유형" scope="col" style="text-align: center;">
 											충전보너스 유형
@@ -238,52 +233,76 @@ echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청�
 											<span class="color_gray"><?=$row['상태']?></span>
 										</td>
 										<td class="ant-table-cell user_level ant-table-cell-ellipsis ant-table-cell-row-hover" title="1" style="text-align: center;">
-											1
-										</td>
-										<td class="ant-table-cell is_all_game ant-table-cell-ellipsis ant-table-cell-row-hover" title="베팅허용" style="text-align: center;">
-											<span class="color_green">베팅허용</span>
+                                            <?=$row['mb_level_2']?>
 										</td>
 										<td class="ant-table-cell charge_count ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
 											<div class="color_red">
-												[0]
+                                                <?php
+                                                $userDep = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 아이디 = '{$member['mb_id']}' AND 상태 = '처리완료'");
+                                                ?>
+												[<?=number_format($userDep['cnt'])?>]
 											</div>
 											<div>
-												0
+                                                <?=number_format($userDep['amt'])?>
 											</div>
 										</td>
 										<td class="ant-table-cell exchange_count ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<div class="color_red">
-												[0]
-											</div>
-											<div>
-												0
-											</div>
+                                            <div class="color_red">
+                                                <?php
+                                                $userWith = sql_fetch("SELECT SUM(출금액) as amt, count(*) as cnt FROM 출금 WHERE 신청일 LIKE '{$date}%' AND 아이디 = '{$member['mb_id']}' AND 상태 = '처리완료'");
+                                                ?>
+                                                [<?=number_format($userWith['cnt'])?>]
+                                            </div>
+                                            <div>
+                                                <?=number_format($userWith['amt'])?>
+                                            </div>
 										</td>
 										<td class="ant-table-cell account_owner ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
+                                            <?=$mb['mb_name']?>
 										</td>
 										<td class="ant-table-cell personal_account ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
+                                            <?=$mb['mb_2']?>-<?=$mb['mb_3']?>
 										</td>
 										<td class="ant-table-cell charge_bonus_info ant-table-cell-ellipsis ant-table-cell-row-hover" title="" style="text-align: center;">
+                                            <?=$row['충전보너스유형']?>
 										</td>
 										<td class="ant-table-cell expect_point ant-table-cell-ellipsis ant-table-cell-row-hover" title="-" style="text-align: center;">
-											-
+											<?=number_format($row['포인트지급'])?>
 										</td>
 										<td class="ant-table-cell amount ant-table-cell-ellipsis ant-table-cell-row-hover" title="10,000" style="text-align: center;">
-											<span class="color_blue">10,000</span>
+											<span class="color_blue"><?=number_format($row['충전금액'])?></span>
 										</td>
 										<td class="ant-table-cell ip ant-table-cell-ellipsis ant-table-cell-row-hover" title="183.109.127.35" style="text-align: center;">
-											183.109.127.35
+											<?=$row['IP']?>
 										</td>
 										<td class="ant-table-cell request_date ant-table-cell-ellipsis ant-table-cell-row-hover" title="2024-02-26 13:21:45 " style="text-align: center;">
-											2024-02-26 13:21:45
+                                            <?=$row['신청일']?>
 										</td>
 										<td class="ant-table-cell result_date ant-table-cell-ellipsis ant-table-cell-row-hover" title="2024-02-26 13:21:55 " style="text-align: center;">
-											2024-02-26 13:21:55
+                                            <?=$row['처리일']?>
 										</td>
 										<td class="ant-table-cell money_status ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
-											<div class="btn_group">
-												취소<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" style="border-radius: 4px;"><span>숨기기</span></button>
-											</div>
+                                            <?php
+                                            if($row['상태'] == "대기중"){?>
+                                                <div class="btn_group">
+                                                    <button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="acceptReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>승인</span></button>
+                                                    <button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="cancelReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>취소</span></button>
+                                                </div>
+                                                <?php
+                                            } else if($row['상태'] == "처리완료"){?>
+
+                                                <div class="btn_group">
+                                                    처리완료<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="returnReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>회수</span></button>
+                                                </div>
+                                                <?php
+                                            } else if($row['상태'] == "취소"){?>
+                                                <div class="btn_group">
+                                                    취소<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="hideReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>숨기기</span></button>
+                                                </div>
+                                            <?php
+                                            }
+                                            ?>
+
 										</td>
 										<td class="ant-table-cell ant-table-cell-ellipsis ant-table-cell-row-hover" style="text-align: center;">
 											<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_note" style="cursor: pointer;"><span>쪽지</span></button>
@@ -327,5 +346,59 @@ echo "SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청�
 </div>
 </div>
 </div>
+<script>
+    function acceptReq(idx){
+        if(confirm("정말 승인하시겠습니까?")){
+            $.ajax({
+                url:"./api/deposit.php",
+                method: "POST",
+                data: {exec:"accept", idx: idx},
+                success: function (res) {
+                    alert(res);
+                    location.reload();
+                }
+            });
+        }
+    }
+    function cancelReq(idx){
+        if(confirm("정말 취소하시겠습니까?")){
+            $.ajax({
+                url:"./api/deposit.php",
+                method: "POST",
+                data: {exec:"cancel", idx: idx},
+                success: function (res) {
+                    alert(res);
+                    location.reload();
+                }
+            });
+        }
+    }
+    function returnReq(idx){
+        if(confirm("정말 회수하시겠습니까?")){
+            $.ajax({
+                url:"./api/deposit.php",
+                method: "POST",
+                data: {exec:"return", idx: idx},
+                success: function (res) {
+                    alert(res);
+                    location.reload();
+                }
+            });
+        }
+    }
+    function hideReq(idx){
+        if(confirm("정말 숨기시겠습니까?")){
+            $.ajax({
+                url:"./api/deposit.php",
+                method: "POST",
+                data: {exec:"hide", idx: idx},
+                success: function (res) {
+                    alert(res);
+                    location.reload();
+                }
+            });
+        }
+    }
+</script>
 </body>
 </html>
