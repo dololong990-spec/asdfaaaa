@@ -50,6 +50,19 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 ?>
 
 
+<script>
+    $(function() {
+        $("#fr_date, #to_date").datepicker({
+            changeMonth: true,
+            changeYear: true,
+            dateFormat: "yy-mm-dd",
+            numberOfMonths: 1,
+            showButtonPanel: true,
+            yearRange: "c-99:c+99",
+            maxDate: "+365d"
+        });
+    });
+</script>
 
 <div class="admin_contents">
 	<div class="content__wrapper content_recharge_charge">
@@ -66,13 +79,13 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
-							<input readonly="" placeholder="시작일" size="12" autocomplete="off" value="2024-02-26">
+							<input readonly="" placeholder="시작일" size="12" id="fr_date" autocomplete="off" value="2024-02-26">
 						</div>
 						<div class="ant-picker-range-separator">
 							~
 						</div>
 						<div class="ant-picker-input">
-							<input readonly="" placeholder="종료일" size="12" autocomplete="off" value="2024-02-26">
+							<input readonly="" placeholder="종료일" size="12" id="to_date" autocomplete="off" value="2024-02-26">
 						</div>
 						<div class="ant-picker-active-bar" style="left: 0px; width: 121px; position: absolute;">
 						</div>
