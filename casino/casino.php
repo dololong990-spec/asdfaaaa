@@ -3,6 +3,19 @@ include_once("./common.php");
 include_once("../head.php");
 if(!$id) $id = "pragmatic_slot";
 ?>
+<style>
+    .slot-select-container .select-container .select-box .select-item {
+        background: linear-gradient(to right bottom, #bcbcbc, #959595);
+        width: 180px;
+        height: 177px;
+        border-radius: 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: all .3s;
+    }
+</style>
     <link href="/css/can.css" rel="stylesheet">
     <script src="/js/can.js"></script>
     <div class="notice_area">
@@ -95,7 +108,7 @@ if(!$id) $id = "pragmatic_slot";
                         </p>
                     </div>
                     <div class="select-container">
-                        <div class="select-box" style="max-height: 285px;">
+                        <div class="select-box" style="max-height: 430px;">
                             <div>
                                 <div class="select-item pragmatic active" onclick="accessGame('evolution_casino','lobby1000')">
                                     <img src="/slot_img/pragmatic_on.png">
