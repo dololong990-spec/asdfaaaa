@@ -13,6 +13,7 @@ if($stx2){
         case "대기중":
         case "처리완료":
         case "취소":
+        case "환수":
             $sql_search .= " and 상태 = '{$stx2}' ";
     }
 }
@@ -217,6 +218,9 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 
                             <input type="checkbox" id="cancel"  onclick="changeLocStatus('취소')" <?=($stx2 == '취소')?"checked":""?> value="normal">
                             <label for="cancel" onclick="changeLocStatus('취소')">취소</label>
+
+                            <input type="checkbox" id="cancel"  onclick="changeLocStatus('환수')" <?=($stx2 == '환수')?"checked":""?> value="normal">
+                            <label for="cancel" onclick="changeLocStatus('환수')">환수</label>
 
                         </div>
 					</div>
