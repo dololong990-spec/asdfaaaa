@@ -118,8 +118,8 @@ include_once("/var/www/toto/_/common.php");
 			<div class="right-box">
 				<div class="game-nav-box">
 					<ul class="game-nav">
-						<li class="" data-tab="tab1" onclick="location.href='/sports/'"><img src="/img/head/sports_off.png">스포츠</li>
-							<li class="" data-tab="tab2" onclick="location.href='/casino/slot_access.php?id=1&uuid=evolution_top_games'"><img src="/img/head/livecasino_off.png">라이브카지노</li>
+						<li class=""  onclick="location.href='/sports/'"><img src="/img/head/sports_off.png">스포츠</li>
+							<li class="" onclick="location.href='/casino/casino.php'"><img src="/img/head/livecasino_off.png">라이브카지노</li>
 							<li class="" onclick="location.href='/mini_game.php'"><img src="/img/head/minigame_off.png">미니게임</li>
 							<li class="" onclick="location.href='/casino/slot.php'"><img src="/img/head/slot_off.png">슬롯</li>
 							<li class="" onclick="location.href='#'"><img src="/img/head/notice_off.png">공지사항</li>
