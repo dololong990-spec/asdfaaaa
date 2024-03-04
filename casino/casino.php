@@ -112,7 +112,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item pragmatic active" onclick="accessGame('pragmatic_casino','lobby1000')">
+                                <div class="select-item pragmatic " onclick="accessGame('pragmatic_casino','lobby1000')">
                                     <img src="/slot_img/pragmatic_on.png">
                                     <span style="display:none">프라그마틱 카지노</span>
                                 </div>
