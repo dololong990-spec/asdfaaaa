@@ -12,8 +12,15 @@ if(!$id) $id = "pragmatic_slot";
         width: 220px !important;
         height: 100px !important;
         border-radius: 15px !important;
-        filter: none !important;
+        filter: grayscale(0.6) brightness(0.6) !important;
         border: 2px solid #ccc;
+        transition-property: opacity, transform;
+        transform: translateZ(0) scale(1);
+        transition-duration: .5s;
+    }
+
+    .slot-select-container .select-container .select-box:hover .select-item img {
+        filter: none !important;
     }
     .white .slot-select-container .select-box {
         background: #1a1a1a !important;
