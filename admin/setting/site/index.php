@@ -9,7 +9,7 @@ include_once('../../../admin/admin_head.php');
 			</div>
 		</div>
 		<div class="content-area">
-			<form class="ant-form ant-form-horizontal css-1x5bhkn">
+			<form class="ant-form ant-form-horizontal css-1x5bhkn" >
 				<div class="content_button_area">
 					<button type="submit" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm content_button"><span>사이트 설정 수정</span></button>
 				</div>

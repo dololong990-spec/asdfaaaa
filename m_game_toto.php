@@ -345,7 +345,7 @@
 					</tbody></table>
 					</div>
 								<div class="virtual-game-frame-box">
-									<iframe id="vframe1" class="vr-iframe" src="scrap.html" frameborder-0="" scrolling-no="" allowfullscreen="">
+									<iframe id="vframe1" class="vr-iframe" src="https://ntry.com/scores/eos_powerball/1min/main.php" frameborder-0="" scrolling-no="" allowfullscreen="">
 									</iframe>
 								</div>
 							</div>
