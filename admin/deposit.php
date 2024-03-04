@@ -52,6 +52,7 @@ $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '처리완료'  {$sql_order}");
 $request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '대기중'  {$sql_order}");
 $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '취소' {$sql_order}");
+$returnVal = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 {$sql_search} and 신청일 LIKE '{$date}%' AND 상태 = '환수' {$sql_order}");
 $month_3 = date("Y-m-d",time() - 7776000);
 $month_1 = date("Y-m-d",time() - 2592000);
 $week_1 =  date("Y-m-d",time() - 604800);
@@ -175,6 +176,9 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                 </div>
                 <div class="summary_item cancel">
                     [취소 : <?=number_format($cancel['cnt'])?>건 (<?=number_format($cancel['amt'])?>원)]
+                </div>
+                <div class="summary_item cancel">
+                    [환수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
                 </div>
             </div>
 			<div class="ant-table-wrapper css-1x5bhkn">
