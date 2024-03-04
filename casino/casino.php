@@ -19,7 +19,7 @@ if(!$id) $id = "pragmatic_slot";
         transition-duration: .5s;
     }
 
-    .slot-select-container .select-container .select-box:hover .select-item img {
+    .slot-select-container .select-container .select-box .select-item img:hover {
         filter: none !important;
     }
     .white .slot-select-container .select-box {
