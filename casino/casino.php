@@ -5,8 +5,8 @@ if(!$id) $id = "pragmatic_slot";
 ?>
 <style>
     .slot-select-container .select-container .select-box .select-item {
-        width: 180px !important;
-        height: 177px !important;
+        width: 400px !important;
+        height: 170px !important;
     }
 </style>
     <link href="/css/can.css" rel="stylesheet">
@@ -101,10 +101,10 @@ if(!$id) $id = "pragmatic_slot";
                         </p>
                     </div>
                     <div class="select-container">
-                        <div class="select-box" style="max-height: 430px;">
+                        <div class="select-box" style="max-height: 1047px;">
                             <div>
                                 <div class="select-item pragmatic active" onclick="accessGame('evolution_casino','lobby1000')">
-                                    <img src="/slot_img/pragmatic_on.png">
+                                    <img src="/img/casino/evol.png">
                                     <span style="display:none">에볼루션 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -113,7 +113,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item pragmatic " onclick="accessGame('pragmatic_casino','lobby1000')">
-                                    <img src="/slot_img/pragmatic_on.png">
+                                    <img src="/img/casino/pp.png">
                                     <span style="display:none">프라그마틱 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -122,7 +122,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item habanero" onclick="getGames('habanero_slot')">
-                                    <img src="/slot_img/habanero_off.png">
+                                    <img src="/img/casino/playtech.png">
                                     <span style="display:none">플레이텍 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -131,7 +131,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item micro" onclick="getGames('microgaming_slot')">
-                                    <img src="/slot_img/micro_off.png">
+                                    <img src="/img/casino/skywind.png">
                                     <span style="display:none">스카이윈드 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -140,7 +140,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item quickspin" onclick="getGames('quickspin_slot')">
-                                    <img src="/slot_img/quickspin_off.png">
+                                    <img src="/img/casino/taisan.png">
                                     <span style="display:none">타이산 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -149,7 +149,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item blueprint" onclick="getGames('blueprint_slot')">
-                                    <img src="/slot_img/blueprint_off.png">
+                                    <img src="/img/casino/micro.png">
                                     <span style="display:none">마이크로게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -158,7 +158,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item relax" onclick="getGames('relax_slot')">
-                                    <img src="/slot_img/rela_off.png">
+                                    <img src="/img/casino/btg.png">
                                     <span style="display:none">빅게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -167,7 +167,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item cq9" onclick="getGames('cq9_slot')">
-                                    <img src="/slot_img/cq9_off.png">
+                                    <img src="/img/casino/cq9.png">
                                     <span style="display:none">CQ9 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -176,7 +176,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item red_tiger" onclick="getGames('redtiger_slot')">
-                                    <img src="/slot_img/red_tiger_off.png">
+                                    <img src="/img/casino/ezugi.png">
                                     <span style="display:none">이주기 카지노</span>
                                 </div>
                                 <p class="provider-title">
@@ -185,7 +185,7 @@ if(!$id) $id = "pragmatic_slot";
                             </div>
                             <div>
                                 <div class="select-item dragoon_soft" onclick="getGames('dragoon_slot')">
-                                    <img src="/slot_img/dragoon_soft_off.png">
+                                    <img src="/img/casino/asia.png">
                                     <span style="display:none">아시안게이밍 카지노</span>
                                 </div>
                                 <p class="provider-title">
