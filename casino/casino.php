@@ -5,15 +5,8 @@ if(!$id) $id = "pragmatic_slot";
 ?>
 <style>
     .slot-select-container .select-container .select-box .select-item {
-        background: linear-gradient(to right bottom, #bcbcbc, #959595);
-        width: 180px;
-        height: 177px;
-        border-radius: 20px;
-        cursor: pointer;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        transition: all .3s;
+        width: 180px !important;
+        height: 177px !important;
     }
 </style>
     <link href="/css/can.css" rel="stylesheet">
