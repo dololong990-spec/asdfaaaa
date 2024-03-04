@@ -174,14 +174,14 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 							회원상태
 						</div>
 						<div class="ant-radio-group ant-radio-group-outline filter_area_radio_normal css-1x5bhkn">
-                            <input type="text" id="sfl" onclick="changeLocMem('')" <?=($sfl == "")?"checked":""?>value="">
-                            <label for="inputName">전체</label>
+                            <input type="checkbox" id="sfl_all" onclick="changeLocMem('')" <?=($sfl == "")?"checked":""?>value="">
+                            <label for="sfl_all" onclick="changeLocMem('')">전체</label>
 
-                            <input type="text" id="sfl" onclick="changeLocMem('normal')" <?=($sfl == "normal")?"checked":""?> value="normal">
-                            <label for="inputName">일반 회원</label>
+                            <input type="checkbox" id="sfl_normal" onclick="changeLocMem('normal')" <?=($sfl == "normal")?"checked":""?> value="normal">
+                            <label for="sfl_normal" onclick="changeLocMem('normal')">일반 회원</label>
 
-                            <input type="text" id="sfl"  onclick="changeLocMem('test')" <?=($sfl == "test")?"checked":""?> value="test">
-                            <label for="inputName">테스트 회원</label>
+                            <input type="checkbox" id="sfl_test"  onclick="changeLocMem('test')" <?=($sfl == "test")?"checked":""?> value="test">
+                            <label for="sfl_test" onclick="changeLocMem('test')">테스트 회원</label>
 
 						</div>
 					</div>
