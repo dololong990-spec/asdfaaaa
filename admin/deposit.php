@@ -142,7 +142,21 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
                                 location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=member&stx=${val}`;
-
+                            }
+                            function changeLocReq(sod){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=신청일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                            }
+                            function changeLocApprov(sod){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=처리일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
+                            }
+                            function changeLocAmount(sod){
+                                var frdate = $("#fr_date").val();
+                                var todate = $("#to_date").val();
+                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>`;
                             }
                         </script>
 
@@ -157,9 +171,17 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 						<div class="top_label">
 							정렬
 						</div>
-						<div class="ant-radio-group ant-radio-group-outline filter_area_radio_normal css-1x5bhkn">
-							<label class="ant-radio-wrapper ant-radio-wrapper-checked css-1x5bhkn"><span class="ant-radio ant-wave-target ant-radio-checked"><input class="ant-radio-input" type="radio" value="{&quot;order&quot;:&quot;descend&quot;,&quot;columnKey&quot;:&quot;request_date&quot;}" checked=""><span class="ant-radio-inner"></span></span><span>신청일 기준</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="{&quot;order&quot;:&quot;descend&quot;,&quot;columnKey&quot;:&quot;result_date&quot;}"><span class="ant-radio-inner"></span></span><span>처리일 기준</span></label><label class="ant-radio-wrapper css-1x5bhkn"><span class="ant-radio ant-wave-target"><input class="ant-radio-input" type="radio" value="{&quot;order&quot;:&quot;descend&quot;,&quot;columnKey&quot;:&quot;amount&quot;}"><span class="ant-radio-inner"></span></span><span>금액 큰 기준</span></label>
-						</div>
+						<div class="">
+
+                            <input type="checkbox" id="sfl_all" onclick="changeLocReq('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == "신청일")?"checked":""?>value="">
+                            <label for="sfl_all"  onclick="changeLocReq('<?=($sod == 'DESC')?"ASC":"DESC"?>')">신청일 기준</label>
+
+                            <input type="checkbox" id="sfl_normal"  onclick="changeLocApprov('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == '처리일')?"checked":""?> value="normal">
+                            <label for="sfl_normal" onclick="changeLocApprov('<?=($sod == 'DESC')?"ASC":"DESC"?>')">처리일 기준</label>
+
+                            <input type="checkbox" id="sfl_test" onclick="changeLocAmount('<?=($sod == 'DESC')?"ASC":"DESC"?>')" <?=($sst == '충전금액'))?"checked":""?> value="test">
+                            <label for="sfl_test" onclick="changeLocAmount('<?=($sod == 'DESC')?"ASC":"DESC"?>')">금액 기준</label>
+                        </div>
 					</div>
 					<div class="part">
 						<div class="top_label">
@@ -173,7 +195,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 						<div class="top_label">
 							회원상태
 						</div>
-						<div class="ant-radio-group ant-radio-group-outline filter_area_radio_normal css-1x5bhkn">
+						<div class="">
                             <input type="checkbox" id="sfl_all" onclick="changeLocMem('')" <?=($sfl == "")?"checked":""?>value="">
                             <label for="sfl_all" onclick="changeLocMem('')">전체</label>
 
