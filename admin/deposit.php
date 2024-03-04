@@ -178,7 +178,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                     [취소 : <?=number_format($cancel['cnt'])?>건 (<?=number_format($cancel['amt'])?>원)]
                 </div>
                 <div class="summary_item cancel">
-                    [회수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
+                    [환수 : <?=number_format($returnVal['cnt'])?>건 (<?=number_format($returnVal['amt'])?>원)]
                 </div>
             </div>
 			<div class="ant-table-wrapper css-1x5bhkn">
@@ -324,7 +324,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                                             } else if($row['상태'] == "처리완료"){?>
 
                                                 <div class="btn_group">
-                                                    처리완료<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="returnReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>회수</span></button>
+                                                    처리완료<button type="button" class="ant-btn css-1x5bhkn ant-btn-primary ant-btn-sm btn_red" onclick="returnReq('<?=$row['idx']?>')" style="border-radius: 4px;"><span>환수</span></button>
                                                 </div>
                                                 <?php
                                             } else if($row['상태'] == "취소"){?>
