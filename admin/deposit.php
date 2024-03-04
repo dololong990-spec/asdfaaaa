@@ -156,7 +156,7 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 							<div class="ant-table-container">
 								<div class="ant-table-content" style="overflow: auto hidden;">
 									<table style="width: auto; min-width: 100%; table-layout: fixed;">
-									<colgroup><col style="width: 80px;"><col style="width: 110px;"><col style="width: 110px;"><col style="width: 70px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 100px;"><col style="width: 110px;"><col style="width: 100px;"><col style="width: 100px;"><col style="width: 80px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 70px;"></colgroup>
+									<colgroup><col style="width: 80px;"><col style="width: 110px;"><col style="width: 110px;"><col style="width: 70px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 100px;"><col style="width: 110px;"><col style="width: 100px;"><col style="width: 80px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 70px;"></colgroup>
 									<thead class="ant-table-thead">
 									<tr>
 										<th class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="No" scope="col" style="text-align: center;">
