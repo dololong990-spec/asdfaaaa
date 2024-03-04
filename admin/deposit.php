@@ -46,7 +46,11 @@ $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입
 $approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료'");
 $request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'");
 $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소'");
-
+$month_3 = date("Y-m-d",time() - 7776000);
+$month_1 = date("Y-m-d",time() - 2592000);
+$week_1 =  date("Y-m-d",time() - 604800);
+$yesterday =  date("Y-m-d",time() - 86400);
+$today = date("Y-m-d");
 ?>
 
 
@@ -75,7 +79,11 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 			<div class="filter_area">
 				<div class="row">
 					<div class="easy_filter_group">
-						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>3달</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>1달</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>일주일</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>어제</span></button><button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm"><span>오늘</span></button>
+						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_3?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>3달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_1?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>1달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$week_1?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>일주일</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$yesterday?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>어제</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$today?>&to_date=<?=date("Y-m-d H:i:s")?>'"><span>오늘</span></button>
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
