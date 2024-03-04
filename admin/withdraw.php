@@ -112,11 +112,11 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
 			<div class="filter_area">
 				<div class="row">
 					<div class="easy_filter_group">
-						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_3?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>3달</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$month_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>1달</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$week_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>일주일</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$yesterday?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>어제</span></button>
-                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='deposit.php?fr_date=<?=$today?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>오늘</span></button>
+						<button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='withdraw.php?fr_date=<?=$month_3?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>3달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='withdraw.php?fr_date=<?=$month_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>1달</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='withdraw.php?fr_date=<?=$week_1?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>일주일</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='withdraw.php?fr_date=<?=$yesterday?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>어제</span></button>
+                        <button type="button" class="ant-btn css-1x5bhkn ant-btn-default ant-btn-sm" onclick="location.href='withdraw.php?fr_date=<?=$today?>&to_date=<?=date("Y-m-d H:i:s")?>&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>'"><span>오늘</span></button>
 					</div>
 					<div class="ant-picker ant-picker-range ant-picker-small css-1x5bhkn filter_area_range_picker">
 						<div class="ant-picker-input ant-picker-input-active">
@@ -134,46 +134,46 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                             function changeLoc(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocRecommend(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
                                 var recom_stx = $("#recom_stx").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=recommend&stx=${recom_stx}&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=recommend&stx=${recom_stx}&stx2=<?=$stx2?>`;
 
                             }
                             function changeLocSearch(){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
                                 var stx = $("#stx").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=아이디&stx=${stx}&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=아이디&stx=${stx}&stx2=<?=$stx2?>`;
 
                             }
                             function changeLocMem(val){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=member&stx=${val}&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=<?=$sst?>&sod=<?=$sod?>&sfl=member&stx=${val}&stx2=<?=$stx2?>`;
                             }
                             function changeLocReq(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=신청일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=신청일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocApprov(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=처리일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=처리일&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocAmount(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=<?=$stx2?>`;
                             }
                             function changeLocStatus(sod){
                                 var frdate = $("#fr_date").val();
                                 var todate = $("#to_date").val();
-                                location.href=`deposit.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=${sod}`;
+                                location.href=`withdraw.php?fr_date=${frdate}&to_date=${todate}&sst=충전금액&sod=${sod}&sfl=<?=$sfl?>&stx=<?=$stx?>&stx2=${sod}`;
                             }
 
                         </script>
@@ -265,104 +265,64 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
                             <div class="ant-table-container">
                                 <div class="ant-table-content" style="overflow: auto hidden;">
                                     <table style="width: auto; min-width: 100%; table-layout: fixed;">
-                                        <colgroup><col class="ant-table-selection-col"><col style="width: 80px;"><col style="width: 110px;"><col style="width: 70px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 40px;"><col style="width: 40px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 50px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 80px;"><col style="width: 100px;"><col style="width: 95px;"><col style="width: 95px;"><col style="width: 80px;"><col style="width: 95px;"><col style="width: 110px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 140px;"><col style="width: 70px;"></colgroup>
+                                        <colgroup>
+                                            <col class="ant-table-selection-col">
+                                            <col style="width: 80px;">
+                                            <col style="width: 110px;">
+                                            <col style="width: 70px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 40px;">
+                                            <col style="width: 40px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 50px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 100px;">
+                                            <col style="width: 95px;">
+                                            <col style="width: 80px;">
+                                            <col style="width: 95px;">
+                                            <col style="width: 110px;">
+                                            <col style="width: 140px;">
+                                            <col style="width: 140px;">
+                                            <col style="width: 140px;">
+                                            <col style="width: 70px;">
+                                        </colgroup>
                                         <thead class="ant-table-thead">
                                         <tr>
-                                            <th class="ant-table-cell ant-table-selection-column" scope="col" rowspan="2">
-                                                <div class="ant-table-selection">
-                                                    <label class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled css-1x5bhkn"><span class="ant-checkbox ant-wave-target css-1x5bhkn ant-checkbox-disabled"><input aria-label="Select all" class="ant-checkbox-input" disabled="" type="checkbox"><span class="ant-checkbox-inner"></span></span></label>
-                                                </div>
-                                            </th>
-                                            <th class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="No" scope="col" rowspan="2" style="text-align: center;">
-                                                No
-                                            </th>
-                                            <th class="ant-table-cell user_id ant-table-cell-ellipsis" title="아이디" scope="col" rowspan="2" style="text-align: center;">
-                                                아이디
-                                            </th>
-                                            <th class="ant-table-cell user_category ant-table-cell-ellipsis" title="등급" scope="col" rowspan="2" style="text-align: center;">
-                                                등급
-                                            </th>
-                                            <th class="ant-table-cell user_level ant-table-cell-ellipsis" title="레벨" scope="col" rowspan="2" style="text-align: center;">
-                                                레벨
-                                            </th>
-                                            <th class="ant-table-cell charge_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
-                                                기준일<br>
-                                                충전
-                                            </th>
-                                            <th class="ant-table-cell exchange_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
-                                                기준일<br>
-                                                환전
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="마지막 충전 대비 롤링%" scope="colgroup" colspan="7" style="text-align: center;">
-                                                마지막 충전 대비 롤링%
-                                            </th>
-                                            <th class="ant-table-cell profit_amount ant-table-cell-ellipsis" title="수익" scope="col" rowspan="2" style="text-align: center;">
-                                                수익
-                                            </th>
-                                            <th class="ant-table-cell after_amount ant-table-cell-ellipsis" title="출금후" scope="col" rowspan="2" style="text-align: center;">
-                                                출금후
-                                            </th>
-                                            <th class="ant-table-cell before_amount ant-table-cell-ellipsis" title="출금전" scope="col" rowspan="2" style="text-align: center;">
-                                                출금전
-                                            </th>
-                                            <th class="ant-table-cell current_bet_amount ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">
-                                                신청시점<br>
-                                                진행중<br>
-                                                베팅금
-                                            </th>
-                                            <th class="ant-table-cell account_bank ant-table-cell-ellipsis" title="은행명" scope="col" rowspan="2" style="text-align: center;">
-                                                은행명
-                                            </th>
-                                            <th class="ant-table-cell account_number ant-table-cell-ellipsis" title="계좌번호" scope="col" rowspan="2" style="text-align: center;">
-                                                계좌번호
-                                            </th>
-                                            <th class="ant-table-cell amount ant-table-cell-ellipsis" title="출금액" scope="col" rowspan="2" style="text-align: center;">
-                                                출금액
-                                            </th>
-                                            <th class="ant-table-cell account_owner ant-table-cell-ellipsis" title="예금주" scope="col" rowspan="2" style="text-align: center;">
-                                                예금주
-                                            </th>
-                                            <th class="ant-table-cell ip ant-table-cell-ellipsis" title="IP" scope="col" rowspan="2" style="text-align: center;">
-                                                IP
-                                            </th>
-                                            <th class="ant-table-cell request_date ant-table-cell-ellipsis" title="신청일시" scope="col" rowspan="2" style="text-align: center;">
-                                                신청일시
-                                            </th>
-                                            <th class="ant-table-cell result_date ant-table-cell-ellipsis" title="처리일시" scope="col" rowspan="2" style="text-align: center;">
-                                                처리일시
-                                            </th>
-                                            <th class="ant-table-cell money_status ant-table-cell-ellipsis" title="상태" scope="col" rowspan="2" style="text-align: center;">
-                                                상태
-                                            </th>
-                                            <th class="ant-table-cell message ant-table-cell-ellipsis" title="쪽지" scope="col" rowspan="2" style="text-align: center;">
-                                                쪽지
-                                            </th>
+                                            <th class="ant-table-cell money_history_no ant-table-cell-ellipsis" title="No" scope="col" rowspan="2" style="text-align: center;">No</th>
+                                            <th class="ant-table-cell user_id ant-table-cell-ellipsis" title="아이디" scope="col" rowspan="2" style="text-align: center;">아이디</th>
+                                            <th class="ant-table-cell user_category ant-table-cell-ellipsis" title="등급" scope="col" rowspan="2" style="text-align: center;">등급</th>
+                                            <th class="ant-table-cell user_level ant-table-cell-ellipsis" title="레벨" scope="col" rowspan="2" style="text-align: center;">레벨</th>
+                                            <th class="ant-table-cell charge_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">기준일<br>충전</th>
+                                            <th class="ant-table-cell exchange_count ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">기준일<br>환전</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="마지막 충전 대비 롤링%" scope="colgroup" colspan="7" style="text-align: center;">마지막 충전 대비 롤링%</th>
+                                            <th class="ant-table-cell profit_amount ant-table-cell-ellipsis" title="수익" scope="col" rowspan="2" style="text-align: center;">수익</th>
+                                            <th class="ant-table-cell after_amount ant-table-cell-ellipsis" title="출금후" scope="col" rowspan="2" style="text-align: center;">출금후</th>
+                                            <th class="ant-table-cell before_amount ant-table-cell-ellipsis" title="출금전" scope="col" rowspan="2" style="text-align: center;">출금전</th>
+                                            <th class="ant-table-cell current_bet_amount ant-table-cell-ellipsis" scope="col" rowspan="2" style="text-align: center;">신청시점<br>진행중<br>베팅금</th>
+                                            <th class="ant-table-cell account_bank ant-table-cell-ellipsis" title="은행명" scope="col" rowspan="2" style="text-align: center;">은행명</th>
+                                            <th class="ant-table-cell amount ant-table-cell-ellipsis" title="출금액" scope="col" rowspan="2" style="text-align: center;">출금액</th>
+                                            <th class="ant-table-cell account_owner ant-table-cell-ellipsis" title="예금주" scope="col" rowspan="2" style="text-align: center;">예금주</th>
+                                            <th class="ant-table-cell ip ant-table-cell-ellipsis" title="IP" scope="col" rowspan="2" style="text-align: center;">IP</th>
+                                            <th class="ant-table-cell request_date ant-table-cell-ellipsis" title="신청일시" scope="col" rowspan="2" style="text-align: center;">신청일시</th>
+                                            <th class="ant-table-cell result_date ant-table-cell-ellipsis" title="처리일시" scope="col" rowspan="2" style="text-align: center;">처리일시</th>
+                                            <th class="ant-table-cell money_status ant-table-cell-ellipsis" title="상태" scope="col" rowspan="2" style="text-align: center;">상태</th>
+                                            <th class="ant-table-cell message ant-table-cell-ellipsis" title="쪽지" scope="col" rowspan="2" style="text-align: center;">쪽지</th>
                                         </tr>
                                         <tr>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="적합 여부" scope="col" style="text-align: center;">
-                                                적합 여부
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="전체" scope="col" style="text-align: center;">
-                                                전체
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-                                                스포츠<br>
-                                                (단폴)
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-                                                스포츠<br>
-                                                (다폴)
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">
-                                                미니<br>
-                                                게임
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="카지노" scope="col" style="text-align: center;">
-                                                카지노
-                                            </th>
-                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="슬롯" scope="col" style="text-align: center;">
-                                                슬롯
-                                            </th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="적합 여부" scope="col" style="text-align: center;">적합 여부</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="전체" scope="col" style="text-align: center;">전체</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">스포츠<br>(단폴)</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">스포츠<br>(다폴)</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" scope="col" style="text-align: center;">미니<br>게임</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="카지노" scope="col" style="text-align: center;">카지노</th>
+                                            <th class="ant-table-cell ant-table-cell-ellipsis" title="슬롯" scope="col" style="text-align: center;">슬롯</th>
                                         </tr>
                                         </thead>
                                         <tbody class="ant-table-tbody">
@@ -481,7 +441,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
     function acceptReq(idx){
         if(confirm("정말 승인하시겠습니까?")){
             $.ajax({
-                url:"./api/deposit.php",
+                url:"./api/withdraw.php",
                 method: "POST",
                 data: {exec:"accept", idx: idx},
                 success: function (res) {
@@ -494,7 +454,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
     function cancelReq(idx){
         if(confirm("정말 취소하시겠습니까?")){
             $.ajax({
-                url:"./api/deposit.php",
+                url:"./api/withdraw.php",
                 method: "POST",
                 data: {exec:"cancel", idx: idx},
                 success: function (res) {
@@ -507,7 +467,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
     function returnReq(idx){
         if(confirm("정말 회수하시겠습니까?")){
             $.ajax({
-                url:"./api/deposit.php",
+                url:"./api/withdraw.php",
                 method: "POST",
                 data: {exec:"return", idx: idx},
                 success: function (res) {
@@ -520,7 +480,7 @@ if(strtotime($fr_date) > strtotime($to_date) && $fr_date && $to_date){
     function hideReq(idx){
         if(confirm("정말 숨기시겠습니까?")){
             $.ajax({
-                url:"./api/deposit.php",
+                url:"./api/withdraw.php",
                 method: "POST",
                 data: {exec:"hide", idx: idx},
                 success: function (res) {
