@@ -42,9 +42,9 @@ $sql = " select *
 $result = sql_query($sql);
 $date = date("Y-m-d",time());
 $complete = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%'");
-$approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '처리완료'");
-$request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '대기중'");
-$cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND status = '취소'");
+$approval = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '처리완료'");
+$request = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '대기중'");
+$cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입금 WHERE 신청일 LIKE '{$date}%' AND 상태 = '취소'");
 
 ?>
 
@@ -137,16 +137,16 @@ $cancel = sql_fetch("SELECT SUM(충전금액) as amt, count(*) as cnt FROM 입�
 
             <div class="summary_head">
                 <div class="summary_item">
-                    [전체 : <?=$complete['cnt']?>>건 (<?=number_format($complete['amt'])?>원)]
+                    [전체 : <?=number_format($complete['cnt'])?>>건 (<?=number_format($complete['amt'])?>원)]
                 </div>
                 <div class="summary_item complete">
-                    [승인 : <?=$approval['cnt']?>건 (<?=number_format($approval['amt'])?>원)]
+                    [승인 : <?=number_format($approval['cnt'])?>건 (<?=number_format($approval['amt'])?>원)]
                 </div>
                 <div class="summary_item confirm">
-                    [신청 : <?=$request['cnt']?>건 (<?=number_format($request['amt'])?>원)]
+                    [신청 : <?=number_format($request['cnt'])?>건 (<?=number_format($request['amt'])?>원)]
                 </div>
                 <div class="summary_item cancel">
-                    [취소 : <?=$cancel['cnt']?>건 (<?=number_format($cancel['amt'])?>원)]
+                    [취소 : <?=number_format($cancel['cnt'])?>건 (<?=number_format($cancel['amt'])?>원)]
                 </div>
             </div>
 			<div class="ant-table-wrapper css-1x5bhkn">
