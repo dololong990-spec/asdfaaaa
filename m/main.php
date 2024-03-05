@@ -202,7 +202,7 @@
 		</div>
 		<div class="main-all-list-container">
 			<div class="main-all-list-box"  onclick="accessGame('evolution_casino','lobby1000')">
-				<div class="img-box mini">
+				<div class="img-box lotus">
 					<img src="/m/img/main/powerball.png">
 				</div>
 				<div class="contents-box">
@@ -216,7 +216,7 @@
 				<button class="play-btn">PLAY ></button>
 			</div>
 			<div class="main-all-list-box" onclick="accessGame('pragmatic_casino','lobby1000')">
-				<div class="img-box mini">
+				<div class="img-box lotus">
 					<img src="/m/img/main/coin_ladder.png">
 				</div>
 				<div class="contents-box">
@@ -230,7 +230,7 @@
 				<button class="play-btn">PLAY ></button>
 			</div>
 			<div class="main-all-list-box" onclick="location.href='/m/m_game.php'">
-				<div class="img-box mini">
+				<div class="img-box lotus">
 					<img src="/m/img/main/eos_powerball.png">
 				</div>
 				<div class="contents-box">
@@ -286,7 +286,7 @@
 				<button class="play-btn">PLAY ></button>
 			</div>
 			<div class="main-all-list-box" onclick="location.href='/m/game_toto.php'">
-				<div class="img-box vr">
+				<div class="img-box lotus">
 					<img src="/m/img/main/mob_vr.png">
 				</div>
 				<div class="contents-box">
