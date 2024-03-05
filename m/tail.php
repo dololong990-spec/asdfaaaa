@@ -37,6 +37,7 @@ include_once('../m/side_menu.php');
             console.log("/slot/gameOpen/"+src+"/"+code);
             $.ajax({
                 type: "post",
+                async: false,
                 url: "/casino/slot_access.php?id="+src+"&uuid="+code,
                 success: function (response) {
                     var res = JSON.parse(response);
@@ -48,6 +49,7 @@ include_once('../m/side_menu.php');
         function getGames(id){
             $.ajax({
                 type: "get",
+                async: false,
                 url: "/casino/slot_list_m.php?id="+id,
                 success: function (response) {
                     $(".game-list-container").empty().append(response);
