@@ -182,10 +182,10 @@
 			<div class="login-container">
                 <form name="foutlogin" action="/_/bbs/login_check.php" onsubmit="return fhead_submit(this);" method="post" autocomplete="off">
 				<div class="field-group">
-					<input class="auth-field" name="username" placeholder="아이디를 입력해주세요">
+					<input class="auth-field" name="mb_id" placeholder="아이디를 입력해주세요">
 				</div>
 				<div class="field-group">
-					<input class="auth-field" type="password" name="password" placeholder="비밀번호를 입력해주세요">
+					<input class="auth-field" type="password" name="mb_password" placeholder="비밀번호를 입력해주세요">
 				</div>
 				<div class="login-btn-container">
 					<button class="submit-btn-type1" type="submit">
@@ -194,7 +194,7 @@
 							로그인
 						</p>
 					</div>
-					</button><button class="submit-btn-type2" onclick="regShow();">
+					</button><button class="submit-btn-type2" type="button" onclick="regShow();">
 					<p class="text-ko">
 						회원가입
 					</p>
