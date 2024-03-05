@@ -406,6 +406,10 @@
                             v = String(v);
                             $("#amount_dep").val($("#amount_dep").val()+v);
                         }
+                        function delNumber(){
+                            $("#amount_dep").val($("#amount_dep").val().slice(0, -1));
+
+                        }
                     </script>
 				</div>
                 <script>
@@ -439,7 +443,7 @@
 					<div class="keypad-box" onClick="addNumber(9)">
 						9
 					</div>
-					<div class="keypad-box" onClick="calc()">
+					<div class="keypad-box" onClick="delNumber()">
 						<img src="/m/img/game/toto/left_c.png">
 					</div>
 					<div class="keypad-box" onClick="addNumber(0)">
