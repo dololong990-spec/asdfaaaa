@@ -385,14 +385,19 @@
 						<button onclick="selChk(5000000);">+500만</button>
 					</div>
                     <script>
-
+                        function resetCoin(){
+                            $("#amount").val(0);
+                        }
                         function selChk(val){
                             var value = parseInt(val);
                             if(!$("#amount_dep").val()) $("amount_dep").val(0);
                             var prevVal = parseInt($("#amount_dep").val());
                             var newVal = value + prevVal;
                             $("#amount_dep").val(newVal);
-
+                        }
+                        function addNumber(v){
+                            if(!$("#amount_dep").val()) $("amount_dep").val(0);
+                            $("amount_dep").val($("amount_dep").val()+v);
                         }
                     </script>
 				</div>
@@ -400,37 +405,37 @@
 
                 </script>
 				<div class="keypad-container">
-					<div class="keypad-box" onClick="number(1)">
+					<div class="keypad-box" onClick="addNumber(1)">
 						1
 					</div>
-					<div class="keypad-box" onClick="number(2)">
+					<div class="keypad-box" onClick="addNumber(2)">
 						2
 					</div>
-					<div class="keypad-box" onClick="number(3)">
+					<div class="keypad-box" onClick="addNumber(3)">
 						3
 					</div>
-					<div class="keypad-box" onClick="number(4)">
+					<div class="keypad-box" onClick="addNumber(4)">
 						4
 					</div>
-					<div class="keypad-box" onClick="number(5)">
+					<div class="keypad-box" onClick="addNumber(5)">
 						5
 					</div>
-					<div class="keypad-box" onClick="number(6)">
+					<div class="keypad-box" onClick="addNumber(6)">
 						6
 					</div>
-					<div class="keypad-box"onClick="number(7)">
+					<div class="keypad-box"onClick="addNumber(7)">
 						7
 					</div>
-					<div class="keypad-box" onClick="number(8)">
+					<div class="keypad-box" onClick="addNumber(8)">
 						8
 					</div>
-					<div class="keypad-box" onClick="number(9)">
+					<div class="keypad-box" onClick="addNumber(9)">
 						9
 					</div>
 					<div class="keypad-box" onClick="calc()">
 						<img src="/m/img/game/toto/left_c.png">
 					</div>
-					<div class="keypad-box" onClick="number(0)">
+					<div class="keypad-box" onClick="addNumber(0)">
 						0
 					</div>
 					<div class="keypad-box submit">
