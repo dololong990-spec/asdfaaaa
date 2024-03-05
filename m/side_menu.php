@@ -390,15 +390,15 @@
                         }
                         function selChk(val){
                             var value = parseInt(val);
-                            if(!$("#amount_dep").val()) $("amount_dep").val(0);
+                            if(!$("#amount_dep").val()) $("#amount_dep").val(0);
                             var prevVal = parseInt($("#amount_dep").val());
                             var newVal = value + prevVal;
                             $("#amount_dep").val(newVal);
                         }
                         function addNumber(v){
                             v = String(v);
-                            if(!$("#amount_dep").val()) $("amount_dep").val(0);
-                            $("amount_dep").val($("amount_dep").val()+v);
+                            if(!$("#amount_dep").val()) $("#amount_dep").val(0);
+                            $("#amount_dep").val($("#amount_dep").val()+v);
                         }
                     </script>
 				</div>
