@@ -351,7 +351,7 @@
 	<div>
 		<div class="ts-info-container">
 			<div class="type-select-container">
-				<button class="active">머니</button><button class="">코인</button>
+				<button class="active" style="width: 100%">머니</button>
 			</div>
 			<div class="info-container">
 				<div class="info-box">
