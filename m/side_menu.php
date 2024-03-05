@@ -7,17 +7,50 @@
 </div>
 </div>
 <div class="p-sidebar-content">
-<div class="welcome-container">
-	<div>
-		<p class="welcome-text">
-			BEAR에 오신 것을 환영합니다!
-		</p>
-		<div class="auth-box">
-			<button class="login"><img src="/m/img/side/login.png">로그인</button>
-			<button class="join"><img src="/m/img/side/add_group.png">회원가입</button>
-		</div>
-	</div>
-</div>
+    <?php if($member['mb_id']) { ?>
+        <div class="welcome-container">
+            <div>
+                <div class="nickname-box">
+                    <span class="nickname-text"><?=$member['mb_id']?>님</span> 환영합니다 <i class="pi pi-chevron-right"></i>
+                </div>
+                <div class="balance-container">
+                    <div>
+                        <div class="balance-box">
+                            <span><?=$member['mb_money']?>원</span>
+                        </div>
+                        <p class="balance-text">
+                            보유머니
+                        </p>
+                    </div>
+                    <div>
+                        <div class="balance-box">
+                            <span><?=$member['mb_point']?>P</span>
+                        </div>
+                        <p class="balance-text">
+                            <span>포인트</span><span class="point-translate-btn"><img src="/m/img/service/swap.png">전환</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="info-btn-box item2">
+                    <button class="mypage" onclick="location.href='/m/mypage.php'"><img src="/m/img/service/user.png">마이페이지</button>
+                    <button class="telegram-btn"><img src="/m/img/service/paper.png">텔레그램 문의</button>
+                </div>
+                <!---->
+            </div>
+        </div>
+    <?php } else { ?>
+        <div class="welcome-container">
+            <div>
+                <p class="welcome-text">
+                    BEAR에 오신 것을 환영합니다!
+                </p>
+                <div class="auth-box">
+                    <button class="login"><img src="/m/img/side/login.png">로그인</button>
+                    <button class="join"><img src="/m/img/side/add_group.png">회원가입</button>
+                </div>
+            </div>
+        </div>
+    <?php } ?>
 <div class="game-list-container">
 	<div class="game-list-box" onclick="location.href='/m/game_toto.php'">
 		<div class="img-box">
