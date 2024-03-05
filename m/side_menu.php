@@ -386,7 +386,7 @@
 					</div>
                     <script>
                         function resetCoin(){
-                            $("#amount").val(0);
+                            $("#amount_dep").val(0);
                         }
                         function selChk(val){
                             var value = parseInt(val);
