@@ -1,12 +1,12 @@
 	</div>
 	<div class="bottom-nav-container">
-		<div class="bottom-nav-item login">
+		<div class="bottom-nav-item <?=($member['mb_id'])?"cash":"login"?>">
 			<div class="img-box">
 				<img src="/m/img/foot/cash.png">
 			</div>
 			 입금
 		</div>
-		<div class="bottom-nav-item login">
+		<div class="bottom-nav-item <?=($member['mb_id'])?"excash":"login"?>">
 			<div class="img-box">
 				<img src="/m/img/foot/exch.png">
 			</div>
@@ -20,9 +20,9 @@
 		</div>
 		<div class="bottom-nav-item nologin">
 			<div class="img-box">
-				<img src="/m/img/foot/hed.png">
+                <span class="pi pi-user p-button-icon"></span>
 			</div>
-			 비회원문의
+			 마이페이지
 		</div>
 	</div>
 </div>
