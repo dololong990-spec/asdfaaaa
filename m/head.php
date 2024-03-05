@@ -37,9 +37,9 @@ include_once ("/var/www/toto/_/common.php");
                 </ul>
             <?php } else { ?>
                 <ul class="p-speeddial-list" role="menu">
-                    <li class="p-speeddial-item" role="none" style="transition-delay: 0ms;"><a href="/m/mypage.php" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-edit"></span></a></li>
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 0ms;" onclick="location.href='/m/mypage.php'"><a href="/m/mypage.php" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-edit"></span></a></li>
                     <li class="p-speeddial-item" role="none" style="transition-delay: 30ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-telegram"></span></a></li>
-                    <li class="p-speeddial-item" role="none" style="transition-delay: 60ms;"><a href="/_/bbs/logout.php?url=<?=$_SERVER['REQUEST_URI']?>" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-out"></span></a></li>
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 60ms;" onclick="location.href='/_/bbs/logout.php?url=<?=$_SERVER['REQUEST_URI']?>'"><a href="/_/bbs/logout.php?url=<?=$_SERVER['REQUEST_URI']?>" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-out"></span></a></li>
                 </ul>
             <?php } ?>
 		</div>
