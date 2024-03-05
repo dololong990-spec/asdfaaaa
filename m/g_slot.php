@@ -119,7 +119,7 @@
 		</div>
 		<div class="slot-game-box" onclick="getGames('gameart_slot')">
 			<div class="logo-box">
-				<img class="logo-img" src="/m/img/game/slot/game_art_color.png">
+				<img class="logo-img" src="/slot_img/game_art_off.png">
 			</div>
 			<div class="title-box" >
 				게임아트
