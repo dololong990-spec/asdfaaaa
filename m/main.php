@@ -169,10 +169,10 @@
 							<img class="character-img" src="/m/img/main/mob_sugarrush.png">
 							<div class="title-box">
 								<p class="title-text">
-									하바네로
+                                    릴렉스게이밍
 								</p>
 								<p class="subtitle-text">
-									Habanero
+									RELA GAMING
 								</p>
 							</div>
 						</div>					
