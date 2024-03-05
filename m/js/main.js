@@ -71,6 +71,7 @@ $(function(){
 		$('.p-dialog-bottom').show();	
 		$('.p-dialog-bottom .p-dialog .login').show();	
 		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .join').hide();
 		$('.p-betting').hide();	
 	});
@@ -81,6 +82,7 @@ $(function(){
 		$('.p-dialog-bottom .p-dialog .login').hide();	
 		$('.p-dialog-bottom .p-dialog .nologin').hide();
 		$('.p-dialog-bottom .p-dialog .join').show();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-betting').hide();	
 	});
 
@@ -89,6 +91,7 @@ $(function(){
 		$('.p-dialog-bottom .p-dialog .login').show();	
 		$('.p-dialog-bottom .p-dialog .nologin').hide();
 		$('.p-dialog-bottom .p-dialog .join').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-betting').hide();	
 	});
 
@@ -96,7 +99,8 @@ $(function(){
 		$('.p-dialog-bottom').show();	
 		$('.p-dialog-bottom .p-dialog .login').hide();	
 		$('.p-dialog-bottom .p-dialog .nologin').show();	
-		$('.p-dialog-bottom .p-dialog .join').hide();	
+		$('.p-dialog-bottom .p-dialog .join').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-betting').hide();	
 	});
 
@@ -115,7 +119,8 @@ $(function(){
 	$('.p-speeddial-item.login').click(function(){		
 		$('.p-dialog-bottom').show();	
 		$('.p-dialog-bottom .p-dialog .login').show();	
-		$('.p-dialog-bottom .p-dialog .nologin').hide();	
+		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .join').hide();	
 		$('.p-betting').hide();	
 	});
@@ -124,6 +129,7 @@ $(function(){
 		$('.p-dialog-bottom').show();	
 		$('.p-dialog-bottom .p-dialog .login').hide();	
 		$('.p-dialog-bottom .p-dialog .nologin').show();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .join').hide();
 		$('.p-betting').hide();	
 	});
@@ -131,7 +137,8 @@ $(function(){
 	$('.p-speeddial-item.join').click(function(){		
 		$('.p-dialog-bottom').show();	
 		$('.p-dialog-bottom .p-dialog .login').hide();	
-		$('.p-dialog-bottom .p-dialog .nologin').hide();	
+		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .join').show();
 		$('.p-betting').hide();	
 	});
@@ -139,6 +146,7 @@ $(function(){
 	$('.bet-slip-btn').click(function(){			
 		$('.p-dialog-bottom .p-dialog .login').hide();	
 		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .join').hide();
 		$('.p-betting').show();	
 	});
