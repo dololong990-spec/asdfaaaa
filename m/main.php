@@ -233,10 +233,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						코인 파워볼
+						에볼루션 카지노
 					</p>
 					<p class="subtitle-text">
-						Coin Powerball
+						Evolution Casino
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
@@ -247,10 +247,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						코인 사다리
+						프라그마틱 카지노
 					</p>
 					<p class="subtitle-text">
-						Coin Ladder
+						Pragmtic Casino
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
@@ -275,10 +275,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						로투스 홀짝
+						엔트리 파워사다리
 					</p>
 					<p class="subtitle-text">
-						Lotus Oddeven
+						NTRY Power Ladder
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
@@ -289,10 +289,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						로투스 바카라
+						프라그마틱 슬롯
 					</p>
 					<p class="subtitle-text">
-						Lotus Baccarat
+						Pragmatic Slot
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
@@ -303,10 +303,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						로투스 용호
+						PlaynGo 슬롯
 					</p>
 					<p class="subtitle-text">
-						Lotus Dragon Tiger
+						PlaynGo Slot
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
