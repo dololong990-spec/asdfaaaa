@@ -109,6 +109,9 @@ $(function(){
 		$('.p-dialog-bottom .p-dialog .cash').show();
 		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .excash').hide();
+		$('.p-dialog-bottom .p-dialog .login').hide();
+		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .join').hide();
 	});
 
 	$('.bottom-nav-container > .bottom-nav-item.excash, .cash_withdraw_btn').click(function(){
@@ -116,6 +119,9 @@ $(function(){
 		$('.p-dialog-bottom .p-dialog .cash').hide();
 		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .excash').show();
+		$('.p-dialog-bottom .p-dialog .login').hide();
+		$('.p-dialog-bottom .p-dialog .nologin').hide();
+		$('.p-dialog-bottom .p-dialog .join').hide();
 	});
 
 	$('.p-speeddial-item.login').click(function(){		
