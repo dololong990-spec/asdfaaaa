@@ -317,24 +317,10 @@
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
-						가상게임
+						스포츠
 					</p>
 					<p class="subtitle-text">
-						Virtual Game
-					</p>
-				</div>
-				<button class="play-btn">PLAY ></button>
-			</div>
-			<div class="main-all-list-box">
-				<div class="img-box horse">
-					<img src="/m/img/main/mob_horse.png" style="width:100%;">
-				</div>
-				<div class="contents-box">
-					<p class="title-text">
-						경마
-					</p>
-					<p class="subtitle-text">
-						Horse Racing
+						SPORTS
 					</p>
 				</div>
 				<button class="play-btn">PLAY ></button>
