@@ -1,3 +1,6 @@
+<?php
+include_once ("/var/www/toto/_/common.php");
+?>
 <html lang="">
 <head>
 <meta charset="utf-8">
