@@ -1,19 +1,19 @@
 <div class="mob-sub-container">
 	<div class="slot-game-container">
-		<div class="slot-game-box pragmatic">
+		<div class="slot-game-box pragmatic" onclick="getGames('pragmatic_slot')">
 			<div class="logo-box">
-				<img class="logo-img" src="/m/img/game/slot/pragmatic_color.png">
+				<img class="logo-img" src="/slot_img/pragmatic_on.png">
 			</div>
 			<div class="title-box">
 				프라그마틱 슬롯
 			</div>
 		</div>
-		<div class="slot-game-box">
+		<div class="slot-game-box" onclick="getGames('habanero_slot')">
 			<div class="logo-box">
-				<img class="logo-img" src="/m/img/game/slot/asia_color.png">
+				<img class="logo-img" src="/slot_img/habanero_off.png">
 			</div>
 			<div class="title-box">
-				아시아 게이밍
+				하바네로
 			</div>
 		</div>
 		<div class="slot-game-box">
