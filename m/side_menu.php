@@ -181,6 +181,7 @@
 			</div>
 			<div class="login-container">
                 <form name="foutlogin" action="/_/bbs/login_check.php" onsubmit="return fhead_submit(this);" method="post" autocomplete="off">
+                    <input type="hidden" name="url" value="<?=$_SERVER['REQUEST_URI']?>">
 				<div class="field-group">
 					<input class="auth-field" name="mb_id" placeholder="아이디를 입력해주세요">
 				</div>
@@ -240,40 +241,6 @@
 			</div>
 		</div>
 		<!---->
-
-		<div class="p-dialog-content nologin" style="display:none">
-			<div class="header-box">
-				<p>
-					비회원문의
-				</p>
-				<img class="close-img" src="/m/img/side/close.png">
-			</div>
-			<div class="cs-modal-container">
-				<div class="field-group">
-					<div class="input-box">
-						<input class="auth-field" name="name" placeholder="문의하실 분의 이름을 입력해주세요">
-					</div>
-				</div>
-				<div class="field-group">
-					<div class="input-box">
-						<input class="auth-field" name="phone" placeholder="안내받으실 휴대폰번호를 입력해주세요">
-					</div>
-				</div>
-				<div class="field-group">
-					<div class="input-box">
-						<input class="auth-field" name="telegram" placeholder="안내받으실 텔레그램 아이디를 입력해주세요">
-					</div>
-				</div>
-				<div class="field-group">
-					<textarea placeholder="문의내용을 남겨주시면 입력하신 연락처를 통해 문자 혹은 전화를 통해 안내드리도록 하겠습니다" rows="8"></textarea>
-				</div>
-				<button class="submit-btn-type1">
-				<p class="text-ko">
-					문의요청
-				</p>
-				</button>
-			</div>
-		</div>
 
 		<div class="p-dialog-content join" style="display:none;">
 		<div class="header-box">
