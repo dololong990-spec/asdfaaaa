@@ -74,7 +74,7 @@
 			계좌요청
 		</p>
 	</div>
-	<div class="service-btn-box">
+	<div class="service-btn-box cash_deposit_btn">
 		<div class="img-box">
 			<img src="/m/img/foot/cash.png">
 		</div>
@@ -82,20 +82,12 @@
 			입금
 		</p>
 	</div>
-	<div class="service-btn-box">
+	<div class="service-btn-box cash_withdraw_btn">
 		<div class="img-box">
 			<img src="/m/img/foot/exch.png">
 		</div>
 		<p class="title">
 			출금
-		</p>
-	</div>
-	<div class="service-btn-box">
-		<div class="img-box">
-			<img src="/m/img/side/live_player.png">
-		</div>
-		<p class="title">
-			실시간중계
 		</p>
 	</div>
 	<div class="service-btn-box" onclick="location.href='/m/customer.php'">
@@ -120,14 +112,6 @@
 		</div>
 		<p class="title">
 			포인트내역
-		</p>
-	</div>
-	<div class="service-btn-box">
-		<div class="img-box">
-			<img src="/m/img/side/result.png">
-		</div>
-		<p class="title">
-			경기결과
 		</p>
 	</div>
 	<div class="service-btn-box" onclick="location.href='/m/board_event.php'">
