@@ -523,7 +523,7 @@
                         function resetCoin2(){
                             $("#amount_with").val(0);
                         }
-                        function selChk(val){
+                        function selChk2(val){
                             var value = parseInt(val);
                             if(!$("#amount_with").val()) $("#amount_with").val(0);
                             var prevVal = parseInt($("#amount_with").val());
