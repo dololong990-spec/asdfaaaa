@@ -60,7 +60,7 @@ include_once("head.php");
                 </div>
                 <div class="transaction-request-container">
                     <div class="money-type-container"><button class="cash active"> 현금 </button></div>
-                    <div class="deposit-type-container"><input type="hidden" name="deposit_type" id="deposit_type" value="카지노"><button class="active">카지노</button><button class="">슬롯</button><button class="">스포츠</button><button class="">미니게임</button><button class="">가상게임</button><button class="">선택안함</button></div>
+                    <div class="deposit-type-container"><input type="hidden" name="deposit_type" id="deposit_type" value="카지노"><button class="active">카지노</button><button class="">슬롯</button><button class="">스포츠</button><button class="">미니게임</button><button class="">선택안함</button></div>
                     <div class="amount-container">
                         <div class="amount-box"><input placeholder="금액 직접입력" pattern="\d*" name="amount" id="amount"><img src="/img/delete_circle.a044f6bb.png"></div>
                         <p class="bank-holder-text">입금자: <?=$member['mb_name']?></p>

@@ -356,7 +356,7 @@
 			<div class="info-container">
 				<div class="info-box">
 					<div>
-						<span class="name-text">김지창</span>님의 보유머니
+						<span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
 					</div>
 					<div class="balance-text">
 						<span>0원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
@@ -366,7 +366,7 @@
 				<!---->
 			</div>
 			<div class="type-select-container">
-				<button class="active">카지노</button><button class="">슬롯</button><button class="">스포츠</button><button class="">미니게임</button><button class="">가상게임</button><button class="">선택안함</button>
+                <input type="hidden" name="deposit_type" id="deposit_type" value="카지노"><button class="active">카지노</button><button class="">슬롯</button><button class="">스포츠</button><button class="">미니게임</button><button class="">선택안함</button>
 			</div>
 			<div class="amount-box">
 						<span>
@@ -385,6 +385,13 @@
 						<button onclick="selChk(5000000);">+500만</button>
 					</div>
                     <script>
+
+                        $(".type-select-container button").on("click",function(){
+                            $("#deposit_type").val($(this).html());
+                            $(".deposit-type-container button").removeClass("active");
+                            $(this).addClass("active");
+                        });
+
                         function resetCoin(){
                             $("#amount_dep").val(0);
                         }
