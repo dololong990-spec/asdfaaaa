@@ -33,6 +33,18 @@ include_once('../m/side_menu.php');
     <script>
         <?php if($member['mb_id']){ ?>
 
+        function accessGame (src,code){
+            console.log("/slot/gameOpen/"+src+"/"+code);
+            $.ajax({
+                type: "post",
+                url: "/casino/slot_access.php?id="+src+"&uuid="+code,
+                success: function (response) {
+                    var res = JSON.parse(response);
+                    console.log(res);
+                    window.open(res.url, "_blank", "width=1200, height=800");
+                }
+            });
+        }
         function getGames(id){
             $.ajax({
                 type: "get",
@@ -46,6 +58,9 @@ include_once('../m/side_menu.php');
         <?php } else { ?>
 
         function getGames(id){
+            alert("로그인 후 이용바랍니다.");
+        }
+        function accessGame(src,uuid){
             alert("로그인 후 이용바랍니다.");
         }
         <?php } ?>
