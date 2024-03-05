@@ -410,6 +410,27 @@
                             $("#amount_dep").val($("#amount_dep").val().slice(0, -1));
 
                         }
+
+                        $(function () {
+
+                            $(".submit-deposit").on("click",function(){
+                                if(!$("#amount_dep").val()) $("#amount_dep").val(0);
+                                if(!$("#amount_dep").val() || $("#amount_dep").val() == 0){
+                                    alert("입금금액을 확인해주세요");
+                                    return;
+                                }
+
+                                $.ajax({
+                                    type: "post",
+                                    url: "/api/deposit.php",
+                                    data: {deposit_type:$("#deposit_type").val(), amount:$("#amount_dep").val()},
+                                    success: function (response) {
+                                        alert(response);
+                                        location.reload();
+                                    }
+                                });
+                            })
+                        });
                     </script>
 				</div>
                 <script>
@@ -449,7 +470,7 @@
 					<div class="keypad-box" onClick="addNumber(0)">
 						0
 					</div>
-					<div class="keypad-box submit">
+					<div class="keypad-box submit-deposit">
 						완료
 					</div>
 				</div>
