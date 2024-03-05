@@ -359,7 +359,7 @@
 						<span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
 					</div>
 					<div class="balance-text">
-						<span>0원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+						<span><?=$member['mb_money']?>원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
 					</div>
 				</div>
 				<button class="account-btn">계좌요청</button>
@@ -495,7 +495,7 @@
                                 <span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
                             </div>
                             <div class="balance-text">
-                                <span>0원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+                                <span><?=$member['mb_money']?>원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
                             </div>
                         </div>
                         <button class="account-btn">계좌요청</button>
