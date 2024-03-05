@@ -14,7 +14,7 @@
                         <?=$member['mb_money']?>원
 					</div>
 					<div>
-						<button>입금</button><button>출금</button>
+						<button class="cash_deposit_btn">입금</button><button class="cash_withdraw_btn">출금</button>
 					</div>
 				</div>
 				<div>
