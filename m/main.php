@@ -43,7 +43,7 @@
 					SOCCER
 				</p>
 			</div>
-			<div class="main-sports-game">
+			<div class="main-sports-game" onclick="location.href='/m/game_toto.php'">
 				<img src="/m/img/main/mob_livesports.png">
 				<p class="title-text">
 					농구
@@ -100,10 +100,10 @@
 							<img class="girl-img" src="/m/img/main/c_bota_n.png">
 							<div class="title-box">
 								<p class="title-text">
-									보타
+									플레이텍
 								</p>
 								<p class="subtitle-text">
-									Bota
+									Playtech
 								</p>
 							</div>
 						</div>						
