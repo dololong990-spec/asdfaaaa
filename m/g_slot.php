@@ -1,6 +1,12 @@
 <style>
+    .mobile .slot-game-container .slot-game-box .logo-box .logo-img {
+        width: 110px;
+    }
     .logo-img{
-        filter:invert(1);
+        filter:invert(0);
+    }
+    .mobile .slot-game-container .slot-game-box {
+        background: linear-gradient(180deg, #ffc0c0, #ff768f);
     }
 </style>
 <div class="mob-sub-container">
