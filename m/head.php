@@ -10,7 +10,7 @@ include_once ("/var/www/toto/_/common.php");
 <title>BEAR</title>
 <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="/m/js/main.js"></script>
+<script src="/m/js/main.js?<?=time()?>"></script>
 <link href="/m/css/style.css" rel="stylesheet">
 <link href="/m/css/main.css" rel="stylesheet">
 </head>
