@@ -31,6 +31,7 @@ include_once('../m/side_menu.php');
 ?>
 
     <script>
+        <?php if($member['mb_id']){ ?>
 
         function getGames(id){
             $.ajax({
@@ -42,6 +43,12 @@ include_once('../m/side_menu.php');
                 }
             });
         }
+        <?php } else { ?>
+
+        function getGames(id){
+            alert("로그인 후 이용바랍니다.");
+        }
+        <?php } ?>
     </script>
 
 <div class="p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-bottom slot" style="display:none;z-index: 1101;">
