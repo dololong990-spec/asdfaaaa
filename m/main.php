@@ -165,7 +165,7 @@
 						</div>					
 					</div>
 					<div class="swiper-slide">
-						<div class="main-slot-game" onclick="getGames('habanero_slot')">
+						<div class="main-slot-game" onclick="getGames('relax_slot')">
 							<img class="character-img" src="/m/img/main/mob_sugarrush.png">
 							<div class="title-box">
 								<p class="title-text">
