@@ -396,6 +396,7 @@
                             $("#amount_dep").val(newVal);
                         }
                         function addNumber(v){
+                            v = String(v);
                             if(!$("#amount_dep").val()) $("amount_dep").val(0);
                             $("amount_dep").val($("amount_dep").val()+v);
                         }
