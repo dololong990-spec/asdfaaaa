@@ -210,7 +210,7 @@
 						<span class="name-text">김지창</span>님의 보유머니
 					</div>
 					<div class="balance-text">
-						<span>0원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+						<span>0원</span><a href="/m/cash_history.php"><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span></a>
 					</div>
 				</div>
 				<button class="account-btn">계좌요청</button>
@@ -291,7 +291,7 @@
 							<div>
 								<span class="name-text">김지창</span>님의 보유머니
 							</div>
-							<div class="balance-text">
+							<div class="balance-text" onclick="location.href='/m/excash_history.php'">
 								0원 <span class="history-text"> 출금내역 <i class="pi pi-chevron-right"></i></span>
 							</div>
 							<div>
