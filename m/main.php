@@ -75,7 +75,7 @@
 									마이크로게이밍
 								</p>
 								<p class="subtitle-text">
-									MicroGaming-1
+									MicroGaming
 								</p>
 							</div>
 						</div>						
