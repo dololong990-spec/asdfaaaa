@@ -52,7 +52,7 @@ include_once('../m/side_menu.php');
                 async: false,
                 url: "/casino/slot_list_m.php?id="+id,
                 success: function (response) {
-                    $(".game-list-container").empty().append(response);
+                    $(".slot .game-list-container").empty().append(response);
                     $(".slot").show();
                 }
             });
