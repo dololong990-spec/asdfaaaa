@@ -325,6 +325,7 @@
 				</div>
 				<button class="play-btn">PLAY ></button>
 			</div>
+			</div>
 		</div>
 	</div>
 </div>
