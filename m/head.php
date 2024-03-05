@@ -29,12 +29,19 @@ include_once ("/var/www/toto/_/common.php");
 			<button class="p-button p-component p-button-icon-only p-speeddial-button p-button-rounded p-speeddial-rotate" type="button">			
 			<span class="pi pi-user p-button-icon"></span><span class="p-button-label">&nbsp;</span>		
 			</button>
-			<ul class="p-speeddial-list" role="menu">
-				<li class="p-speeddial-item login" role="none" style="transition-delay: 0ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-in"></span></a></li>
-				<li class="p-speeddial-item join" role="none" style="transition-delay: 30ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-plus"></span></a></li>
-				<li class="p-speeddial-item nologin" role="none" style="transition-delay: 60ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-whatsapp"></span></a></li>
-				<li class="p-speeddial-item" role="none" style="transition-delay: 90ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-telegram"></span></a></li>
-			</ul>
+            <?php if(!$member['mb_id']) { ?>
+                <ul class="p-speeddial-list" role="menu">
+                    <li class="p-speeddial-item login" role="none" style="transition-delay: 0ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-in"></span></a></li>
+                    <li class="p-speeddial-item join" role="none" style="transition-delay: 30ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-plus"></span></a></li>
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 90ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-telegram"></span></a></li>
+                </ul>
+            <?php } else { ?>
+                <ul class="p-speeddial-list" role="menu">
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 0ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-edit"></span></a></li>
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 30ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-telegram"></span></a></li>
+                    <li class="p-speeddial-item" role="none" style="transition-delay: 60ms;"><a href="/_/bbs/logout.php?url=<?=$_SERVER['REQUEST_URI']?>" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-out"></span></a></li>
+                </ul>
+            <?php } ?>
 		</div>
 	</div>
 	</header>
