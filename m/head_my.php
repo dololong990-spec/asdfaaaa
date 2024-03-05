@@ -1,0 +1,38 @@
+<html lang="">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+<link rel="icon" href="/favicon.ico">
+<title>BEAR</title>
+<script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="/m/js/main.js"></script>
+<link href="/m/css/style.css" rel="stylesheet">
+<link href="/m/css/main.css" rel="stylesheet">
+</head>
+<body class="mobile white">
+<div id="app" data-v-app="">
+	<section class="header-wrapper">
+		<header>
+			<div>
+				<img class="menu-img" src="/m/img/head/menu.png">
+			</div>
+			<div>
+				<a href="/m/"><img class="logo-img" src="/m/img/head/logo.png"></a>
+			</div>
+	<div class="right-menu-box">
+		<div class="p-speeddial p-component p-speeddial-linear p-speeddial-direction-down header-speed-dial" style="right: 0px; top: 24px;">
+			<button class="p-button p-component p-button-icon-only p-speeddial-button p-button-rounded p-speeddial-rotate" type="button">			
+			<span class="pi pi-user p-button-icon"></span><span class="p-button-label">&nbsp;</span>		
+			</button>
+			<ul class="p-speeddial-list" role="menu">
+				<li class="p-speeddial-item" role="none" style="transition-delay: 0ms;"><a href="/m/mypage.php" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-user-edit"></span></a></li>
+				<li class="p-speeddial-item" role="none" style="transition-delay: 90ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-telegram"></span></a></li>
+				<li class="p-speeddial-item" role="none" style="transition-delay: 60ms;"><a href="#" role="menuitem" class="p-speeddial-action"><span class="p-speeddial-action-icon pi pi-sign-out"></span></a></li>
+			</ul>
+		</div>
+	</div>
+	</header>
+</section>
+<div class="main-container">

@@ -1,0 +1,72 @@
+<div class="mob-sub-container">
+	<div class="mypage-container">
+		<div class="mypage-welcome-box">
+			<span>지콩이이</span>님 <br>
+			 안녕하세요!
+		</div>
+		<div class="mypage-balance-container">
+			<div class="mypage-balance-box">
+				<div class="label">
+					내 지갑
+				</div>
+				<div class="balance-box">
+					<div class="balance-text">
+						0원
+					</div>
+					<div>
+						<button>입금</button><button>출금</button>
+					</div>
+				</div>
+				<div>
+					광주 ***1025531***
+				</div>
+			</div>
+		</div>
+		<div class="mypage-point-container">
+			<div class="mypage-point-box">
+				<div class="label">
+					적립 포인트
+				</div>
+				<div class="point-text">
+					0P <i class="pi pi-chevron-right"></i>
+				</div>
+			</div>
+			<div class="mypage-point-swap-box">
+				<img src="/m/img/mypage/swap.png">
+				<div>
+					전환하기
+				</div>
+			</div>
+		</div>
+		<div class="mypage-sms-container">
+			<!---->
+			<button class="telegram-btn"><img src="/m/img/mypage/paper_plane.png">텔레그램 문의</button>
+		</div>
+		<div class="mypage-menu-container">
+			<div class="mypage-menu-box">
+				<img src="/m/img/mypage/bell.png">
+				<div>
+					쪽지
+				</div>
+			</div>
+			<div class="mypage-menu-box">
+				<img src="/m/img/mypage/change_password.png">
+				<div>
+					비밀번호 변경
+				</div>
+			</div>
+			<div class="mypage-menu-box">
+				<img src="/m/img/mypage/history_clock.png">
+				<div onclick="location.href='/m/bet_history.php'">
+					배팅내역
+				</div>
+			</div>
+			<div class="mypage-menu-box">
+				<img src="/m/img/mypage/signout.png">
+				<div>
+					로그아웃
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
