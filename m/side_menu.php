@@ -180,7 +180,7 @@
 				<img class="close-img" src="/m/img/side/close.png">
 			</div>
 			<div class="login-container">
-                <form action="">
+                <form name="foutlogin" action="/_/bbs/login_check.php" onsubmit="return fhead_submit(this);" method="post" autocomplete="off">
 				<div class="field-group">
 					<input class="auth-field" name="username" placeholder="아이디를 입력해주세요">
 				</div>
@@ -188,18 +188,54 @@
 					<input class="auth-field" type="password" name="password" placeholder="비밀번호를 입력해주세요">
 				</div>
 				<div class="login-btn-container">
-					<button class="submit-btn-type1">
+					<button class="submit-btn-type1" type="submit">
 					<div>
 						<p class="text-ko">
 							로그인
 						</p>
 					</div>
-					</button><button class="submit-btn-type2">
+					</button><button class="submit-btn-type2" onclick="regShow();">
 					<p class="text-ko">
 						회원가입
 					</p>
 					</button>
 				</div>
+
+                    <script>
+                        function regShow(){
+                            $('.p-dialog-bottom').show();
+                            $('.p-dialog-bottom .p-dialog .login').hide();
+                            $('.p-dialog-bottom .p-dialog .nologin').hide();
+                            $('.p-dialog-bottom .p-dialog .join').show();
+                            $('.p-betting').hide();
+                        }
+                        function fhead_submit(f)
+                        {
+                            var mb_id = $.trim($(f).find("input[name=mb_id]").val());
+                            var mb_password = $.trim($(f).find("input[name=mb_password]").val());
+                            var result = true;
+
+                            $.ajax({
+                                url: '/login.php',
+                                type: 'POST',
+                                async: false,
+                                cache: false,
+                                dataType: 'json',
+                                data: {
+                                    mb_id: mb_id,
+                                    mb_password, mb_password
+                                },
+                                success: function(data) {
+                                    if (data.error) {
+                                        alert(data.error);
+                                        result = false;
+                                    }
+                                }
+                            });
+
+                            return result;
+                        }
+                    </script>
                 </form>
 			</div>
 		</div>
