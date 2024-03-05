@@ -107,12 +107,14 @@ $(function(){
 	$('.bottom-nav-container > .bottom-nav-item.cash, .cash_deposit_btn').click(function(){
 		$('.p-dialog-bottom').show();			
 		$('.p-dialog-bottom .p-dialog .cash').show();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .excash').hide();
 	});
 
 	$('.bottom-nav-container > .bottom-nav-item.excash, .cash_withdraw_btn').click(function(){
 		$('.p-dialog-bottom').show();			
 		$('.p-dialog-bottom .p-dialog .cash').hide();
+		$('.p-dialog-bottom .p-dialog .register').hide();
 		$('.p-dialog-bottom .p-dialog .excash').show();
 	});
 
