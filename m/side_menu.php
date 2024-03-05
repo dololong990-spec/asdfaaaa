@@ -51,14 +51,6 @@
 			미니게임
 		</p>
 	</div>
-	<div class="game-list-box" onclick="location.href='/m/vr_game.php'">
-		<div class="img-box">
-			<img src="/m/img/side/vr.png">
-		</div>
-		<p class="title">
-			가상게임
-		</p>
-	</div>
 	<!--<div class="game-list-box">
 		<div class="img-box">
 			<img src="/m/img/side/racing.png">
