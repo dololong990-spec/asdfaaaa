@@ -387,7 +387,7 @@
                     <script>
 
                         function selChk(val){
-                            var value = parseInt($(this).data("value"));
+                            var value = parseInt(val);
                             if(!$("#amount_dep").val()) $("amount_dep").val(0);
                             var prevVal = parseInt($("#amount_dep").val());
                             var newVal = value + prevVal;
