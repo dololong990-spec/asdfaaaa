@@ -455,7 +455,7 @@
 					<div class="keypad-box" onClick="addNumber(6)">
 						6
 					</div>
-					<div class="keypad-box"onClick="addNumber(7)">
+					<div class="keypad-box" onClick="addNumber(7)">
 						7
 					</div>
 					<div class="keypad-box" onClick="addNumber(8)">
@@ -476,6 +476,135 @@
 				</div>
 			</div>
 		</div>
+
+        <div class="p-dialog-content excash" style="display:none">
+            <div class="header-box">
+                <p>
+                    출금신청
+                </p>
+                <img class="close-img" src="/m/img/game/toto/bet_close.png">
+            </div>
+            <div>
+                <div class="ts-info-container">
+                    <div class="type-select-container" style="grid-template-columns: none;">
+                        <button class="active" style="width: 100%">머니</button>
+                    </div>
+                    <div class="info-container">
+                        <div class="info-box">
+                            <div>
+                                <span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
+                            </div>
+                            <div class="balance-text">
+                                <span>0원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+                            </div>
+                        </div>
+                        <button class="account-btn">계좌요청</button>
+                        <!---->
+                    </div>
+                    <div class="amount-box">
+						<span>
+						<input type="text" pattern="[0-9]+([,][0-9]+)*" id="amount_with" inputmode="numeric" maxlength="10" name="price" value="" size="10" class="Ipt CartIpt" onfocus="this.select()" onkeyup="Account2(this.value)" onkeydown="javascript: if(event.keyCode == 13) { CheckForm(&#39;bett&#39;); return false;}" style="width:175px;font-size: 30px;padding: 20px;border: none;background: #f5f5f5 !important;" readonly="">원
+						</span>
+                        <img src="/m/img/game/toto/delete_circle.png" onclick="resetCoin2();">
+                    </div>
+                    <div class="amount-btn-box">
+                        <button onclick="selChk2(5000)">+5천</button>
+                        <button onclick="selChk2(10000)">+1만</button>
+                        <button onclick="selChk2(30000)">+3만</button>
+                        <button onclick="selChk2(50000)">+5만</button>
+                        <button onclick="selChk2(100000)">+10만</button>
+                        <button onclick="selChk2(500000)">+50만</button>
+                        <button onclick="selChk2(1000000)">+100만</button>
+                        <button onclick="selChk2(5000000);">+500만</button>
+                    </div>
+                    <script>
+
+
+                        function resetCoin2(){
+                            $("#amount_with").val(0);
+                        }
+                        function selChk(val){
+                            var value = parseInt(val);
+                            if(!$("#amount_with").val()) $("#amount_with").val(0);
+                            var prevVal = parseInt($("#amount_with").val());
+                            var newVal = value + prevVal;
+                            $("#amount_with").val(newVal);
+                        }
+                        function addNumber2(v){
+                            v = String(v);
+                            $("#amount_with").val($("#amount_with").val()+v);
+                        }
+                        function delNumber2(){
+                            $("#amount_with").val($("#amount_with").val().slice(0, -1));
+
+                        }
+
+                        $(function () {
+
+                            $(".submit-withdraw").on("click",function(){
+                                if(!$("#amount_with").val()) $("#amount_with").val(0);
+                                if(!$("#amount_with").val() || $("#amount_with").val() == 0){
+                                    alert("출금금액을 확인해주세요");
+                                    return;
+                                }
+
+                                $.ajax({
+                                    type: "post",
+                                    url: "/api/withdraw.php",
+                                    data: {amount:$("#amount_with").val()},
+                                    success: function (response) {
+                                        alert(response);
+                                        location.reload();
+                                    }
+                                });
+                            })
+                        });
+                    </script>
+                </div>
+                <script>
+
+                </script>
+                <div class="keypad-container">
+                    <div class="keypad-box" onClick="addNumber2(1)">
+                        1
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(2)">
+                        2
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(3)">
+                        3
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(4)">
+                        4
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(5)">
+                        5
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(6)">
+                        6
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(7)">
+                        7
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(8)">
+                        8
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(9)">
+                        9
+                    </div>
+                    <div class="keypad-box" onClick="delNumber2()">
+                        <img src="/m/img/game/toto/left_c.png">
+                    </div>
+                    <div class="keypad-box" onClick="addNumber2(0)">
+                        0
+                    </div>
+                    <div class="keypad-box submit-withdraw">
+                        완료
+                    </div>
+                </div>
+            </div>
+        </div>
+
 		<script src="/m/js/calc.js"></script>
 
 	<span class="p-hidden-accessible p-hidden-focusable" tabindex="0" aria-hidden="true" role="presentation"></span>
