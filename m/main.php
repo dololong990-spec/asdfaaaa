@@ -34,7 +34,7 @@
 			</div>
 		</div>
 		<div class="main-sports-box">
-			<div class="main-sports-game">
+			<div class="main-sports-game" onclick="location.href='/m/game_toto.php'">
 				<img src="/m/img/main/mob_sports.png">
 				<p class="title-text">
 					축구
