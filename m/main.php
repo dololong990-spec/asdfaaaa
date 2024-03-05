@@ -259,7 +259,7 @@
 			</div>
 			<div class="main-all-list-box"  onclick="getGames('pragmatic_slot')">
 				<div class="img-box lotus">
-					<img src="/m/img/main/mob_5lion.png">
+					<img src="/slot_img/pragmatic_off.png">
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
@@ -273,7 +273,7 @@
 			</div>
 			<div class="main-all-list-box" onclick="getGames('png_slot')">
 				<div class="img-box lotus">
-					<img src="/m/img/main/mob_thetweetyhouse.png">
+					<img src="/slot_img/playngo_off.png">
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
