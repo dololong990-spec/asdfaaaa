@@ -96,20 +96,6 @@
 					</div>
 					<div class="swiper-slide">
 						<div class="main-casino-game">
-							<img class="logo-img" src="/m/img/main/c_bota.png">
-							<img class="girl-img" src="/m/img/main/c_bota_n.png">
-							<div class="title-box">
-								<p class="title-text">
-									플레이텍
-								</p>
-								<p class="subtitle-text">
-									Playtech
-								</p>
-							</div>
-						</div>						
-					</div>
-					<div class="swiper-slide">
-						<div class="main-casino-game">
 							<img class="logo-img" src="/m/img/main/c_evo.png">
 							<img class="girl-img" src="/m/img/main/c_evo_n.png">
 							<div class="title-box">
