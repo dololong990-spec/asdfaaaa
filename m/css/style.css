@@ -3185,8 +3185,9 @@ footer .desc-box p {
 
 .mobile .main-slot-container .main-slot-box .main-slot-slide .swiper-slide .main-slot-game .character-img {
     position: absolute;
-    bottom: 52px;
+    bottom: 40px;
     width: 110px;
+    filter: invert(1);
     left: 50%;
     transform: translateX(-50%)
 }
