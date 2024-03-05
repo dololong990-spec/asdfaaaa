@@ -37,7 +37,7 @@ include_once("./common.php");
                                                 success: function (response) {
                                                     var res = JSON.parse(response);
                                                     console.log(res);
-                                                        window.open(res.url, "_blank", "width=1200, height=800");
+                                                    location.href=res.url;
                                                 }
                                             });
                                         });
