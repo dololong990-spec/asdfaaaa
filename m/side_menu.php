@@ -370,7 +370,7 @@
 			</div>
 			<div class="amount-box">
 						<span>
-						<input type="text" pattern="[0-9]+([,][0-9]+)*" inputmode="numeric" maxlength="10" name="price" id="price" value="0" size="10" class="Ipt CartIpt" onfocus="this.select()" onkeyup="Account2(this.value)" onkeydown="javascript: if(event.keyCode == 13) { CheckForm(&#39;bett&#39;); return false;}" style="width:175px;font-size: 30px;padding: 20px;border: none;background: #f5f5f5 !important;" readonly="">원	
+						<input type="text" pattern="[0-9]+([,][0-9]+)*" id="amount_dep" inputmode="numeric" maxlength="10" name="price" id="price" value="0" size="10" class="Ipt CartIpt" onfocus="this.select()" onkeyup="Account2(this.value)" onkeydown="javascript: if(event.keyCode == 13) { CheckForm(&#39;bett&#39;); return false;}" style="width:175px;font-size: 30px;padding: 20px;border: none;background: #f5f5f5 !important;" readonly="">원
 						</span>
 						<img src="/m/img/game/toto/delete_circle.png" onclick="resetCoin();">
 					</div>
@@ -382,9 +382,23 @@
 						<button onclick="selChk(100000)">+10만</button>
 						<button onclick="selChk(500000)">+50만</button>
 						<button onclick="selChk(1000000)">+100만</button>
-						<button onclick="maxBet(2000000,10000000);">MAX</button>
+						<button onclick="selChk(5000000);">+500만</button>
 					</div>
+                    <script>
+
+                        function selChk(val){
+                            var value = parseInt($(this).data("value"));
+                            if(!$("#amount_dep").val()) $("amount_dep").val(0);
+                            var prevVal = parseInt($("#amount_dep").val());
+                            var newVal = value + prevVal;
+                            $("#amount_dep").val(newVal);
+
+                        }
+                    </script>
 				</div>
+                <script>
+
+                </script>
 				<div class="keypad-container">
 					<div class="keypad-box" onClick="number(1)">
 						1
