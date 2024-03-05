@@ -370,7 +370,7 @@
 			</div>
 			<div class="amount-box">
 						<span>
-						<input type="text" pattern="[0-9]+([,][0-9]+)*" id="amount_dep" inputmode="numeric" maxlength="10" name="price" id="price" value="0" size="10" class="Ipt CartIpt" onfocus="this.select()" onkeyup="Account2(this.value)" onkeydown="javascript: if(event.keyCode == 13) { CheckForm(&#39;bett&#39;); return false;}" style="width:175px;font-size: 30px;padding: 20px;border: none;background: #f5f5f5 !important;" readonly="">원
+						<input type="text" pattern="[0-9]+([,][0-9]+)*" id="amount_dep" inputmode="numeric" maxlength="10" name="price" value="0" size="10" class="Ipt CartIpt" onfocus="this.select()" onkeyup="Account2(this.value)" onkeydown="javascript: if(event.keyCode == 13) { CheckForm(&#39;bett&#39;); return false;}" style="width:175px;font-size: 30px;padding: 20px;border: none;background: #f5f5f5 !important;" readonly="">원
 						</span>
 						<img src="/m/img/game/toto/delete_circle.png" onclick="resetCoin();">
 					</div>
