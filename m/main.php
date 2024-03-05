@@ -143,10 +143,10 @@
 							<img class="character-img" src="/m/img/main/mob_5lion.png">
 							<div class="title-box">
 								<p class="title-text">
-									5라이언즈 메가웨이즈
+									프라그마틱 플레이
 								</p>
 								<p class="subtitle-text">
-									5Lions Megaways
+									Pragmatic Play
 								</p>
 							</div>
 						</div>						
@@ -156,10 +156,10 @@
 							<img class="character-img" src="/m/img/main/mob_thedoghouse.png">
 							<div class="title-box">
 								<p class="title-text">
-									더도그 하우스 메가웨이즈
+                                    노 리밋 시티
 								</p>
 								<p class="subtitle-text">
-									The Dog House Megaways
+									No Limit City
 								</p>
 							</div>
 						</div>					
@@ -169,52 +169,26 @@
 							<img class="character-img" src="/m/img/main/mob_sugarrush.png">
 							<div class="title-box">
 								<p class="title-text">
-									슈가러쉬
+									하바네로
 								</p>
 								<p class="subtitle-text">
-									Sugar Rush
+									Habanero
 								</p>
 							</div>
 						</div>					
 					</div>
-					<div class="swiper-slide">
+					<div class="swiper-slide slide">
 						<div class="main-slot-game">
 							<img class="character-img" src="/m/img/main/mob_thetweetyhouse.png">
 							<div class="title-box">
 								<p class="title-text">
-									더 트위티 하우스
+									플레이 엔 고
 								</p>
 								<p class="subtitle-text">
-									The Tweety House
+									Play'n GO
 								</p>
 							</div>
 						</div>					
-					</div>
-					<div class="swiper-slide">
-						<div class="main-slot-game">
-							<img class="character-img" src="/m/img/main/mob_wildwestgold.png" >
-							<div class="title-box">
-								<p class="title-text">
-									와일드 웨스트 골드
-								</p>
-								<p class="subtitle-text">
-									Wild West Gold
-								</p>
-							</div>
-						</div>						
-					</div>
-					<div class="swiper-slide slide">
-						<div class="main-slot-game">
-							<img class="character-img" src="/m/img/main/mob_gateofolympus.png">
-							<div class="title-box">
-								<p class="title-text">
-									게이트 오브 올림푸스
-								</p>
-								<p class="subtitle-text">
-									Gate of Olympus
-								</p>
-							</div>
-						</div>						
 					</div>
 				</div>			
 			</div>
