@@ -303,16 +303,3 @@
 		</div>
 	</div>
 </div>
-<script>
-
-    function getGames(id){
-        $.ajax({
-            type: "get",
-            url: "/casino/slot_list_m.php?id="+id,
-            success: function (response) {
-                $(".game-list-container").empty().append(response);
-                $(".slot").show();
-            }
-        });
-    }
-</script>

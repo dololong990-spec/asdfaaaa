@@ -30,6 +30,19 @@
 include_once('../m/side_menu.php'); 
 ?>
 
+    <script>
+
+        function getGames(id){
+            $.ajax({
+                type: "get",
+                url: "/casino/slot_list_m.php?id="+id,
+                success: function (response) {
+                    $(".game-list-container").empty().append(response);
+                    $(".slot").show();
+                }
+            });
+        }
+    </script>
 
 <div class="p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-bottom slot" style="display:none;z-index: 1101;">
         <div class="p-dialog p-component p-ripple-disabled slot-game-modal" role="dialog" aria-labelledby="pv_id_4_header" aria-modal="true" pv_id_5="" style="width: 100%; background: unset;">
