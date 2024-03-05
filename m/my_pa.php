@@ -1,7 +1,7 @@
 <div class="mob-sub-container">
 	<div class="mypage-container">
 		<div class="mypage-welcome-box">
-			<span>지콩이이</span>님 <br>
+			<span><?=$member['mb_nick']?></span>님 <br>
 			 안녕하세요!
 		</div>
 		<div class="mypage-balance-container">
@@ -11,14 +11,14 @@
 				</div>
 				<div class="balance-box">
 					<div class="balance-text">
-						0원
+                        <?=$member['mb_money']?>원
 					</div>
 					<div>
 						<button>입금</button><button>출금</button>
 					</div>
 				</div>
 				<div>
-					광주 ***1025531***
+                    <?=$member['mb_1']?>은행 - <?=cut_str($member['mb_2'],5,"***")?>
 				</div>
 			</div>
 		</div>
@@ -28,7 +28,7 @@
 					적립 포인트
 				</div>
 				<div class="point-text">
-					0P <i class="pi pi-chevron-right"></i>
+                    <?=$member['mb_point']?>P <i class="pi pi-chevron-right"></i>
 				</div>
 			</div>
 			<div class="mypage-point-swap-box">
