@@ -43,7 +43,7 @@
 			<button class="telegram-btn"><img src="/m/img/mypage/paper_plane.png">텔레그램 문의</button>
 		</div>
 		<div class="mypage-menu-container">
-			<div class="mypage-menu-box">
+			<div class="mypage-menu-box" onclick="location.href='./memo_list.php'">
 				<img src="/m/img/mypage/bell.png">
 				<div>
 					쪽지

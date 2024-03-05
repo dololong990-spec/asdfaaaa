@@ -1593,7 +1593,7 @@ header .header-box ul li .partner-btn img {
 }
 
 .mobile .header-wrapper header .logo-img {
-    width: 160px
+    width: 130px;
 }
 
 .mobile .header-wrapper .header-info-container {
@@ -3299,7 +3299,7 @@ footer .desc-box p {
 
 .mobile .main-all-container .main-all-list-container .main-all-list-box .contents-box .title-text {
     font-size: 16px;
-    color: #000
+    color: #fff;
 }
 
 .mobile .main-all-container .main-all-list-container .main-all-list-box .contents-box .subtitle-text {

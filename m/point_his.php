@@ -2,10 +2,10 @@
 	<div class="point-history-container">
 		<div class="point-container">
 			<div class="label">
-				지콩이이님의 적립 포인트
+				<?=$member['mb_nick']?>님의 적립 포인트
 			</div>
 			<div class="point-text">
-				0P
+                <?=$member['mb_point']?>P
 			</div>
 			<button class="point-swap-btn">보유머니로 전환하기</button>
 		</div>
