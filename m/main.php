@@ -245,7 +245,7 @@
 			</div>
 			<div class="main-all-list-box">
 				<div class="img-box lotus">
-					<img src="/m/img/main/lotus_oddeven.png">
+					<img src="/m/img/main/eos_powerball.png">
 				</div>
 				<div class="contents-box">
 					<p class="title-text">
