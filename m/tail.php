@@ -35,7 +35,7 @@ include_once('../m/side_menu.php');
         <div class="p-dialog p-component p-ripple-disabled slot-game-modal" role="dialog" aria-labelledby="pv_id_4_header" aria-modal="true" pv_id_5="" style="width: 100%; background: unset;">
             <span class="p-hidden-accessible p-hidden-focusable" tabindex="0" aria-hidden="true" role="presentation"></span>
             <!---->
-            <div class="p-dialog-content pragmatic" style="display:none;">
+            <div class="p-dialog-content pragmatic">
                 <div class="header-box">
                     <img class="search-img" src="/m/img/game/slot/magnifier.png">
                     <p>
