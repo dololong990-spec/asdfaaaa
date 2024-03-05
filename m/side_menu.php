@@ -180,6 +180,7 @@
 				<img class="close-img" src="/m/img/side/close.png">
 			</div>
 			<div class="login-container">
+                <form action="">
 				<div class="field-group">
 					<input class="auth-field" name="username" placeholder="아이디를 입력해주세요">
 				</div>
@@ -199,6 +200,7 @@
 					</p>
 					</button>
 				</div>
+                </form>
 			</div>
 		</div>
 		<!---->
