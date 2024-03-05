@@ -350,7 +350,7 @@
 	</div>
 	<div>
 		<div class="ts-info-container">
-			<div class="type-select-container">
+			<div class="type-select-container" style="grid-template-columns: none;">
 				<button class="active" style="width: 100%">머니</button>
 			</div>
 			<div class="info-container">
