@@ -37,7 +37,6 @@ include_once('../m/side_menu.php');
             <!---->
             <div class="p-dialog-content pragmatic">
                 <div class="header-box">
-                    <img class="search-img" src="/m/img/game/slot/magnifier.png">
                     <p>
                         슬롯 게임 선택
                     </p>
