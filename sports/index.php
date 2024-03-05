@@ -386,38 +386,6 @@ include_once("../head.php");
         <div id="prematch">
             <!--보너스 배당-->
             <div class="prematch_div">
-                <div class="league_div">
-                    <img class="league_img" src="/img/game/toto/22792.gif">
-                    <span class="league_name">★보너스배당★ 1.30 이하 배당 제외</span>
-                </div>
-                <div class="game_div g_item" id="tr_777" data-item="777" data-fi="777">
-                    <!-- 분류 -->
-                    <div class="game_name">									
-                        <font color="#fff">보너스</font>
-                        <input type="hidden" id="timechk_777" value="9999999999">								
-                    </div>
-                    <div id="tw_777" class="bonus_div" onclick="Bett('w', 777)">
-                        <span id="777_w">♣ 3폴더 이상 조합 ♣</span>
-                        <span class="odds">1.03</span>
-                        <input type="checkbox" name="bett[w_777]" id="w_777" class="bet_chk" value="1.03">
-                        <input type="checkbox" name="c_divd[777]" id="cc_777" value="1.03|1.05|1.07" style="display:none;">
-                    </div>
-                    <div id="tt_777" class="bonus_div " onclick="Bett('t', 777);">
-                        <span id="777_t">♣ 5폴더 이상 조합 ♣</span>
-                        <span class="odds">1.05</span>
-                        <input type="checkbox" name="bett[t_777]" id="t_777" class="bet_chk" value="1.05">
-                    </div>
-                    <div id="tl_777" class="bonus_div" onclick="Bett('l', 777);">
-                        <span id="777_l">♣ 7폴더 이상 조합 ♣</span>
-                        <span class="odds">1.07</span>
-                        <input type="checkbox" name="bett[l_777]" id="l_777" class="bet_chk" value="1.07">
-                    </div>
-                    <div class="analysis">
-                        <span class="all_game_toggle" onclick="all_game_toggle(this)">전체펼침</span>
-                    </div>
-                </div>
-            </div>
-            <!--@보너스 배당@-->
 
 			<?php
 				$db_host = "localhost";

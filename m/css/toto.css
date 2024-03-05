@@ -57,7 +57,7 @@ input.NoIpt:focus {border:#333333;}
 #LatestTable { border-top:2px solid #282727; border-bottom:1px solid #282727; border-left:1px solid #282727;}
 #LatestTable td { border-right:1px solid #282727; border-bottom:1px solid #282727; font-size:11px; letter-spacing:-1px; word-break:break-all; line-height:26px; height:26px; color:#c9c9c9;}
 #LatestTable .LeagueImg {max-height:17px; margin:5px 3px 0 5px;}
-#LatestTable .over-clip {width:100px; white-space:nowrap; text-overflow:clip; overflow:hidden;}  
+#LatestTable .over-clip {width:100px; white-space:nowrap; text-overflow:clip; overflow:hidden;}
 #LatestTable .WinTd {background-color:#007ad8;}
 
 
@@ -120,7 +120,7 @@ input.NoIpt:focus {border:#333333;}
 
 .btlist { background-color: #1c1c1c; }
 .guess { color : #ff00b4; font-weight: bold;}
-.noguess { color: #837beb; font-weight: bold;} 
+.noguess { color: #837beb; font-weight: bold;}
 .finish { background-color: #400000; } /* 마감 */
 .einish { background-color: #2e2e2e; } /* 베팅마감시 */
 .ginish { background-color: #232323; } /* 대기1 */
@@ -138,7 +138,7 @@ input.NoIpt:focus {border:#333333;}
 .BetTypeA {display:block; overflow:hidden; margin:20px 0 10px 0;}
 
 .PageBox {text-align:center; clear:both; overflow:hidden; display:block; margin-top:30px;}
-.PageBox span {padding:0 10px;} 
+.PageBox span {padding:0 10px;}
 .PageBox a {color:#FFF;}
 
 /*베팅카트*/
@@ -167,22 +167,22 @@ input.NoIpt:focus {border:#333333;}
 #CartTable2{ background-color: #dfdfdf; border-radius:5px}
 
 @media screen and (-webkit-min-device-pixel-ratio:0) { /*크롬만 익스에서 제대로 안먹힘*/
-	#CartTable2 tr:first-child td:first-child{border-radius:4px 0 0 0;}
-	#CartTable2 tr:first-child td:last-child{border-radius:0 4px 0 0;}
-	#CartTable2 tr:last-child td:first-child{border-radius:0 0 0 4px;}
-	#CartTable2 tr:last-child td:last-child{border-radius:0 0 4px 0;}
+    #CartTable2 tr:first-child td:first-child{border-radius:4px 0 0 0;}
+    #CartTable2 tr:first-child td:last-child{border-radius:0 4px 0 0;}
+    #CartTable2 tr:last-child td:first-child{border-radius:0 0 0 4px;}
+    #CartTable2 tr:last-child td:last-child{border-radius:0 0 4px 0;}
 }
 
 #CartTable2 td {
-	font-size: 13px; 
-	font-weight:bold;
-	line-height:25px;
-	height:25px;}
+    font-size: 13px;
+    font-weight:bold;
+    line-height:25px;
+    height:25px;}
 
 .CartTd1 {color: #000;}
 .CartTd2 {color: #000; background-color:#dad6d6}
 .CartTd3 li{
-	position: relative;
+    position: relative;
     color:#000;
     background-color:#dad6d6;
     border-radius: 5px;
@@ -193,9 +193,9 @@ input.NoIpt:focus {border:#333333;}
     text-align: center;
 }
 .CartTd3 .betSel{
-	background-color:#ff5050;
-	color: rgb(0, 0, 0);
-	border-color: #171790;
+    background-color:#ff5050;
+    color: rgb(0, 0, 0);
+    border-color: #171790;
 }
 
 .kjlhRI {
@@ -243,14 +243,14 @@ input.NoIpt:focus {border:#333333;}
 .ResultBox {display:block; overflow:hidden;  margin:0px 0 5px 0; background-color:#222; padding:15px 0px; height:60px;}
 .ResultBox li span {padding-right:15px; padding-left:15px;}
 
-.bet_slip{ 
-	float: left;
+.bet_slip{
+    float: left;
     color: #fff;
     font-weight: bold;
     font-size: 23px;
     padding-left: 17px;
     line-height: 15px;
-	padding-top:5px;}
+    padding-top:5px;}
 
 /*게시판*/
 .Bno{padding-top:8px;}
@@ -361,168 +361,168 @@ input.NoIpt:focus {border:#333333;}
 
 /* 버튼 */
 .button {
-  border: 0 none;
-  border-radius: 2px 2px 2px 2px;
-  color: #FFFFFF;
-  cursor: pointer;
-  display: inline-block;
-  line-height:100%;
+    border: 0 none;
+    border-radius: 2px 2px 2px 2px;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    line-height:100%;
 
-  text-transform: none;
-  transition: all 0.3s ease 0s;
-  -moz-transition: all 0.3s ease 0s;
-  -webkit-transition: all 0.3s ease 0s;
-  /* auto */
-  text-align: center;
-  /* DELETE WHEN WIDTH AUTO */
+    text-transform: none;
+    transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -webkit-transition: all 0.3s ease 0s;
+    /* auto */
+    text-align: center;
+    /* DELETE WHEN WIDTH AUTO */
 }
 
 .button.red1 {
-  background: none repeat scroll 0 0 #E0645C;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #E0645C;
+    color: #FFFFFF;
 }
 .button.red1:hover {
-  background: none repeat scroll 0 0 #999999;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #999999;
+    color: #FFFFFF;
 }
 .button.dark {
-  background: none repeat scroll 0 0 #444444;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #444444;
+    color: #FFFFFF;
 }
 .button.dark:hover {
-  background: none repeat scroll 0 0 #2DB6CF;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #2DB6CF;
+    color: #FFFFFF;
 }
 .button.light {
-  background: none repeat scroll 0 0 #999999;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #999999;
+    color: #FFFFFF;
 }
 .button.light:hover {
-  background: none repeat scroll 0 0 #444444;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #444444;
+    color: #FFFFFF;
 }
 .button.nyellow {
-  background: none repeat scroll 0 0 #f2bc00;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #f2bc00;
+    color: #FFFFFF;
 }
 .button.nyellow:hover {
-  background: none repeat scroll 0 0 #444444;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #444444;
+    color: #FFFFFF;
 }
 .button.green {
-  background: none repeat scroll 0 0 #46b98a;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #46b98a;
+    color: #FFFFFF;
 }
 .button.green:hover {
-  background: none repeat scroll 0 0 #444444;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #444444;
+    color: #FFFFFF;
 }
 .button.blue {
-  background: none repeat scroll 0 0 #2DB6CF;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #2DB6CF;
+    color: #FFFFFF;
 }
 .button.blue:hover {
-  background: none repeat scroll 0 0 #444444;
-  color: #FFFFFF;
+    background: none repeat scroll 0 0 #444444;
+    color: #FFFFFF;
 }
 
 
 
 .BtnLogin {
-  border: 0 none;
-  border-radius: 0px 0px 3px 3px;
-  color: #425a71;
-  cursor: pointer;
-  display: inline-block;
-  line-height:100%;
-  font-size:16px;
-  font-weight:bold;
-  text-transform: none;
-  transition: all 0.3s ease 0s;
-  -moz-transition: all 0.3s ease 0s;
-  -webkit-transition: all 0.3s ease 0s;
-  letter-spacing:1.8;
-  /* auto */
-  text-align: center;
-  /* DELETE WHEN WIDTH AUTO */
+    border: 0 none;
+    border-radius: 0px 0px 3px 3px;
+    color: #425a71;
+    cursor: pointer;
+    display: inline-block;
+    line-height:100%;
+    font-size:16px;
+    font-weight:bold;
+    text-transform: none;
+    transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -webkit-transition: all 0.3s ease 0s;
+    letter-spacing:1.8;
+    /* auto */
+    text-align: center;
+    /* DELETE WHEN WIDTH AUTO */
 
-  background: none repeat scroll 0 0 #b4d3f2;
-  background-position:45px 10px;
-  width:100%;
-  margin-bottom:20px;
-  padding:16px 0;
+    background: none repeat scroll 0 0 #b4d3f2;
+    background-position:45px 10px;
+    width:100%;
+    margin-bottom:20px;
+    padding:16px 0;
 }
 .BtnLogin:hover {
-  background: none repeat scroll 0 0 #425a71;
-  background-position:30px 10px;
-  color: #b4d3f2;
+    background: none repeat scroll 0 0 #425a71;
+    background-position:30px 10px;
+    color: #b4d3f2;
 }
 
 
 .BtnBet {
-  margin-top:4px;
-  box-shadow:inset 0px 1px 0px 0px #bee2f9;
-  background-color:#ff0000;
-  border-radius:6px;
-  display:inline-block;
-  line-height:100%;
-  cursor:pointer;
-  color:#fff;
-  font-size:16px;
-  font-weight:bold;
-  text-transform: none;
-  padding:15px 0 15px 0;
-  text-decoration:none;
-  text-align: center;
-  width:100%;
-  margin-bottom:4px;
+    margin-top:4px;
+    box-shadow:inset 0px 1px 0px 0px #bee2f9;
+    background-color:#ff0000;
+    border-radius:6px;
+    display:inline-block;
+    line-height:100%;
+    cursor:pointer;
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    text-transform: none;
+    padding:15px 0 15px 0;
+    text-decoration:none;
+    text-align: center;
+    width:100%;
+    margin-bottom:4px;
 }
 .BtnBet:hover {
-  background:linear-gradient(to bottom, #ff5050 5%, #ff5050 100%);
-  background-color:#ff5050;
-  color:#fff;
+    background:linear-gradient(to bottom, #ff5050 5%, #ff5050 100%);
+    background-color:#ff5050;
+    color:#fff;
 }
 .BtnBet:active {
-	position:relative;
-	top:1px;
+    position:relative;
+    top:1px;
 }
 
 
 
 .BtnNavy {
-	-moz-box-shadow:inset 0px 1px 0px 0px #54a3f7;
-	-webkit-box-shadow:inset 0px 1px 0px 0px #54a3f7;
-	box-shadow:inset 0px 1px 0px 0px #54a3f7;
-	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #007dc1), color-stop(1, #0061a7));
-	background:-moz-linear-gradient(top, #007dc1 5%, #0061a7 100%);
-	background:-webkit-linear-gradient(top, #007dc1 5%, #0061a7 100%);
-	background:-o-linear-gradient(top, #007dc1 5%, #0061a7 100%);
-	background:-ms-linear-gradient(top, #007dc1 5%, #0061a7 100%);
-	background:linear-gradient(to bottom, #007dc1 5%, #0061a7 100%);
-	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#007dc1', endColorstr='#0061a7',GradientType=0);
-	background-color:#007dc1;
-	-moz-border-radius:2px;
-	-webkit-border-radius:2px;
-	border-radius:2px;
-	border:1px solid #124d77;
-	display:inline-block;
-	cursor:pointer;
-	color:#ffffff;
-	text-decoration:none;
+    -moz-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+    -webkit-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+    box-shadow:inset 0px 1px 0px 0px #54a3f7;
+    background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #007dc1), color-stop(1, #0061a7));
+    background:-moz-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+    background:-webkit-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+    background:-o-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+    background:-ms-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+    background:linear-gradient(to bottom, #007dc1 5%, #0061a7 100%);
+    filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#007dc1', endColorstr='#0061a7',GradientType=0);
+    background-color:#007dc1;
+    -moz-border-radius:2px;
+    -webkit-border-radius:2px;
+    border-radius:2px;
+    border:1px solid #124d77;
+    display:inline-block;
+    cursor:pointer;
+    color:#ffffff;
+    text-decoration:none;
 }
 .BtnNavy:hover {
-	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #0061a7), color-stop(1, #007dc1));
-	background:-moz-linear-gradient(top, #0061a7 5%, #007dc1 100%);
-	background:-webkit-linear-gradient(top, #0061a7 5%, #007dc1 100%);
-	background:-o-linear-gradient(top, #0061a7 5%, #007dc1 100%);
-	background:-ms-linear-gradient(top, #0061a7 5%, #007dc1 100%);
-	background:linear-gradient(to bottom, #0061a7 5%, #007dc1 100%);
-	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#0061a7', endColorstr='#007dc1',GradientType=0);
-	background-color:#0061a7;
+    background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #0061a7), color-stop(1, #007dc1));
+    background:-moz-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+    background:-webkit-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+    background:-o-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+    background:-ms-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+    background:linear-gradient(to bottom, #0061a7 5%, #007dc1 100%);
+    filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#0061a7', endColorstr='#007dc1',GradientType=0);
+    background-color:#0061a7;
 }
 .BtnNavy:active {
-	position:relative;
-	top:1px;
+    position:relative;
+    top:1px;
 }
 
 
@@ -534,88 +534,88 @@ input.NoIpt:focus {border:#333333;}
 .BtnXL {padding:30px 75px; font-size:16px; font-weight:bold;}
 
 
-.cartCbtn { 
-	width: 74px;
+.cartCbtn {
+    width: 74px;
     height: 25px;
     margin:0 0 3px 0;
-	line-height:20px;
+    line-height:20px;
 }
 
 /*메인화면*/
 .mainbox{width:1400px; margin:0 auto;}
-	/*.mainbox .box{width:250px; height:250px; float:left; padding:10px;}*/
-	.mainbox .box{width:200px; height:215px; float:left; margin-top:25px;}
-	.mainbox .box > a > img{width:180px; height:190px;}
+/*.mainbox .box{width:250px; height:250px; float:left; padding:10px;}*/
+.mainbox .box{width:200px; height:215px; float:left; margin-top:25px;}
+.mainbox .box > a > img{width:180px; height:190px;}
 
 .pop_icon{position: relative;}
 .pop_icon:hover{border: 1px solid #deb879; border-radius: 10px; box-sizing: border-box;}
 .pop_icon:hover .sub_play_bg, .pop_icon:hover .sub_play_bg02{opacity: 1;}
 .sub_play_bg{
-	position: absolute;
-	left: 0px;
-	top: 0px;
-	width: 100%;
-	height: 100%;
-	z-index: 10;
-	background: url('/images/mainicon/sub_play_bg.png') center center no-repeat;
-	background-size: 100% 100%;
-	opacity: 0;
-	transition: .7s;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    background: url('/images/mainicon/sub_play_bg.png') center center no-repeat;
+    background-size: 100% 100%;
+    opacity: 0;
+    transition: .7s;
 }
 .sub_play_bg02{
-	position: absolute;
-	z-index: 20;
-	left: 50%;
-	top: 50%;
-	transform: translate(-50%, -50%);
-	opacity: 0;
-	transition: .7s;
+    position: absolute;
+    z-index: 20;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: .7s;
 }
-	
+
 /*분석*/
 /* 마스크 뛰우기 */
-#mask {  
-    position:absolute;  
-    z-index:9000;  
-    background-color:#000;  
-	display:none;  
+#mask {
+    position:absolute;
+    z-index:9000;
+    background-color:#000;
+    display:none;
     left:0;
     top:0;
-} 
-/* 팝업으로 뜨는 윈도우 css  */ 
+}
+/* 팝업으로 뜨는 윈도우 css  */
 .window{
     display: none;
-    position:fixed;  
+    position:fixed;
     left:50%;
     top:100px;
     margin-left: -447px;
     width:894px;
     height:700px;
     background-color:#FFF;
-    z-index:10000;   
- }
+    z-index:10000;
+}
 
 #score_loading{
-	width:100%; height:100%; background-color:#fff;position:absolute; z-index:100;
+    width:100%; height:100%; background-color:#fff;position:absolute; z-index:100;
 }
 
 #score_loading > img {
-	width: 80px;
-	height: 80px;
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	margin: -40px 0px 0 -40px;
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -40px 0px 0 -40px;
 }
 
 .close > p{
-	text-align: center;
-	color: #fff;
-	background: #2d5191;
-	padding: 10px;
-	font-weight: bold;
-	font-size: 13px;	
-}	
+    text-align: center;
+    color: #fff;
+    background: #2d5191;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 13px;
+}
 
 
 /**
@@ -630,12 +630,12 @@ input.NoIpt:focus {border:#333333;}
 
 .slideThree > section {
     width: 82px;
-   display: inline-block;
+    display: inline-block;
     position: relative;
     text-align: center;
     border-radius: 5px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset;
-}                               
+}
 
 .ANIMATE {
     width: 80px;
@@ -730,12 +730,12 @@ input.NoIpt:focus {border:#333333;}
     border-bottom-left-radius: 3px;
 }
 
-.btn .dropdown { 
-	
-	position: absolute;
+.btn .dropdown {
+
+    position: absolute;
     /* top: 100%; */
     /* left: 0; */
-	color:#000;
+    color:#000;
     z-index: 100;
     background: #FFFFFF;
     width: 150px;
@@ -747,158 +747,158 @@ input.NoIpt:focus {border:#333333;}
     -webkit-transition: 0.3s ease;
     transition: 0.3s ease;
 
-} 
-.btn:focus .dropdown, .btn:active .dropdown { 
-	-webkit-transform: translate(0, 20px); 
-	transform: translate(0, 20px); 
-	opacity: 1; 
-	visibility: visible; 
+}
+.btn:focus .dropdown, .btn:active .dropdown {
+    -webkit-transform: translate(0, 20px);
+    transform: translate(0, 20px);
+    opacity: 1;
+    visibility: visible;
 }
 
 .dropdown li{
 
-	float:none;
+    float:none;
 
 }
 
 
 /*다중선택 박스*/
 input[type=checkbox].css-checkbox {
-	position:absolute; 
-	z-index:-1000; 
-	left:-1000px; 
-	overflow: hidden; 
-	clip: rect(0 0 0 0); 
-	height:1px; width:1px; 
-	margin:-1px; padding:0; 
-	border:0;
+    position:absolute;
+    z-index:-1000;
+    left:-1000px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    height:1px; width:1px;
+    margin:-1px; padding:0;
+    border:0;
 }
 
 input[type=checkbox].css-checkbox + label.css-label {
-	/*padding-left:33px;
-	height:28px;
-	display:inline-block;
-	line-height:28px;
-	cursor:pointer;
-	vertical-align:middle;
-	*/
-	background-repeat:no-repeat;
-	background-position: 0 0;
-	font-size:14px;
-	background-size: 16px;
-	padding-left: 20px;
-	margin-left: 15px;
-	line-height: 16px;
-	display: inline !important;
+    /*padding-left:33px;
+    height:28px;
+    display:inline-block;
+    line-height:28px;
+    cursor:pointer;
+    vertical-align:middle;
+    */
+    background-repeat:no-repeat;
+    background-position: 0 0;
+    font-size:14px;
+    background-size: 16px;
+    padding-left: 20px;
+    margin-left: 15px;
+    line-height: 16px;
+    display: inline !important;
 }
 
 input[type=checkbox].css-checkbox:checked + label.css-label {
-	background-position: 0 -16px;
+    background-position: 0 -16px;
 }
 label.css-label {
-	background-image:url(/img_kan/csscheckbox.png);
-	-webkit-touch-callout: none;
-	-webkit-user-select: none;
-	-khtml-user-select: none;
-	-moz-user-select: none;
-	-ms-user-select: none;
-	user-select: none;
+    background-image:url(/img_kan/csscheckbox.png);
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
 }
 
 
 /* 셀렉트 튜닝 */
 .dropdown2 {
-  display: inline-block;
-  position: relative;
-  overflow: hidden;
-  background: #f2f2f2;
-  border: 1px solid;
-  border-color: white #f7f7f7 whitesmoke;
-  border-radius: 3px;
-  background-image: -webkit-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
-  background-image: -moz-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
-  background-image: -o-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
-  background-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.06));
-  -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
-  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    background: #f2f2f2;
+    border: 1px solid;
+    border-color: white #f7f7f7 whitesmoke;
+    border-radius: 3px;
+    background-image: -webkit-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+    background-image: -moz-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+    background-image: -o-linear-gradient(top, transparent, rgba(0, 0, 0, 0.06));
+    background-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.06));
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
 }
 
 .dropdown2:before, .dropdown2:after {
-  content: '';
-  position: absolute;
-  z-index: 2;
-  top: 4px;
-  right: 10px;
-  width: 0;
-  height: 0;
-  border: 4px dashed;
-  border-color: #888888 transparent;
-  pointer-events: none;
+    content: '';
+    position: absolute;
+    z-index: 2;
+    top: 4px;
+    right: 10px;
+    width: 0;
+    height: 0;
+    border: 4px dashed;
+    border-color: #888888 transparent;
+    pointer-events: none;
 }
 
 .dropdown2:before {
-  border-bottom-style: solid;
-  border-top: none;
+    border-bottom-style: solid;
+    border-top: none;
 }
 
 .dropdown2:after {
-  margin-top: 7px;
-  border-top-style: solid;
-  border-bottom: none;
+    margin-top: 7px;
+    border-top-style: solid;
+    border-bottom: none;
 }
 
 .sel {
-  position: relative;
-  width: 130%;
-  margin: 0;
-  padding: 2px 8px 0px 10px;
-  line-height: 16px;
-  font-size: 12px;
-  color: #62717a;
-  text-shadow: 0 1px white;
-  background: #f2f2f2; /* Fallback for IE 8 */
-  background: rgba(0, 0, 0, 0) !important; /* "transparent" doesn't work with Opera */
-  border: 0;
-  border-radius: 0;
-  -webkit-appearance: none;
+    position: relative;
+    width: 130%;
+    margin: 0;
+    padding: 2px 8px 0px 10px;
+    line-height: 16px;
+    font-size: 12px;
+    color: #62717a;
+    text-shadow: 0 1px white;
+    background: #f2f2f2; /* Fallback for IE 8 */
+    background: rgba(0, 0, 0, 0) !important; /* "transparent" doesn't work with Opera */
+    border: 0;
+    border-radius: 0;
+    -webkit-appearance: none;
 }
 
 .sel:focus {
-  z-index: 3;
-  width: 100%;
-  color: #394349;
-  outline: 2px solid #49aff2;
-  outline: 2px solid -webkit-focus-ring-color;
-  outline-offset: -2px;
+    z-index: 3;
+    width: 100%;
+    color: #394349;
+    outline: 2px solid #49aff2;
+    outline: 2px solid -webkit-focus-ring-color;
+    outline-offset: -2px;
 }
 
 .sel > option {
-  margin: 3px;
-  padding: 6px 8px;
-  text-shadow: none;
-  background: #f2f2f2;
-  border-radius: 3px;
-  cursor: pointer;
+    margin: 3px;
+    padding: 6px 8px;
+    text-shadow: none;
+    background: #f2f2f2;
+    border-radius: 3px;
+    cursor: pointer;
 }
 
 /* Fix for IE 8 putting the arrows behind the select element.*/
 @media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
-	.sel{padding-top:0px;}
+    .sel{padding-top:0px;}
 }
 .lt-ie9 .dropdown2 {
-  z-index: 1;
+    z-index: 1;
 }
 
 .lt-ie11 .sel {
-  z-index: -1;
+    z-index: -1;
 }
 
 .lt-ie9 .sel:focus {
-  z-index: 3;
+    z-index: 3;
 }
 
 .TextCancle {
-	text-decoration: line-through; color: red !important;
+    text-decoration: line-through; color: red !important;
 }
 
 .title-info {
@@ -912,17 +912,17 @@ label.css-label {
 #notice_tb .notice_subj{background-color:#ffcc00; border-radius:8px 8px 0px 0px / 8px 8px 0px 0px; color:#fff;border:none; height:32px; line-height:32px; padding:0 0 0 7px; text-align:left; font-weight:bold; font-size: 13px;}
 #notice_tb .top_notice{background:#434343;font-weight:bold;color:#c9c9c9;font-size:13px;padding:8px 0;}
 #prematch{/*background-color:#272c32;padding:10px 10px 5px 10px;*/}
-.prematch_div{padding-bottom: 20px;background-color: #ff5050;position: relative;background: #f8f8f8 !important;box-shadow: 0 4px 5px -4px #262626!important;}
+.prematch_div{/* padding-bottom: 20px; */margin-top: 15px;background-color: #ff5050;position: relative;background: #f8f8f8 !important;box-shadow: 0 4px 5px -4px #262626!important;}
 .league_div{font-size: 13px;font-weight: bold;background-color: #dfdfdf;height: 40px;line-height: 40px;color: #000;padding: 0 5px 0 5px;}
 .league_div .sport_img{width:17px;height:17px;margin-right:7px;vertical-align:middle;}
 .league_div .league_img{width:25px;height:17px;margin-right:3px;vertical-align:middle;}
 .league_div .gtime{float:right;}
- .multi_game_toggle_flus{display: inline-block;width: 370px;height: 32px;background-color: #ff0000;line-height: 32px;border-radius: 6px;text-align: center;color: #fff;font-size: 13px;cursor: pointer;margin: 9px 3px 4px;}
+.multi_game_toggle_flus{display: inline-block;width: 370px;height: 32px;background-color: #ff0000;line-height: 32px;border-radius: 6px;text-align: center;color: #fff;font-size: 13px;cursor: pointer;margin: 9px 3px 4px;}
 .all_game_toggle, .multi_game_toggle{display:inline-block;width:30px;height:24px;line-height:24px;text-align:center;background-color:#ff0000;border-radius:6px;cursor:pointer;color:#fff;margin-top:-2px;font-size:12px}
 .game_div{margin-top:4px;}
 .game_div .game_tit{padding: 5px 0px 5px 5px;}
-.game_div .game_name{display:inline-block;height:32px;line-height:32px;text-align:center;font-size:13px;color:#000}
-.game_div .bet_div{display:inline-block;width:39%;height:32px;background-color:#dad6d6;line-height:32px;border-radius:6px;text-align:center;padding:0 5px;color:#000;font-size:12px;cursor:pointer;}
+.game_div .game_name{display:inline-block;height:32px;line-height:32px;width: 26%;text-align:center;font-size:13px;color:#000}
+.game_div .bet_div{display:inline-block;width: 25%;height:32px;background-color:#dad6d6;line-height:32px;border-radius:6px;text-align:center;padding:0 5px;color:#000;font-size:12px;cursor:pointer;}
 .game_div .bet_div:hover, .game_div .bonus_div:hover, .game_div .focus{background: #ff5050 !important;}
 .game_div .bonus_div{display: none;height: 32px;line-height: 30px;border-radius: 6px;text-align: center;padding: 0 16px;color: #000;font-size: 13px;cursor: pointer;border: 2px solid #dad6d6 !important;}
 .bonus_div .odds{margin-left:10px;}
@@ -930,13 +930,13 @@ label.css-label {
 .game_div .not_click, .game_div .not_click:hover, .game_div .not_click .odds{background-color:#dad6d6;cursor:default;color:#000;box-shadow: inset 0 0 0 0;pointer-events: none;}
 .game_disable .bet_div{background-color:#dad6d6;cursor:default;color:#000;box-shadow: inset 0 0 0 0;pointer-events: none;}
 .game_div .analysis{display:inline-block;text-align:center;height:32px;padding-top:6px;}
-.g_item2{display:none;}	
+.g_item2{display:none;}
 .odds{color:#000;}
 .bet_chk{display:none;}
 .bet_div .home_img{float:left;width: 20px;height: 20px;margin: 6px 0 0 10px;}
 .bet_div .away_img{float:right;width: 20px;height: 20px;margin: 6px 10px 0 0;}
 #CartTable2 .home_img {width: 20px;height: 20px;margin-right: 7px;vertical-align: middle;}
-#CartTable2 .away_img{width: 20px;height: 20px;margin-right: 7px;vertical-align: middle;}	
+#CartTable2 .away_img{width: 20px;height: 20px;margin-right: 7px;vertical-align: middle;}
 .CartTd3 ul li{width:33.33%;margin-top:1px;}
 .wait::before {content: "";position: absolute;margin: 15px 0 0 133px;width: 887px;height: 1px;background: red;}
 .wait .bet_div{background-color: #dad6d6; color: #-000;}
