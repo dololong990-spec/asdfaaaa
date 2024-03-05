@@ -296,7 +296,7 @@
                             $('.p-dialog-bottom .p-dialog .login').hide();
                             $('.p-dialog-bottom .p-dialog .nologin').hide();
                             $('.p-dialog-bottom .p-dialog .join').hide();
-                            $('.p-dialog-bottom .p-dialog .register').hide();
+                            $('.p-dialog-bottom .p-dialog .register').show();
                             $('.p-betting').hide();
                         }
                         function fhead_submit(f)
