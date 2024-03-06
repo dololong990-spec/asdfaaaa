@@ -1,6 +1,7 @@
 <?php
 include_once('./_common.php');
-
+header("Location: /");
+exit();
 if( function_exists('social_check_login_before') ){
     $social_login_html = social_check_login_before();
 }
