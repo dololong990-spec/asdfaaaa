@@ -140,7 +140,7 @@ html.no-overflowscrolling #autosave_pop {height:auto;max-height:10000px !importa
 
 #bo_v_title {}
 #bo_v_title .bo_v_cate {display:inline-block;line-height:20px;background:#e2eaf6;color:#3a8afd;padding:0 10px;border-radius:3px;}
-#bo_v_title .bo_v_tit {display:block;font-size:2em;margin:5px 0 0;word-break:break-all}
+#bo_v_title .bo_v_tit {display:block;font-size:2em;margin:5px 0 0;color: #000;word-break:break-all}
 
 #bo_v_info {margin:0;border-bottom:1px solid #f1f1f1;color:#666}
 #bo_v_info:after {display:block;visibility:hidden;clear:both;content:""}
@@ -220,10 +220,10 @@ html.no-overflowscrolling #autosave_pop {height:auto;max-height:10000px !importa
 #bo_v_img a.view_image {display:block}
 #bo_v_img img {margin-bottom:20px;max-width:100%;height:auto}
 
-#bo_v_con {margin: 10px 0 10px;width:100%;padding: 0 10px;line-height:1.7em;min-height: 100px;word-break:break-all;overflow:hidden;zoom: 2;}
+#bo_v_con {margin: 10px 0 10px;width:100%;padding: 0 10px;color: #000 !important;line-height:1.7em;min-height: 100px;word-break:break-all;overflow:hidden;zoom: 2;}
 #bo_v_con a {color:#000;text-decoration:underline}
 #bo_v_con img {max-width:100%;height:auto}
-
+#bo_v_con * {color:#000 !Important;}
 #bo_v_act {margin-bottom:30px;text-align:center}
 #bo_v_act .bo_v_act_gng {position:relative}
 #bo_v_act a {margin-right:5px;vertical-align:middle;color:#4a5158}
