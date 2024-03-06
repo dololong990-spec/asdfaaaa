@@ -339,3 +339,17 @@ html.no-overflowscrolling #autosave_pop {height:auto;max-height:10000px !importa
 #bo_w .bo_w_select select {border:1px solid #d0d3db;width:100%;height:40px;border-radius:3px}
 #bo_w .btn_submit {padding:0 20px;font-size:1.167em}
 #bo_w .btn_cancel {border-radius:3px;font-size:1.167em}
+.main-container-wrap {
+	padding: 0 !important;
+}
+
+.main-container {
+	min-width: auto !important;
+	max-width: revert;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+.main-container-wrap {
+	background: none !important;
+}
