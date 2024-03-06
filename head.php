@@ -130,8 +130,8 @@ include_once(G5_LIB_PATH.'/popular.lib.php');
 							<li class="" onclick="location.href='/casino/casino.php'"><img src="/img/head/livecasino_off.png">라이브카지노</li>
 							<li class="" onclick="location.href='/mini_game.php'"><img src="/img/head/minigame_off.png">미니게임</li>
 							<li class="" onclick="location.href='/casino/slot.php'"><img src="/img/head/slot_off.png">슬롯</li>
-							<li class="" onclick="location.href='#'"><img src="/img/head/notice_off.png">공지사항</li>
-							<li class="" onclick="location.href='#'"><img src="/img/head/event_off.png">이벤트</li>							
+							<li class="" onclick="location.href='/_/bbs/board.php?bo_table=notice'"><img src="/img/head/notice_off.png">공지사항</li>
+							<li class="" onclick="location.href='/_/bbs/board.php?bo_table=event'"><img src="/img/head/event_off.png">이벤트</li>
 					</ul>
 				</div>
 			</div>

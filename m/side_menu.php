@@ -147,7 +147,7 @@
 			포인트내역
 		</p>
 	</div>
-	<div class="service-btn-box" onclick="location.href='/m/board_event.php'">
+	<div class="service-btn-box" onclick="location.href='/_/bbs/board.php?bo_table=event'">
 		<div class="img-box">
 			<img src="/m/img/side/event_star.png">
 		</div>
@@ -155,7 +155,7 @@
 			이벤트
 		</p>
 	</div>
-	<div class="service-btn-box" onclick="location.href='/m/board_notice.php'">
+	<div class="service-btn-box" onclick="location.href='/_/bbs/board.php?bo_table=notice'">
 		<div class="img-box">
 			<img src="/m/img/side/warning.png">
 		</div>
