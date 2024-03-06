@@ -30,6 +30,7 @@ for ($i=0; $i<$ext_cnt; $i++) {
 //==========================================================================================================================
 
 
+date_default_timezone_set('Asia/Seoul');
 function g5_path()
 {
     $chroot = substr($_SERVER['SCRIPT_FILENAME'], 0, strpos($_SERVER['SCRIPT_FILENAME'], dirname(__FILE__))); 
