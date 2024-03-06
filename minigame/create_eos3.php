@@ -3,7 +3,7 @@ include_once ("/var/www/toto/_/common.php");
 $now = time();
 $today = strtotime(date("Y-m-d 00:00:00",time()));
 $now = abs($now - $today);
-$next = floor($now / 180) + 1;
+$next = floor($now / 180) + 2;
 $match_id = date("Ymd")."003".$next;
 $type = "EOS_3";
 $status = "대기중";
