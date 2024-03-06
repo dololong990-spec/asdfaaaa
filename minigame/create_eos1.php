@@ -4,4 +4,4 @@ $now = time();
 $today = strtotime(date("Y-m-d 00:00:00",time()));
 $now = abs($now - $today);
 var_dump($now);
-var_dump($now / 1440);
+var_dump(floor($now / 60));
