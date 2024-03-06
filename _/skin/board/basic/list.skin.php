@@ -11,7 +11,10 @@ if ($is_nogood) $colspan++;
 // add_stylesheet('css 구문', 출력순서); 숫자가 작을 수록 먼저 출력됨
 add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0);
 ?>
-
+<div class="all-container">
+    <div class="main-container-wrap">
+        <div class="main-container">
+            <div class="main-content">
 <!-- 게시판 목록 시작 { -->
 <div id="bo_list" style="width:<?php echo $width; ?>">
 
@@ -204,10 +207,18 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
         });
     });
     </script>
-    <!-- } 게시판 검색 끝 --> 
+    <!-- } 게시판 검색 끝 -->
 </div>
 
-<?php if($is_checkbox) { ?>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+                <?php if($is_checkbox) { ?>
 <noscript>
 <p>자바스크립트를 사용하지 않는 경우<br>별도의 확인 절차 없이 바로 선택삭제 처리하므로 주의하시기 바랍니다.</p>
 </noscript>
