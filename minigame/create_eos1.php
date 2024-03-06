@@ -2,6 +2,6 @@
 include_once ("/var/www/toto/_/common.php");
 $now = time();
 $today = strtotime(date("Y-m-d 00:00:00",time()));
-$now = $now - $today;
+$now = ($now - $today);
 var_dump($now);
 var_dump($now / 1440);
