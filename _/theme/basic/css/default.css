@@ -428,7 +428,7 @@ a.btn_admin,.btn_admin {display:inline-block;color:#d13f4a;text-decoration:none;
 .sv_on {display:block !important;position:absolute;top:23px;left:0px;width:auto;height:auto}
 .sv_nojs .sv {display:block}
 
-/* 페이징 */
+/* 페이징 s*/
 .pg_wrap {clear:both;float:left;display:inline-block}
 .pg_wrap:after {display:block;visibility:hidden;clear:both;content:""}
 .pg {text-align:center}
