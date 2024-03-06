@@ -28,18 +28,18 @@ a {color:#000;text-decoration:none}
 }
 
 input[type=text],input[type=password], textarea {
--webkit-transition:all 0.30s ease-in-out;
--moz-transition:all 0.30s ease-in-out;
--ms-transition:all 0.30s ease-in-out;
--o-transition:all 0.30s ease-in-out;
-outline:none;
+  -webkit-transition:all 0.30s ease-in-out;
+  -moz-transition:all 0.30s ease-in-out;
+  -ms-transition:all 0.30s ease-in-out;
+  -o-transition:all 0.30s ease-in-out;
+  outline:none;
 }
 
 input[type=text]:focus,input[type=password]:focus, textarea:focus,select:focus {
--webkit-box-shadow:0 0 5px #9ed4ff;
--moz-box-shadow:0 0 5px #9ed4ff;
-box-shadow:0 0 5px #9ed4ff;
-border:1px solid #558ab7 !important;
+  -webkit-box-shadow:0 0 5px #9ed4ff;
+  -moz-box-shadow:0 0 5px #9ed4ff;
+  box-shadow:0 0 5px #9ed4ff;
+  border:1px solid #558ab7 !important;
 }
 
 .placeholdersjs {color:#aaa !important}
@@ -118,10 +118,10 @@ border:1px solid #558ab7 !important;
 #gnb ul:after {display:block;visibility:hidden;clear:both;content:""}
 #gnb .gnb_1dli {float:left;line-height:55px;padding:0px;position:relative}
 #gnb .gnb_1dli:hover > a {color:#3a8afd;
--webkit-transition:background-color 2s ease-out;
--moz-transition:background-color 0.3s ease-out;
--o-transition:background-color 0.3s ease-out;
-transition:background-color 0.3s ease-out}
+  -webkit-transition:background-color 2s ease-out;
+  -moz-transition:background-color 0.3s ease-out;
+  -o-transition:background-color 0.3s ease-out;
+  transition:background-color 0.3s ease-out}
 
 .gnb_1dli .bg {position:absolute;top:24px;right:8px;display:inline-block;width:10px;height:10px;overflow:hidden;background:url('../img/gnb_bg2.gif') no-repeat 50% 50%;text-indent:-999px}
 .gnb_1da {display:block;font-weight:bold;padding:0 15px;color:#080808;text-decoration:none}
@@ -129,14 +129,14 @@ transition:background-color 0.3s ease-out}
 .gnb_2dli:first-child {border:0}
 .gnb_2dul {display:none;position:absolute;top:54px;min-width:140px;padding-top:2px}
 .gnb_2dul .gnb_2dul_box {border:1px solid #e0e2e5;border-top:0;padding:0;
--webkit-box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2);
--moz-box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2);
-box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2)}
+  -webkit-box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2);
+  -moz-box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2);
+  box-shadow:0px 1px 5px rgba(97, 97, 97, 0.2)}
 .gnb_2da {display:block;padding:0 10px;line-height:40px;background:#fff;color:#080808;text-align:left;text-decoration:none}
 a.gnb_2da:hover {color:#3a8afd;background:#f7f7f8;
--moz-transition:all 0.3s ease-out;
--o-transition:all 0.3s ease-out;
-transition:all 0.3s ease-out}
+  -moz-transition:all 0.3s ease-out;
+  -o-transition:all 0.3s ease-out;
+  transition:all 0.3s ease-out}
 
 .gnb_1dli_air .gnb_2da {}
 .gnb_1dli_on .gnb_2da {}
@@ -152,8 +152,8 @@ transition:all 0.3s ease-out}
 #gnb .gnb_mnal {float:right;padding:0}
 
 #gnb_all {display:none;position:absolute;border:1px solid #c5d6da;width:100%;background:#fff;z-index:1000;-webkit-box-shadow:0 2px 5px rgba(0,0,0,0.2);
--moz-box-shadow:0 2px 5px rgba(0,0,0,0.2);
-box-shadow:0 2px 5px rgba(0,0,0,0.2)}
+  -moz-box-shadow:0 2px 5px rgba(0,0,0,0.2);
+  box-shadow:0 2px 5px rgba(0,0,0,0.2)}
 #gnb_all h2 {font-size:1.3em;padding:15px 20px;border-bottom:1px solid #e7eeef}
 #gnb_all .gnb_al_ul:after {display:block;visibility:hidden;clear:both;content:""}
 #gnb_all .gnb_al_ul > li:nth-child(5n+1) {border-left:0}
@@ -251,10 +251,10 @@ box-shadow:0 2px 5px rgba(0,0,0,0.2)}
 
 /* 버튼 */
 a.btn,.btn {line-height:35px;height:35px;padding:0 10px;text-align:center;font-weight:bold;border:0;font-size:1.4em;
--webkit-transition:background-color 0.3s ease-out;
--moz-transition:background-color 0.3s ease-out;
--o-transition:background-color 0.3s ease-out;
-transition:background-color 0.3s ease-out}
+  -webkit-transition:background-color 0.3s ease-out;
+  -moz-transition:background-color 0.3s ease-out;
+  -o-transition:background-color 0.3s ease-out;
+  transition:background-color 0.3s ease-out}
 
 a.btn01 {display:inline-block;padding:7px;border:1px solid #ccc;background:#fafafa;color:#000;text-decoration:none;vertical-align:middle}
 a.btn01:focus, a.btn01:hover {text-decoration:none}
@@ -291,7 +291,7 @@ a.btn_admin,.btn_admin {display:inline-block;color:#d13f4a;text-decoration:none;
 
 
 /* 기본테이블 */
-.tbl_wrap table {width:100%;border-collapse:collapse;border-spacing:0 5px;background:#fff;border-top:1px solid #ececec;border-bottom:1px solid #ececec} 
+.tbl_wrap table {width:100%;border-collapse:collapse;border-spacing:0 5px;background:#fff;/* border-top:1px solid #ececec; */border-bottom:1px solid #ececec}
 .tbl_wrap caption {padding:10px 0;font-weight:bold;text-align:left}
 .tbl_head01 {margin:0 0 10px}
 .tbl_head01 caption {padding:0;font-size:0;line-height:0;overflow:hidden}
@@ -299,7 +299,7 @@ a.btn_admin,.btn_admin {display:inline-block;color:#d13f4a;text-decoration:none;
 .tbl_head01 thead th input {vertical-align:top} /* middle 로 하면 게시판 읽기에서 목록 사용시 체크박스 라인 깨짐 */
 .tbl_head01 tfoot th, .tbl_head01 tfoot td {padding:10px 0;border-top:1px solid #c1d1d5;border-bottom:1px solid #c1d1d5;background:#d7e0e2;text-align:center}
 .tbl_head01 tbody th {padding:8px 0;border-bottom:1px solid #e8e8e8}
-.tbl_head01 td {color:#666;padding:10px 5px;border-top:1px solid #ecf0f1;border-bottom:1px solid #ecf0f1;line-height:1.4em;height:60px;word-break:break-all}
+.tbl_head01 td {color:#666;padding:10px 5px;border-top: none;border-bottom:1px solid #ecf0f1;line-height:1.4em;height:60px;word-break:break-all}
 .tbl_head01 tbody tr:hover td {background:#fafafa}
 .tbl_head01 a:hover {text-decoration:underline}
 
@@ -319,9 +319,9 @@ a.btn_admin,.btn_admin {display:inline-block;color:#d13f4a;text-decoration:none;
 .tbl_frm01 th {width:70px;padding:7px 13px;border:1px solid #e9e9e9;border-left:0;background:#f5f8f9;text-align:left}
 .tbl_frm01 td {padding:7px 10px;border-top:1px solid #e9e9e9;border-bottom:1px solid #e9e9e9;background:transparent}
 .wr_content textarea,.tbl_frm01 textarea,.form_01 textarea, .frm_input {border:1px solid #d0d3db;background:#fff;color:#000;vertical-align:middle;border-radius:3px;padding:5px;
--webkit-box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
--moz-box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
-box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
+  -webkit-box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
+  -moz-box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
+  box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
 }
 .tbl_frm01 textarea {padding:2px 2px 3px}
 .frm_input {height:40px}
@@ -383,8 +383,8 @@ box-shadow:inset 0 1px 1px rgba(0, 0, 0, .075);
 .new_win {position:relative}
 .new_win .tbl_wrap {margin:0 20px}
 .new_win #win_title {font-size:1.3em;height:50px;line-height:30px;padding:10px 20px;background:#fff;color:#000;-webkit-box-shadow:0 1px 10px rgba(0,0,0,.1);
--moz-box-shadow:0 1px 10px rgba(0,0,0,.1);
-box-shadow:0 1px 10px rgba(0,0,0,.1)}
+  -moz-box-shadow:0 1px 10px rgba(0,0,0,.1);
+  box-shadow:0 1px 10px rgba(0,0,0,.1)}
 .new_win #win_title .sv {font-size:0.75em;line-height:1.2em}
 .new_win .win_ul {margin-bottom:15px;padding:0 20px}
 .new_win .win_ul:after {display:block;visibility:hidden;clear:both;content:""}
@@ -418,9 +418,9 @@ box-shadow:0 1px 10px rgba(0,0,0,.1)}
 /* 사이드뷰 */
 .sv_wrap {position:relative;font-weight:normal}
 .sv_wrap .sv {z-index:1000;display:none;margin:5px 0 0;font-size:0.92em;background:#333;
--webkit-box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2);
--moz-box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2);
-box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2)}
+  -webkit-box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2);
+  -moz-box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2);
+  box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2)}
 .sv_wrap .sv:before {content:"";position:absolute;top:-6px;left:15px;width:0;height:0;border-style:solid;border-width:0 6px 6px 6px;border-color:transparent transparent #333 transparent}
 .sv_wrap .sv a {display:inline-block;margin:0;padding:0 10px;line-height:30px;width:100px;font-weight:normal;color:#bbb}
 .sv_wrap .sv a:hover {background:#000;color:#fff}
@@ -430,7 +430,7 @@ box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2)}
 
 /* 페이징 */
 .pg_wrap {clear:both;float:left;display:inline-block}
-.pg_wrap:after {display:block;visibility:hidden;clear:both;content:""} 
+.pg_wrap:after {display:block;visibility:hidden;clear:both;content:""}
 .pg {text-align:center}
 .pg_page, .pg_current {display:inline-block;vertical-align:middle;background:#eee;border:1px solid #eee}
 .pg a:focus, .pg a:hover {text-decoration:none}
@@ -446,9 +446,9 @@ box-shadow:2px 2px 3px 0px rgba(0,0,0,0.2)}
 
 /* cheditor 이슈 */
 .cheditor-popup-window *, .cheditor-popup-window :after, .cheditor-popup-window :before {
--webkit-box-sizing:content-box;
--moz-box-sizing:content-box;
-box-sizing:content-box;
+  -webkit-box-sizing:content-box;
+  -moz-box-sizing:content-box;
+  box-sizing:content-box;
 }
 
 /* Mobile화면으로 */
