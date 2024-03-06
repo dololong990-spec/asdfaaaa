@@ -21,7 +21,7 @@ if (is_array($files)) {
     }
 }
 
-require_once G5_PATH . '/head.sub.php';
+require_once './head.sub.php';
 
 function print_menu1($key, $no = '')
 {
