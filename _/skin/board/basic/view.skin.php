@@ -9,7 +9,10 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
 <script src="<?php echo G5_JS_URL; ?>/viewimageresize.js"></script>
 
 <!-- 게시물 읽기 시작 { -->
-
+<div class="all-container">
+    <div class="main-container-wrap">
+        <div class="main-container">
+            <div class="main-content">
 <article id="bo_v" style="width:<?php echo $width; ?>">
     <header>
         <h2 id="bo_v_title">
@@ -218,6 +221,14 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
     include_once(G5_BBS_PATH.'/view_comment.php');
 	?>
 </article>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
 <!-- } 게시판 읽기 끝 -->
 
 <script>
