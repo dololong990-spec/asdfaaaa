@@ -49,7 +49,6 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
 	        	</li>
 	        	<?php } ?>
 	        </ul>
-            <?php } ?>
 	        <script>
 
             jQuery(function($){
@@ -72,6 +71,7 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
 			?>
 	    </div>
 	    <!-- } 게시물 상단 버튼 끝 -->
+        <?php } ?>
     </section>
 
     <section id="bo_v_atc">
