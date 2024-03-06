@@ -27,7 +27,7 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
     </header>
 
     <section id="bo_v_info">
-
+        <?php if($member['mb_level'] == 10){?>
     	<!-- 게시물 상단 버튼 시작 { -->
 	    <div id="bo_v_top">
 	        <?php ob_start(); ?>
@@ -49,6 +49,7 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
 	        	</li>
 	        	<?php } ?>
 	        </ul>
+            <?php } ?>
 	        <script>
 
             jQuery(function($){
