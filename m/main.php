@@ -229,7 +229,7 @@
 				</div>
 				<button class="play-btn">PLAY ></button>
 			</div>
-			<div class="main-all-list-box" onclick="location.href='/m/m_game.php'">
+			<div class="main-all-list-box" onclick="location.href='/m/mini_game_g.php'">
 				<div class="img-box lotus">
 					<img src="/m/img/main/eos_powerball.png">
 				</div>
@@ -243,7 +243,7 @@
 				</div>
 				<button class="play-btn">PLAY ></button>
 			</div>
-			<div class="main-all-list-box" onclick="location.href='/m/m_game.php'">
+			<div class="main-all-list-box" onclick="location.href='/m/mini_game_g.php'">
 				<div class="img-box lotus">
 					<img src="/m/img/main/eos_powerball.png">
 				</div>
