@@ -1,3 +1,10 @@
+<?php
+
+if(!$member['mb_id']){
+    alert("로그인 후 이용 가능합니다.","/m/");
+    die();
+}
+?>
 <div class="mob-sub-container">
 	<div class="mob-board-view-container">
 		<div class="mob-board-view-box">

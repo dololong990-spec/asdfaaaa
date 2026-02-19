@@ -1,7 +1,7 @@
 @charset "utf-8";
 
 /* 게시판 목록 */
-#bo_list {position:relative;margin-bottom:20px;background: #fff;padding: 20px 20px;border: 4px solid #f00;margin-top: 50px;border-radius: 15px;}
+#bo_list {position:relative;margin-bottom:20px;background: #fff;padding: 20px 20px;/* border: 4px solid #f00; */margin-top: 50px;border-radius: 15px;}
 #bo_list:after {display:block;visibility:hidden;clear:both;content:""}
 #bo_list .td_board {width:120px;text-align:center}
 #bo_list .td_chk {width:30px;text-align:center;border-top:1px solid #ecf0f1;border-bottom:1px solid #ecf0f1}
@@ -19,7 +19,7 @@
 #bo_list .txt_expired {color:#ccc}
 #bo_list tbody tr {/* border-left:2px solid transparent; */}
 #bo_list tbody tr:hover {/* border-left:2px solid #253dbe; */}
-#bo_list tbody .even td {background: #ffffff;}
+#bo_list tbody td {background: #ffffff;height: 40px;border-bottom: 1px solid #000;}
 
 #bo_cate {margin:25px 0}
 #bo_cate h2 {position:absolute;font-size:0;line-height:0;overflow:hidden}
@@ -76,7 +76,7 @@
 .td_num strong {color:#000}
 .bo_cate_link {float:left;display:inline-block;margin-right:10px;background:#e2eaf6;color:#3a8afd;font-weight:normal !important;height:20px;line-height:10px;padding:5px 8px;border-radius:5px;font-size:0.95em} /* 글제목줄 분류스타일 */
 .bo_cate_link:hover {text-decoration:none}
-.bo_tit {display:block;color:#000;font-weight:bold;font-size: 25px;}
+.bo_tit {display:block;color:#000;font-weight:bold;font-size: 21px;}
 .bo_current {color:#e8180c}
 #bo_list .profile_img img {border-radius:50%}
 #bo_list .cnt_cmt {background:#e9eff5;color:#3a8afd;font-size:11px;height:16px;line-height:16px;padding:0 5px;border-radius:3px;vertical-align:middle}
@@ -140,7 +140,7 @@ html.no-overflowscrolling #autosave_pop {height:auto;max-height:10000px !importa
 
 #bo_v_title {}
 #bo_v_title .bo_v_cate {display:inline-block;line-height:20px;background:#e2eaf6;color:#3a8afd;padding:0 10px;border-radius:3px;}
-#bo_v_title .bo_v_tit {display:block;font-size:2em;margin:5px 0 0;z-index: -9999;color: #000;word-break:break-all}
+#bo_v_title .bo_v_tit {display:block;font-size: 1em;margin:5px 0 0;z-index: -9999;color: #000;word-break:break-all}
 
 #bo_v_info {margin:0;border-bottom:1px solid #f1f1f1;color:#666}
 #bo_v_info:after {display:block;visibility:hidden;clear:both;content:""}
@@ -352,4 +352,18 @@ html.no-overflowscrolling #autosave_pop {height:auto;max-height:10000px !importa
 
 .main-container-wrap {
 	background: none !important;
+}
+.bo_tit * {
+    color: #000;
+}
+
+table {
+    width: 100%;
+}
+#bo_v_con {
+    font-size: 0.6em !important;
+}
+
+div#bo_v_top {
+    display: none;
 }

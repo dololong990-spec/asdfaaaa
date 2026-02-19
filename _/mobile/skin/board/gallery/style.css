@@ -92,7 +92,7 @@
 #bo_cate #bo_cate_on {display:inline-block;position:relative;color:#3a8afd}
 #bo_cate #bo_cate_on:after {content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;display:inline-block;background:#3a8afd}
 
-#bo_gall .gall_li {float:left;;width:50%;padding:5px}
+#bo_gall .gall_li {float:left;width: 100%;padding:5px}
 #bo_gall .gall_li_wr {position:relative;}
 #bo_gall .gall_li_chk {display:inline-block;position:absolute;top:10px;left:10px}
 #bo_gall .gall_li:nth-child(2n+1) {clear:both}
@@ -128,10 +128,20 @@
 
 #wr_email, #wr_homepage, #wr_subject, .wr_link {width:100%}
 
+h2#bo_v_title {
+    color: #000;
+}
 
+article#bo_v {
+    margin-top: 80px;
+}
+
+div#bo_v_con,div#bo_v_con * {
+    color: #000;
+}
 /* 게시판 읽기 */
 #bo_v {padding:20px 0 0;background:#fff}
-#bo_v>header {padding:0 15px;border-bottom:1px solid #eee}
+#bo_v>header {padding:0 15px;border-bottom:1px solid #eee;background: #fff;}
 #bo_v_table {padding:10px;color:#999;font-size:0.9em;font-weight:bold}
 
 #bo_v_title {}
@@ -300,3 +310,19 @@
 #bo_w .btn_confirm {text-align:center;margin:20px 0}
 #bo_w .btn_submit {width:49%;height:45px;padding:0 30px;font-weight:bold;font-size:1.083em}
 #bo_w .btn_cancel {width:49%;line-height:45px;height:45px;padding:0 30px;font-weight:bold;font-size:1.083em;background:#fff;border-radius:3px;border:1px solid #dcdcdc}
+div#bo_gall {
+    background: #fff;
+	margin-top:80px;
+}
+
+span.date {
+    display: none;
+}
+
+.gall_info {
+    display: none;
+}
+
+span.new_icon {
+    display: none !important;
+}

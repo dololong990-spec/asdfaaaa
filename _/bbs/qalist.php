@@ -14,7 +14,6 @@ if( $is_admin ){
 
 $g5['title'] = $qaconfig['qa_title'];
 include_once('./qahead.php');
-
 $skin_file = $qa_skin_path.'/list.skin.php';
 $is_auth = $is_admin ? true : false;
 
@@ -138,7 +137,7 @@ if(is_file($skin_file)) {
     $list_href = G5_BBS_URL.'/qalist.php';
     $write_href = G5_BBS_URL.'/qawrite.php';
 
-    $list_pages = preg_replace('/(\.php)(&amp;|&)/i', '$1?', get_paging(G5_IS_MOBILE ? $config['cf_mobile_pages'] : $config['cf_write_pages'], $page, $total_page, './qalist.php'.$qstr.'&amp;page='));
+    $list_pages = preg_replace('/(\.php)(&amp;|&)/i', '$1?', get_paging(G5_IS_MOBILE ? $config['cf_mobile_pages'] : $config['cf_write_pages'], $page, $total_page, './qalist.php'.$qstr.'?adminshow=Y&amp;page='));
 
     $stx = get_text(stripslashes($stx));
     include_once($skin_file);

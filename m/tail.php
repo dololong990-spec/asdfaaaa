@@ -12,18 +12,18 @@
 			</div>
 			 출금
 		</div>		
-		<div class="bottom-nav-item login">
+		<div class="bottom-nav-item" <?php if($member['mb_id']) { ?>   onclick="location.href='/_/bbs/qawrite_update.php?qa_subject=자동%20계좌문의&qa_category=회원&qa_content=계좌%20문의합니다'" <?php } else { ?>onclick="alert('로그인 후 이용가능합니다.')"<?php } ?>>
 			<div class="img-box">
 				<img src="/m/img/foot/gyga.png">
 			</div>
 			 계좌요청
 		</div>
-		<div class="bottom-nav-item nologin">
+		<div class="bottom-nav-item" <?php if($member['mb_id']) { ?>   onclick="location.href='/casino/withdraw.php'" <?php } else { ?>onclick="alert('로그인 후 이용가능합니다.')"<?php } ?>>
 			<div class="img-box">
-                <span class="pi pi-user p-button-icon"></span>
+				<img src="/m/img/foot/exch.png">
 			</div>
-			 마이페이지
-		</div>
+			 카지노출금
+		</div>		
 	</div>
 </div>
 <?php

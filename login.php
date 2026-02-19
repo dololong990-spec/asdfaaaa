@@ -33,15 +33,16 @@ if (!$is_social_password_check && (!$mb['mb_id'] || !check_password($mb_password
     die(json_encode(array("error"=>"가입된 회원아이디가 아니거나 비밀번호가 틀립니다.\n비밀번호는 대소문자를 구분합니다.")));
 }
 
-// 차단된 아이디인가?
-if ($mb['mb_intercept_date'] && $mb['mb_intercept_date'] <= date("Ymd", G5_SERVER_TIME)) {
-    $date = preg_replace("/([0-9]{4})([0-9]{2})([0-9]{2})/", "\\1년 \\2월 \\3일", $mb['mb_intercept_date']);
-    die(json_encode(array("error"=>"회원님의 아이디는 접근이 금지되어 있습니다.\n처리일 : ".$date)));
-}
 
 // 탈퇴한 아이디인가?
 if ($mb['mb_leave_date'] && $mb['mb_leave_date'] <= date("Ymd", G5_SERVER_TIME)) {
     $date = preg_replace("/([0-9]{4})([0-9]{2})([0-9]{2})/", "\\1년 \\2월 \\3일", $mb['mb_leave_date']);
-    die(json_encode(array("error"=>"탈퇴한 아이디이므로 접근하실 수 없습니다.\n탈퇴일 : ".$date)));
+    die(json_encode(array("error"=>"고객센터로 문의바랍니다.")));
+}
+
+// 차단된 아이디인가?
+if ($mb['mb_intercept_date'] && $mb['mb_intercept_date'] <= date("Ymd", G5_SERVER_TIME)) {
+    $date = preg_replace("/([0-9]{4})([0-9]{2})([0-9]{2})/", "\\1년 \\2월 \\3일", $mb['mb_intercept_date']);
+    die(json_encode(array("error"=>"가입 승인 대기중입니다.")));
 }
 ?>

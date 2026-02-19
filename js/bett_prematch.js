@@ -50,7 +50,8 @@ function cart(wtl, seq){
 						</td></tr> \
 					</table></div>";
 	}else{
-		
+		var l_name_ = document.getElementById('l_name_' + seq).innerHTML;
+		var game_name = document.getElementById('name_' + seq).innerHTML;
 		var home = document.getElementById('h_' + seq).innerHTML;
 		var away = document.getElementById('a_' + seq).innerHTML;	
 		var win_rate = document.getElementById('w_' + seq).value;
@@ -73,14 +74,14 @@ function cart(wtl, seq){
 		
 		var inner = "<div class='cartDiv animated flipInX' style='animation-delay: 0ms; animation-duration: 1000ms; pointer-events: all;'> \
 					<table width='100%' id='CartTable2'> \
-						<tr><td nowrap align=left class='CartTd1'>&nbsp;&nbsp;" + home + "</td> \
+						<tr><td nowrap align=left class='CartTd1'>&nbsp;&nbsp;" +l_name_ + " - " + game_name + "</td> \
 							<td width='11' class='CartTd1'> \
 								<a href='javascript:;' onclick=\"noBett('" + wtl + "', '" + seq + "')\"> \
 									<button class='remove-market kjlhRI'></button> \
 								</a> \
 								<input type='hidden' class='cart_seq' value='" + seq + "'> \
 						</td></tr> \
-						<tr><td colspan='2' nowrap align=left class='CartTd2'>&nbsp;&nbsp;" + away + "</td></tr> \
+						<tr><td colspan='2' nowrap align=left class='CartTd2'>&nbsp;&nbsp;" +home + " VS "+ away + "</td></tr> \
 						<tr><td colspan='2' class='CartTd3' data-type='" + wtl + "'> \
 							<ul><li " + win_li + " >" + win_rate + "</li> \
 								<li " + tie_li + " >" + tie_rate + "</li> \
@@ -95,7 +96,29 @@ function cart(wtl, seq){
 String.prototype.trim = function() {
     return this.replace(/^\s+|\s+$/g,"");
 }
+ 
+function inArray(val, arrValue) {
+	for(i=0; i < arrValue.length; i++) {
+		if(arrValue[i] == val) return true;
+	}
+
+	return false;
+}
+Array.prototype.remove = function() {
+    var what, a = arguments, L = a.length, ax;
+    while (L && this.length) {
+        what = a[--L];
+        while ((ax = this.indexOf(what)) !== -1) {
+            this.splice(ax, 1);
+        }
+    }
+    return this;
+};
+
+var choose = [];
 function Bett(wtl, seq){	
+	var click_fi = document.getElementById('tr_' + seq).dataset.fi.trim();
+	var click_marketid = document.getElementById('tr_' + seq).dataset.marketid.trim();
 	if( document.getElementById(wtl + '_' + seq).checked == false ){ //체크 안되어있는것 클릭시
 		
 		var divd =  document.getElementById(wtl + '_' + seq).value; //배당		
@@ -105,7 +128,7 @@ function Bett(wtl, seq){
 		}
 		
 		var check_seq, noBett_chk;	
-		var click_fi = document.getElementById('tr_' + seq).dataset.fi.trim();
+		var click_sport = document.getElementById('tr_' + seq).dataset.sport.trim();
 		var click_item = document.getElementById('tr_' + seq).dataset.item.trim();
 		var click_kind = document.getElementById('tr_' + seq).dataset.kind.trim();	
 		var click_sort = document.getElementById('tr_' + seq).dataset.sort.trim();				
@@ -131,47 +154,117 @@ function Bett(wtl, seq){
 					check_fi = document.getElementById('tr_' + check_seq).dataset.fi.trim();
 					check_kind = document.getElementById('tr_' + check_seq).dataset.kind.trim();
 					check_sort = document.getElementById('tr_' + check_seq).dataset.sort.trim();
-					console.log(click_kind);
 					//같은 경기이고 
 					if(click_fi == check_fi){
-						//전체적용 - 다중 핸디, 다중 언오버이면 하나만 선택되게.
-						noBett_chk = false;	
-						if(click_kind == '2' && check_kind == '2') noBett_chk = true; //다중 핸디
-						if(click_kind == '3' && check_kind == '3') noBett_chk = true; //다중 언오버
-						if(noBett_chk)
-							noBett(check_box[i].id.split('_')[0], check_seq);												
+						if(inArray("14001",choose[check_fi])){
+							if(inArray("14002",choose[check_fi])){
+								alert('베팅 불가능한 조합입니다.'); return false;
+							} else if(click_marketid == 14003){
 
-						//전체적용 - 승무패, 핸디 조합x
-						noBett_chk = false;							
-						if(click_kind == '1' && click_sort == '1' && check_kind == '2') noBett_chk = true; //승무패 + 핸디x 
-						if(click_kind == '2' && check_kind == '1' && check_sort == '1') noBett_chk = true; //핸디 + 승무패x
-						if(noBett_chk){
-							alert('승무패와 핸디는 조합할 수 없습니다.'); return false;
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(inArray("14003",choose[check_fi])){
+							if(click_marketid == 14002 && !inArray("14001",choose[check_fi])){
+
+							} else if(click_marketid == 14001 && !inArray("14002",choose[check_fi])){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						}  else if(inArray("14002",choose[check_fi])){
+							if(click_marketid == 14003){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(inArray("16001",choose[check_fi])){
+							if(inArray("16002",choose[check_fi])){
+								alert('베팅 불가능한 조합입니다.'); return false;
+							} else if(click_marketid == 16003){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(inArray("16003",choose[check_fi])){
+							if(click_marketid == 16002 && !inArray("16001",choose[check_fi])){
+
+							} else if(click_marketid == 14001 && !inArray("16002",choose[check_fi])){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						}  else if(inArray("16002",choose[check_fi])){
+							if(click_marketid == 16003){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						}  else if(inArray("16005",choose[check_fi])){
+							if(click_marketid == 16006){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(inArray("16006",choose[check_fi])){
+							if(click_marketid == 16005){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(click_marketid == 16005){
+							if(inArray("16006",choose[check_fi]) || !choose[check_fi]){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+						} else if(click_marketid == 16006){
+							if(inArray("16005",choose[check_fi]) || !choose[check_fi]){
+								
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+						} else if(inArray("16008",choose[check_fi])){
+							if(click_marketid == 16009){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(inArray("16009",choose[check_fi])){
+							if(click_marketid == 16008){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+
+						} else if(click_marketid == 16008){
+							if(inArray("16009",choose[check_fi]) || !choose[check_fi]){
+
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+						} else if(click_marketid == 16009){
+							if(inArray("16008",choose[check_fi]) || !choose[check_fi]){
+								
+							} else {
+								alert('베팅 불가능한 조합입니다.'); return false;
+							}
+						} else {	
+							//전체적용 - 다중 핸디, 다중 언오버이면 하나만 선택되게.
+
+							choose[check_fi].remove(click_marketid);
+							noBett(check_box[i].id.split('_')[0], check_seq);
+
 						}
-						
-						//전반 - 승무패, 핸디 조합x
-						noBett_chk = false;	
-						if(click_kind == '8' && click_sort == '2' && check_kind == '8' && check_sort == '3') noBett_chk = true; //전반승무패 + 전반핸디x 
-						if(click_kind == '8' && click_sort == '3' && check_kind == '8' && check_sort == '2') noBett_chk = true; //전반핸디 + 전반승무패x 
-						if(noBett_chk){
-							alert('전반승무패와 전반핸디는 조합할 수 없습니다.'); return false;
-						}
-						
-						//전체적용 - 스페셜 승무패, 핸디 조합x
-						noBett_chk = false;							
-						if(click_kind == '9' && click_sort == '2' && check_kind == '9' && check_sort == '3') noBett_chk = true; //승무패 + 핸디x 
-						if(click_kind == '9' && click_sort == '3' && check_kind == '9' && check_sort == '2') noBett_chk = true; //핸디 + 승무패x
-						if(noBett_chk){
-							alert('승무패와 핸디는 조합할 수 없습니다.'); return false;
-						}
-						
-						//전체적용 - 스페셜과 다른게임 조합x
-						noBett_chk = false;	
-						if(click_kind == '9' && check_kind != '9') noBett_chk = true;
-						if(click_kind != '9' && check_kind == '9') noBett_chk = true;
-						if(noBett_chk){
-							alert('스페셜과 조합할 수 없습니다.'); return false;
-						}	
 						
 						//야구
 						if(click_item == '2'){
@@ -245,12 +338,18 @@ function Bett(wtl, seq){
 		document.getElementById(wtl + '_' + seq).checked = true;
 		document.getElementById('cc_' + seq).checked = true;		
 		//카트 등록
+					console.log(click_sport);
+					console.log(click_marketid);
+		if(!choose[click_fi]) choose[click_fi] = [];
+		choose[click_fi].push(click_marketid);
+		console.log(choose);
 		cart(wtl, seq);
 		
 		//게임 disable처리
 		game_disable(seq, '+');
 		
 	}else{//체크 되있는것 클릭시
+		choose[check_fi].remove(click_marketid);
 		noBett(wtl, seq);		
 	}	
 	chkCnt();

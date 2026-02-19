@@ -1,6 +1,10 @@
 <?php
 include_once("./common.php");
 include_once("../head.php");
+if(!$member['mb_id']){
+    alert("로그인 후 이용 가능합니다.","/");
+    die();
+}
 if(!$id) $id = "pragmatic_slot";
 ?>
 <style>
@@ -23,11 +27,11 @@ if(!$id) $id = "pragmatic_slot";
         filter: none !important;
     }
     .white .slot-select-container .select-box {
-        background: #1a1a1a !important;
-        box-shadow: none !important;
+        background: #ffffff !important;
+        box-shadow: 1px 1px 4px #919191 !important;
     }
     .slot-select-container .select-container .select-box .provider-title {
-        color: #ffffff !important;
+        color: #028f8a !important;
     }
 </style>
     <link href="/css/can.css" rel="stylesheet">
@@ -56,16 +60,6 @@ if(!$id) $id = "pragmatic_slot";
                     </div>
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/casino/main_banner2.png">
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/casino/main_banner3.png">
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a class="bannerLink" href="javascript:;">
                             <img src="/img/game/casino/main_banner4.png">
                         </a>
                     </div>
@@ -82,16 +76,6 @@ if(!$id) $id = "pragmatic_slot";
                     <div class="swiper-slide">
                         <a class="bannerLink" href="javascript:;">
                             <img src="/img/game/casino/main_banner7.png">
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/casino/main_banner8.png">
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a class="bannerLink" href="javascript:;">
-                            <img src="/img/game/casino/main_banner9.png">
                         </a>
                     </div>
                 </div>
@@ -114,7 +98,7 @@ if(!$id) $id = "pragmatic_slot";
                     <div class="select-container">
                         <div class="select-box" style="max-height: 1047px;">
                             <div>
-                                <div class="select-item pragmatic active" onclick="accessGame('evolution_casino','lobby1000')">
+                                <div class="select-item pragmatic active" onclick="accessGame('evolution_casino','lobby3000')">
                                     <img src="/img/casino/evol.png">
                                     <span style="display:none">에볼루션 카지노</span>
                                 </div>
@@ -132,7 +116,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item habanero" onclick="getGames('habanero_slot')">
+                                <div class="select-item habanero" onclick="alert('점검중입니다')">
                                     <img src="/img/casino/playtech.png">
                                     <span style="display:none">플레이텍 카지노</span>
                                 </div>
@@ -141,7 +125,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item micro" onclick="getGames('microgaming_slot')">
+                                <div class="select-item micro" onclick="accessGame('skywind_casino','lobby')">
                                     <img src="/img/casino/skywind.png">
                                     <span style="display:none">스카이윈드 카지노</span>
                                 </div>
@@ -150,7 +134,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item quickspin" onclick="getGames('quickspin_slot')">
+                                <div class="select-item quickspin" onclick="alert('점검중입니다')">
                                     <img src="/img/casino/taisan.png">
                                     <span style="display:none">타이산 카지노</span>
                                 </div>
@@ -159,7 +143,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item blueprint" onclick="getGames('blueprint_slot')">
+                                <div class="select-item blueprint" onclick="accessGame('microgaming_casino','lobby')">
                                     <img src="/img/casino/micro.png">
                                     <span style="display:none">마이크로게이밍 카지노</span>
                                 </div>
@@ -168,7 +152,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item relax" onclick="getGames('relax_slot')">
+                                <div class="select-item relax" onclick="accessGame('bg_casino','1')">
                                     <img src="/img/casino/btg.png">
                                     <span style="display:none">빅게이밍 카지노</span>
                                 </div>
@@ -177,7 +161,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item cq9" onclick="getGames('cq9_slot')">
+                                <div class="select-item cq9" onclick="alert('점검중입니다')">
                                     <img src="/img/casino/cq9.png">
                                     <span style="display:none">CQ9 카지노</span>
                                 </div>
@@ -186,7 +170,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item red_tiger" onclick="getGames('redtiger_slot')">
+                                <div class="select-item red_tiger" onclick="accessGame('ezugi_casino','lobby')">
                                     <img src="/img/casino/ezugi.png">
                                     <span style="display:none">이주기 카지노</span>
                                 </div>
@@ -195,7 +179,7 @@ if(!$id) $id = "pragmatic_slot";
                                 </p>
                             </div>
                             <div>
-                                <div class="select-item dragoon_soft" onclick="getGames('dragoon_slot')">
+                                <div class="select-item dragoon_soft" onclick="accessGame('ag_casino','lobby1000')">
                                     <img src="/img/casino/asia.png">
                                     <span style="display:none">아시안게이밍 카지노</span>
                                 </div>

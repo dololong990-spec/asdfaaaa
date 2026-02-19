@@ -1,5 +1,9 @@
 <?php
 include_once("head.php");
+if(!$member['mb_id']){
+    alert("로그인 후 이용 가능합니다.","/");
+    die();
+}
 ?>
 <div class="main-container-wrap">
    <div class="main-container">
@@ -27,7 +31,6 @@ include_once("head.php");
                <div class="history-container">
                   <div class="label-box">
                      <p class="label">입금내역</p>
-                     <button>전체삭제</button>
                   </div>
                   <?php
                   $sql = sql_query("SELECT * FROM 입금 WHERE 아이디 = '{$member['mb_id']}' AND display=1");
@@ -56,10 +59,10 @@ include_once("head.php");
             <div class="right-container">
                 <div class="label-box">
                     <p class="label">입금신청</p>
-                    <button>계좌요청</button><!---->
+                    <button  onclick="location.href='/_/bbs/qawrite_update.php?qa_subject=자동%20계좌문의&qa_category=회원&qa_content=계좌%20문의합니다'">계좌요청</button><!---->
                 </div>
                 <div class="transaction-request-container">
-                    <div class="money-type-container"><button class="cash active"> 현금 </button></div>
+                    <div class="money-type-container"><button class="cash active"> 충전보너스선택 </button></div>
                     <div class="deposit-type-container"><input type="hidden" name="deposit_type" id="deposit_type" value="카지노"><button class="active">카지노</button><button class="">슬롯</button><button class="">스포츠</button><button class="">미니게임</button><button class="">선택안함</button></div>
                     <div class="amount-container">
                         <div class="amount-box"><input placeholder="금액 직접입력" pattern="\d*" name="amount" id="amount"><img src="/img/delete_circle.a044f6bb.png"></div>

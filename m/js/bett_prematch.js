@@ -53,6 +53,8 @@ function cart(wtl, seq){
 			</div>";
 	}else{
 		
+		var l_name_ = document.getElementById('l_name_' + seq).innerHTML;
+		var game_name = document.getElementById('name_' + seq).innerHTML;
 		var home = document.getElementById('h_' + seq).innerHTML;
 		var away = document.getElementById('a_' + seq).innerHTML;	
 		var win_rate = document.getElementById('w_' + seq).value;
@@ -77,7 +79,7 @@ function cart(wtl, seq){
 			
 			var inner = "<div class='slip-list-box' animated flipInX' style='animation-delay: 0ms; animation-duration: 1000ms; pointer-events: all;'> \
 			<div class='slip-list-header'> \
-				<div class='league-box'> \ " + home + " <div class='vs-name'> VS </div>" + away + " </div> \
+				<div class='league-box'> \ " +l_name_+" - "+game_name + " </div> \
 					<i class='pi pi-times-circle' onclick=\"noBett('" + wtl + "', '" + seq + "')\"></i> \
 					<input type='hidden' class='cart_seq' value='" + seq + "'> \
 				</div>  \

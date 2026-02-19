@@ -16,7 +16,7 @@
                 <div class="balance-container">
                     <div>
                         <div class="balance-box">
-                            <span><?=$member['mb_money']?>원</span>
+                            <span><?=number_format($member['mb_money'])?>원</span>
                         </div>
                         <p class="balance-text">
                             보유머니
@@ -24,16 +24,16 @@
                     </div>
                     <div>
                         <div class="balance-box">
-                            <span><?=$member['mb_point']?>P</span>
+                            <span><?=number_format($member['mb_point'])?>P</span>
                         </div>
                         <p class="balance-text">
-                            <span>포인트</span><span class="point-translate-btn"><img src="/m/img/service/swap.png">전환</span>
+                            <span>포인트</span><span class="point-translate-btn" onclick="location.href='/api/changepoint.php'"><img src="/m/img/service/swap.png">전환</span>
                         </p>
                     </div>
                 </div>
                 <div class="info-btn-box item2">
                     <button class="mypage" onclick="location.href='/m/mypage.php'"><img src="/m/img/service/user.png">마이페이지</button>
-                    <button class="telegram-btn"><img src="/m/img/service/paper.png">텔레그램 문의</button>
+                    <button class="telegram-btn"  onclick="location.href='https://t.me/bear0104'"><img src="/m/img/service/paper.png">텔레그램 문의</button>
                 </div>
                 <!---->
             </div>
@@ -52,6 +52,7 @@
         </div>
     <?php } ?>
 <div class="game-list-container">
+    <?php if($member['mb_id']) { ?>
 	<div class="game-list-box" onclick="location.href='/m/game_toto.php'">
 		<div class="img-box">
 			<img src="/m/img/side/sports.png">
@@ -76,7 +77,7 @@
 			슬롯
 		</p>
 	</div>
-	<div class="game-list-box" onclick="location.href='/m/mini.php'">
+	<div class="game-list-box" onclick="location.href='/m/mini_game_g.php?sn=001'">
 		<div class="img-box">
 			<img src="/m/img/side/mini.png">
 		</div>
@@ -84,6 +85,40 @@
 			미니게임
 		</p>
 	</div>
+    <?php } else { ?>
+	<div class="game-list-box" onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/sports.png">
+		</div>
+		<p class="title">
+			스포츠
+		</p>
+	</div>			
+	<div class="game-list-box" onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/casino.png">
+		</div>
+		<p class="title">
+			카지노
+		</p>
+	</div>
+	<div class="game-list-box" onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/slot.png">
+		</div>
+		<p class="title">
+			슬롯
+		</p>
+	</div>
+	<div class="game-list-box" onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/mini.png">
+		</div>
+		<p class="title">
+			미니게임
+		</p>
+	</div>
+        <?php } ?>
 	<!--<div class="game-list-box">
 		<div class="img-box">
 			<img src="/m/img/side/racing.png">
@@ -99,9 +134,75 @@
 	</p>
 </div>
 <div class="service-btn-container">
+    <?php if(!$member['mb_id']) { ?>
 	<div class="service-btn-box">
 		<div class="img-box">
-			<img src="/m/img/foot/gyga.png">
+			<img src="/m/img/foot/gyga.png"  onclick="alert('로그인 후 이용가능합니다');">
+		</div>
+		<p class="title">
+			계좌요청
+		</p>
+	</div>
+	<div class="service-btn-box" onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/foot/cash.png">
+		</div>
+		<p class="title">
+			입금
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/foot/exch.png">
+		</div>
+		<p class="title">
+			출금
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/foot/hed.png">
+		</div>
+		<p class="title">
+			고객문의
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/history_clock.png">
+		</div>
+		<p class="title">
+			배팅내역
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/point.png">
+		</div>
+		<p class="title">
+			포인트내역
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/event_star.png">
+		</div>
+		<p class="title">
+			이벤트
+		</p>
+	</div>
+	<div class="service-btn-box"  onclick="alert('로그인 후 이용가능합니다');">
+		<div class="img-box">
+			<img src="/m/img/side/warning.png">
+		</div>
+		<p class="title">
+			공지사항
+		</p>
+	</div>
+    <?php } else { ?>
+	<div class="service-btn-box" onclick="location.href='/_/bbs/qawrite_update.php?qa_subject=자동%20계좌문의&qa_category=회원&qa_content=계좌%20문의합니다'">
+		<div class="img-box">
+			<img src="/m/img/foot/gyga.png" >
 		</div>
 		<p class="title">
 			계좌요청
@@ -123,7 +224,7 @@
 			출금
 		</p>
 	</div>
-	<div class="service-btn-box" onclick="location.href='/m/customer.php'">
+	<div class="service-btn-box" onclick="location.href='/_/bbs/qalist.php'">
 		<div class="img-box">
 			<img src="/m/img/foot/hed.png">
 		</div>
@@ -163,14 +264,7 @@
 			공지사항
 		</p>
 	</div>
-	<div class="service-btn-box">
-		<div class="img-box">
-			<img src="/m/img/side/shield_papre.png">
-		</div>
-		<p class="title">
-			배팅규정
-		</p>
-	</div>
+        <?php } ?>
 </div>
 </div>
 </div>
@@ -209,7 +303,9 @@
                 <input type="hidden" name="cert_no" value="">
                 <input type="hidden" name="mb_email" id="reg_mb_email"  value="tmp<?=time()?><?=mt_rand(0,100)?>@tempmail.com">
 
-                <div class="auth-input-box"><input class="auth-input" required name="mb_id" id="reg_mb_id" placeholder="아이디를 입력해주세요"></div>
+                <input type="hidden" name="mb_recommend" id="reg_mb_recommend" value="">
+
+                <div class="auth-input-box"><input class="auth-input" required name="mb_id" id="reg_mb_id"  minlength="4" placeholder="아이디를 입력해주세요"></div>
                 <div class="auth-input-box"><input class="auth-input" required name="mb_password" id="reg_mb_password" type="password" placeholder="비밀번호를 입력해주세요"></div>
                 <div class="auth-input-box"><input class="auth-input" required name="mb_password_re" type="password" placeholder="비밀번호 확인"></div>
                 <div class="auth-input-box"><input class="auth-input" required name="mb_name" id="reg_mb_password_re" placeholder="이름을 입력해주세요"></div>
@@ -243,8 +339,8 @@
                         <option value="케이뱅크">케이뱅크</option>
                     </select>
                 </div>
-                <div class="auth-input-box"><input class="auth-input" name="mb_2" placeholder="계좌번호를 입력해주세요 ('-' 하이픈 제외)"></div>
-                <div class="auth-input-box"><input class="auth-input" name="mb_3" placeholder="예금주를 입력해주세요"></div>
+                <div class="auth-input-box"><input class="auth-input" required name="mb_2" placeholder="계좌번호를 입력해주세요 ('-' 하이픈 제외)"></div>
+                <div class="auth-input-box"><input class="auth-input"  required name="mb_3" placeholder="예금주를 입력해주세요"></div>
                 <div class="auth-btn-box"><button type="submit">회원가입</button></div>
             </form>
 
@@ -286,19 +382,32 @@
                     <script>
                         function regShow(){
                             $('.p-dialog-bottom').show();
+		                    $('.slot').hide();
                             $('.p-dialog-bottom .p-dialog .login').hide();
                             $('.p-dialog-bottom .p-dialog .nologin').hide();
                             $('.p-dialog-bottom .p-dialog .join').show();
                             $('.p-betting').hide();
                         }
                         function reg2Show(){
-
-                            $('.p-dialog-bottom').show();
-                            $('.p-dialog-bottom .p-dialog .login').hide();
-                            $('.p-dialog-bottom .p-dialog .nologin').hide();
-                            $('.p-dialog-bottom .p-dialog .join').hide();
-                            $('.p-dialog-bottom .p-dialog .register').show();
-                            $('.p-betting').hide();
+                            $.ajax({
+                                type: "post",
+                                url: "/api/resellcheck.php",
+                                data: {"recom":$("#signupCode").val()},
+                                success: function (response) {
+                                    if(response == 'success'){
+                                        $("#reg_mb_recommend").val($("#signupCode").val());
+                                        $('.p-dialog-bottom').show();
+		                                $('.slot').hide();
+                                        $('.p-dialog-bottom .p-dialog .login').hide();
+                                        $('.p-dialog-bottom .p-dialog .nologin').hide();
+                                        $('.p-dialog-bottom .p-dialog .join').hide();
+                                        $('.p-dialog-bottom .p-dialog .register').show();
+                                        $('.p-betting').hide();
+                                    } else {
+                                        alert(response);
+                                    }
+                                }
+                            });
                         }
                         function fhead_submit(f)
                         {
@@ -361,7 +470,7 @@
 		<div class="signup-container">
 			<div class="signup-code-box">
 				<div class="field-group">
-					<input class="auth-field" name="signupCode" placeholder="가입코드 입력">
+					<input class="auth-field" name="signupCode" id="signupCode" value="<?=$key?>" placeholder="가입코드 입력">
 				</div>
 				<button class="submit-btn-type1" onclick="reg2Show()">
 				<div>
@@ -384,7 +493,7 @@
 	<div>
 		<div class="ts-info-container">
 			<div class="type-select-container" style="grid-template-columns: none;">
-				<button class="active" style="width: 100%">머니</button>
+				<button style="width: 100%">머니</button>
 			</div>
 			<div class="info-container">
 				<div class="info-box">
@@ -392,10 +501,10 @@
 						<span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
 					</div>
 					<div class="balance-text">
-						<span><?=number_format($member['mb_money'])?>원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+						<span><?=number_format($member['mb_money'])?>원</span><span class="history-text"><a href="/m/cash_history.php" style="color:#fff"> 입금내역 <i class="pi pi-chevron-right"></i></a></span>
 					</div>
 				</div>
-				<button class="account-btn">계좌요청</button>
+				<button class="account-btn"  onclick="location.href='/_/bbs/qawrite_update.php?qa_subject=자동%20계좌문의&qa_category=회원&qa_content=계좌%20문의합니다'">계좌요청</button>
 				<!---->
 			</div>
 			<div class="type-select-container">
@@ -420,8 +529,8 @@
                     <script>
 
                         $(".type-select-container button").on("click",function(){
+							$(".type-select-container button").removeClass("active");
                             $("#deposit_type").val($(this).html());
-                            $(".deposit-type-container button").removeClass("active");
                             $(this).addClass("active");
                         });
 
@@ -528,11 +637,9 @@
                                 <span class="name-text"><?=$member['mb_id']?></span>님의 보유머니
                             </div>
                             <div class="balance-text">
-                                <span><?=number_format($member['mb_money'])?>원</span><span class="history-text"> 입금내역 <i class="pi pi-chevron-right"></i></span>
+                                <span><?=number_format($member['mb_money'])?>원</span><span class="history-text"><a href="/m/excash_history.php" style="color:#fff"> 출금내역 <i class="pi pi-chevron-right"></i></a></span>
                             </div>
                         </div>
-                        <button class="account-btn">계좌요청</button>
-                        <!---->
                     </div>
                     <div class="amount-box">
 						<span>

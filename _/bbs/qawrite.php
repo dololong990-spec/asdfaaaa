@@ -6,12 +6,15 @@ if($w != '' && $w != 'u' && $w != 'r') {
     alert('올바른 방법으로 이용해 주십시오.');
 }
 
+if(sql_fetch("SELECT * FROM g5_qa_content WHERE mb_id = '{$member['mb_id']}' AND qa_status = 0") && $member['mb_level'] != 10) {
+    alert("대기중인 문의가 있습니다.");
+    die();
+}
 $qa_id = isset($_REQUEST['qa_id']) ? (int) $_REQUEST['qa_id'] : 0;
 $write = array('qa_email_recv'=>'', 'qa_subject'=>'', 'qa_category'=>'');
 
 if($is_guest)
     alert('회원이시라면 로그인 후 이용해 보십시오.', './login.php?url='.urlencode(G5_BBS_URL.'/qalist.php'));
-
 $qaconfig = get_qa_config();
 $token = _token();
 set_session('ss_qa_write_token', $token);

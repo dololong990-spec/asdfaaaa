@@ -193,9 +193,9 @@ input.NoIpt:focus {border:#333333;}
     text-align: center;
 }
 .CartTd3 .betSel{
-    background-color:#ff5050;
+    background-color: #028f8a;
     color: rgb(0, 0, 0);
-    border-color: #171790;
+    border-color: #000000;
 }
 
 .kjlhRI {
@@ -918,12 +918,12 @@ label.css-label {
 .league_div .league_img{width:25px;height:17px;margin-right:3px;vertical-align:middle;}
 .league_div .gtime{float:right;}
 .multi_game_toggle_flus{display: inline-block;width: 370px;height: 32px;background-color: #ff0000;line-height: 32px;border-radius: 6px;text-align: center;color: #fff;font-size: 13px;cursor: pointer;margin: 9px 3px 4px;}
-.all_game_toggle, .multi_game_toggle{display:inline-block;width:30px;height:24px;line-height:24px;text-align:center;background-color:#ff0000;border-radius:6px;cursor:pointer;color:#fff;margin-top:-2px;font-size:12px}
-.game_div{margin-top:4px;}
+.all_game_toggle, .multi_game_toggle{display:inline-block;width:30px;height:24px;line-height:24px;text-align:center;background-color: #028f8a;border-radius:6px;cursor:pointer;color:#fff;margin-top:-2px;font-size:12px}
+.game_div{margin-top:4px;zoom: 0.85;}
 .game_div .game_tit{padding: 5px 0px 5px 5px;}
 .game_div .game_name{display:inline-block;height:32px;line-height:32px;width: 26%;text-align:center;font-size:13px;color:#000}
 .game_div .bet_div{display:inline-block;width: 25%;height:32px;background-color:#dad6d6;line-height:32px;border-radius:6px;text-align:center;padding:0 5px;color:#000;font-size:12px;cursor:pointer;}
-.game_div .bet_div:hover, .game_div .bonus_div:hover, .game_div .focus{background: #ff5050 !important;}
+.game_div .bet_div:hover, .game_div .bonus_div:hover, .game_div .focus{background: #028f8a !important;}
 .game_div .bonus_div{display: none;height: 32px;line-height: 30px;border-radius: 6px;text-align: center;padding: 0 16px;color: #000;font-size: 13px;cursor: pointer;border: 2px solid #dad6d6 !important;}
 .bonus_div .odds{margin-left:10px;}
 .game_div .game_tie{width:10%;}

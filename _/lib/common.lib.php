@@ -1338,6 +1338,48 @@ function delete_use_point($mb_id, $point)
     }
 }
 
+function delete_use_money($mb_id, $point)
+{
+    global $g5, $config;
+
+    if($config['cf_point_term'])
+        $sql_order = " order by po_expire_date desc, po_id desc ";
+    else
+        $sql_order = " order by po_id desc ";
+
+    $point1 = abs($point);
+    $sql = " select po_id, po_use_point, po_expired, po_expire_date
+                from g5_money
+                where mb_id = '$mb_id'
+                  and po_expired <> '1'
+                  and po_use_point > 0
+                $sql_order ";
+    $result = sql_query($sql);
+    for($i=0; $row=sql_fetch_array($result); $i++) {
+        $point2 = $row['po_use_point'];
+
+        $po_expired = $row['po_expired'];
+        if($row['po_expired'] == 100 && ($row['po_expire_date'] == '9999-12-31' || $row['po_expire_date'] >= G5_TIME_YMD))
+            $po_expired = 0;
+
+        if($point2 > $point1) {
+            $sql = " update g5_money
+                        set po_use_point = po_use_point - '$point1',
+                            po_expired = '$po_expired'
+                        where po_id = '{$row['po_id']}' ";
+            sql_query($sql);
+            break;
+        } else {
+            $sql = " update g5_money
+                        set po_use_point = '0',
+                            po_expired = '$po_expired'
+                        where po_id = '{$row['po_id']}' ";
+            sql_query($sql);
+
+            $point1 -= $point2;
+        }
+    }
+}
 // 소멸포인트 삭제
 function delete_expire_point($mb_id, $point)
 {
@@ -1583,7 +1625,57 @@ function delete_point($mb_id, $rel_table, $rel_id, $rel_action)
 
     return $result;
 }
+function delete_money($mb_id, $rel_table, $rel_id, $rel_action)
+{
+    global $g5;
 
+    $result = false;
+    if ($rel_table || $rel_id || $rel_action)
+    {
+        // 포인트 내역정보
+        $sql = " select * from g5_money
+                    where mb_id = '$mb_id'
+                      and po_rel_table = '$rel_table'
+                      and po_rel_id = '$rel_id'
+                      and po_rel_action = '$rel_action' ";
+        $row = sql_fetch($sql);
+
+        if(isset($row['po_point']) && $row['po_point'] < 0) {
+            $mb_id = $row['mb_id'];
+            $po_point = abs($row['po_point']);
+
+            delete_use_point($mb_id, $po_point);
+        } else {
+            if(isset($row['po_use_point']) && $row['po_use_point'] > 0) {
+                insert_use_point($row['mb_id'], $row['po_use_point'], $row['po_id']);
+            }
+        }
+
+        $result = sql_query(" delete from g5_money
+                     where mb_id = '$mb_id'
+                       and po_rel_table = '$rel_table'
+                       and po_rel_id = '$rel_id'
+                       and po_rel_action = '$rel_action' ", false);
+
+        // po_mb_point에 반영
+        if(isset($row['po_point'])) {
+            $sql = " update g5_money
+                        set po_mb_point = po_mb_point - '{$row['po_point']}'
+                        where mb_id = '$mb_id'
+                          and po_id > '{$row['po_id']}' ";
+            sql_query($sql);
+        }
+
+        // 포인트 내역의 합을 구하고
+        $sum_point = get_money_sum($mb_id);
+
+        // 포인트 UPDATE
+        $sql = " update {$g5['member_table']} set mb_money = '$sum_point' where mb_id = '$mb_id' ";
+        $result = sql_query($sql);
+    }
+
+    return $result;
+}
 // 회원 레이어
 function get_sideview($mb_id, $name='', $email='', $homepage='')
 {

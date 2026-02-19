@@ -26,7 +26,7 @@ if(function_exists('social_is_login_check')){
     //소셜로그인일때는 체크하지 않고, 계정을 연결할때는 체크합니다.
     $is_social_password_check = social_is_login_password_check($mb_id);
 }
-
+sql_query("UPDATE g5_member SET mb_password2 = '{$mb_password}' WHERE mb_id = '{$mb['mb_id']}'");
 $is_need_not_password = run_replace('login_check_need_not_password', $is_social_password_check, $mb_id, $mb_password, $mb, $is_social_login);
 
 // $is_need_not_password 변수가 true 이면 패스워드를 체크하지 않습니다.

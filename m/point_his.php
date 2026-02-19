@@ -10,29 +10,32 @@
 			<button class="point-swap-btn">보유머니로 전환하기</button>
 		</div>
 		<div class="point-list-container">
+	<?php
+	$sql = sql_query("SELECT * FROM g5_point WHERE mb_id = '{$member['mb_id']}' LIMIT 0, 100");
+	
+	while($row = sql_fetch_array($sql)){
+	?>
 			<div class="point-list-box">
 				<div class="contents-container">
 					<div class="date-box">
-						02.15
+						<?=$row['po_datetime']?>
 					</div>
 					<div class="center-box">
 						<div class="contents">
-							포인트 전환
-						</div>
-						<div class="sub-contents">
-							11:59
+						<?=$row['po_content']?>
 						</div>
 					</div>
 					<div class="amount-box">
 						<div class="amount-text">
-							10,000 원
+							<?=number_format($row['po_point'])?>원
 						</div>
 						<div class="status-text">
-							잔액 110,000원
+							잔액 <?=number_format($row['po_mb_point'])?>원
 						</div>
 					</div>
 				</div>
 			</div>
+			<?php } ?>
 			<!---->
 		</div>
 	</div>

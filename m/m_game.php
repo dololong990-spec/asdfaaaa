@@ -1,10 +1,210 @@
 <script src="/js/sweetalert.min.js"></script>
 <script src="/js/kan.js"></script>
-<script src="/m/js/bett_prematch.js" defer></script>
+<script src="/m/js/bett_mini3.js" defer></script>
 <link href="/m/css/toto.css" rel="stylesheet">
+<style>
+.game_div .bet_div {
+    width: 49%;
+}
+.BoxA {
+    margin-bottom: 130px;
+}
 
+/* ==================================================
+	tab_sports_filter
+ ================================================== */
+ .tab_sports_filter_top {
+    height: 66px;
+    display: block;
+    z-index: 110;
+    text-align: center;
+    border-radius: 0px 0px 0px 0px;
+    -webkit-border-radius: 0px 0px 0px 0px;
+    -moz-border-radius: 0px 0px 0px 0px;
+    width: 100%;
+    background: #000;
+}
+
+.tab_sports_filter {
+    /* height: 40px; */
+    display: block;
+    text-align: left;
+    background: #000;
+    margin-bottom: 10px;
+}
+
+.tab_sports_filter.ty3 {
+    height: auto;
+    display: block;
+    text-align: left;
+    background: #000;
+    margin-bottom: 10px;
+}
+
+.tab_sports_filter table {
+    width: 100%;
+    border: 1px solid #565658;
+}
+
+.tab_sports_filter td {
+    text-align: center;
+    vertical-align: top;
+    color: #fff;
+    position: relative;
+    border: 1px solid #565658;
+    box-sizing: border-box;
+}
+
+.tab_sports_filter.ty3 td {
+    border-bottom: 1px solid #342d24;
+}
+
+.tab_sports_filter td:last-child {
+    /*   border-right: none; */
+}
+
+.tab_sports_filter_underline {
+    border-top: 1px solid #353740;
+    height: 1px;
+    position: absolute;
+    left: -21px;
+    right: -21px;
+    top: 109px;
+    display: none;
+}
+
+.tab_sports_filter td a {
+    font-size: 15px;
+    height: 39px;
+    line-height: 39px;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    min-width: 60px;
+}
+
+.tab_sports_filter td a:hover {
+    background: #ffb600;
+    text-decoration: none;
+    color: #fff;
+}
+
+.tab_sports_filter td a.on {
+    background: #ffb600;
+    text-decoration: none;
+    color: #000;
+}
+
+.tab_sports_filter td.on a {
+    background: #ffb600;
+    text-decoration: none;
+    color: #000;
+}
+
+/* 
+.tab_sports_filter td a span {
+  display: block;
+  min-width: 60px;
+  line-height: 39px;
+  height: 39px;
+  color: #c5a87f;
+}
+.tab_sports_filter td a.on span {
+    background: #137047;
+  text-decoration: none;
+  color: #fff;
+} */
+.tab_filter {
+    position: absolute;
+    top: -67px;
+    width: 1200px;
+    margin: 15px auto;
+    height: 30px;
+    display: none
+}
+
+.tab_filter {
+    width: 1200px;
+    margin: 15px auto;
+    height: 30px;
+}
+
+.tab_filter ul li {
+    list-style: none;
+    float: left;
+    height: 30px;
+    color: #fff;
+    font-size: 16px;
+    position: relative;
+}
+
+.tab_filter ul li a {
+    display: block;
+    font-size: 16px;
+    padding: 2px 20px;
+    color: #fff;
+    letter-spacing: -0.07em;
+}
+
+.tab_filter ul li a::before {
+    display: block;
+    position: absolute;
+    top: 5px;
+    left: -1px;
+    width: 1px;
+    height: 15px;
+    border-left: 1px solid #2a2a2a;
+    content: '';
+}
+
+.tab_filter ul li:first-child > a:before {
+    border: none;
+}
+
+.tab_filter ul li:hover a {
+    color: #f6ff00;
+}
+
+.tab_filter ul li.on {
+    color: #f6ff00;
+}
+
+.tab_filter a, .tab_filter a:visited, .tab_filter a:link {
+    color: #fff;
+    text-decoration: none;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.tab_filter a.on {
+    color: #f6ff00;
+    font-weight: bold;
+}
+
+.tab_filter img {
+    vertical-align: middle;
+}
+</style>
+<script>
+function refreshPage() {
+    location.reload();
+}
+
+// 1초마다 현재 시간을 확인하는 setInterval
+setInterval(function() {
+    // 현재 시간을 가져옴
+    var now = new Date();
+    // 초 단위가 2초이면 페이지를 새로고침
+    if (now.getSeconds() === 5) {
+        refreshPage();
+    }
+	console.log(now.getSeconds());
+}, 750);
+</script>
 <form name="frm" method="post" onsubmit="return false;">	
 <input type="hidden" name="DS" value="">
+<input type="hidden" name="SN" value="<?=$_GET['sn']?>">
 <input type="hidden" name="game_type" value="">
 	
 <div id="Wrap">
@@ -17,12 +217,60 @@
 </div>
 
 <div class="ContentLeft mob-sports-container">	
-	<div class="minutes-select-container">
-		<button class="active">3분</button><button class="">5분</button>
-	</div>
+<div class="tab_sports_filter ty2 ">
+					<table>
+					
+
+						<tbody><tr>
+								<td><a class="<?=($_GET['sn'] == "001")?"on ":""?> eos_pb_1m bt_change_type" href="/m/mini_game_g.php?sn=001" data-type="eos_pb_1m"><span></span>EOS파워볼 1분</a></td>
+								<td><a class="<?=($_GET['sn'] == "003")?"on ":""?> eos_pb_1m bt_change_type" href="/m/mini_game_g.php?sn=003" data-type="eos_pb_3m"><span></span>EOS파워볼 3분</a></td>
+								<td><a class="<?=($_GET['sn'] == "005")?"on ":""?> eos_pb_5m bt_change_type" href="/m/mini_game_g.php?sn=005" data-type="eos_pb_5m"><span></span>EOS파워볼 5분</a></td>
+							</tr>
+							<tr>
+								
+							<td><a class="<?=($_GET['sn'] == "021")?"on ":""?> powerball bt_change_type" href="/m/mini_game_g.php?sn=021" data-type="powerball"><span>별다리 1분</span></a></td> 
+								<td><a class="<?=($_GET['sn'] == "022")?"on ":""?> power_sadari bt_change_type" href="/m/mini_game_g.php?sn=022" data-type="named_power">별다리 2분</a></td>
+								<td><a class="<?=($_GET['sn'] == "023")?"on ":""?> speedkeno bt_change_type " href="/m/mini_game_g.php?sn=023" data-type="speedkeno">별다리 3분</a></td>
+							</tr>
+							
+					</tbody></table>
+					</div>
 	<div class="iframe-container">
 		<div class="iframe-box">
-			<iframe src="https://bepick.net/live/coinpower3/scrap" width="830" height="660" scrolling="no" frameborder="0">
+									<?php switch($_GET['sn']){
+										case "001":
+											$limit1 = "0,6";
+											$limit2 = "6,4";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://ntry.com/scores/eos_powerball/1min/main.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+										case "003":
+											$limit1 = "0,6";
+											$limit2 = "6,4";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://ntry.com/scores/eos_powerball/3min/main.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+										case "005":
+											$limit1 = "0,6";
+											$limit2 = "6,4";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://ntry.com/scores/eos_powerball/5min/main.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+											
+										case "021":
+											$limit1 = "0,3";
+											$limit2 = "3,2";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://boscore.com/ladder/live1.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+										case "022":
+											$limit1 = "0,3";
+											$limit2 = "3,2";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://boscore.com/ladder/live2.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+										case "023":
+											$limit1 = "0,3";
+											$limit2 = "3,2";
+											echo '<iframe id="vframe1" class="vr-iframe" src="https://boscore.com/ladder/live3.php" frameborder-0="" scrolling-no="" allowfullscreen=""></iframe>';
+											break;
+									}
+									?>
 			</iframe>
 		</div>
 	</div>
@@ -31,838 +279,72 @@
 													
 						<div id="prematch">							
 							
-							<!--보너스 배당-->
-							<div class="prematch_div">
-							
-								<div class="league_div">
-									<img class="league_img" src="/m/img/game/toto/22792.gif">
-									<span class="league_name">★보너스배당★ 1.30 이하 배당 제외</span>
-								</div>
-								
-								<div class="game_div g_item" id="tr_777" data-item="777" data-fi="777">
-																				
-									<!-- 분류 -->
-
-									<div class="game_tit"><span class="black">보너스</span></div>
-									<div class="game_name">
-										<input type="hidden" id="timechk_777" value="9999999999">								
-									</div>	
-
+											<?php 
+							$match = sql_fetch("SELECT * FROM `minigame_data` WHERE match_id LIKE '%{$_GET['sn']}%' ORDER BY `time` DESC LIMIT 1,1");
+							switch($sn){
+								case "001":
+									$num = 60;
+									break;
+								case "003":
+									$num = 180;
+									break;
+								case "005":
+									$num = 300;
+									break;
 									
-																		
-									<div id="tw_777" class="bonus_div" onclick="Bett(&#39;w&#39;, 777)">
-										
-										<span id="777_w">♣ 3폴더 이상 조합 ♣</span>
-										<span class="odds">1.03</span>
-										<input type="checkbox" name="bett[w_777]" id="w_777" class="bet_chk" value="1.03">
-										<input type="checkbox" name="c_divd[777]" id="cc_777" value="1.03|1.05|1.07" style="display:none;">
-										
-									</div>
-																			
-									<div id="tt_777" class="bonus_div " onclick="Bett(&#39;t&#39;, 777);" style="margin-top: 5px;margin-left: 2px;">
-									
-										<span id="777_t">♣ 5폴더 이상 조합 ♣</span>
-										<span class="odds">1.05</span>
-										<input type="checkbox" name="bett[t_777]" id="t_777" class="bet_chk" value="1.05">
-																					
-									</div>									
-											
-									<div id="tl_777" class="bonus_div" onclick="Bett(&#39;l&#39;, 777);" style="margin-top: 5px;margin-left: 2px;">
-										
-										<span id="777_l">♣ 7폴더 이상 조합 ♣</span>
-										<span class="odds">1.07</span>
-										<input type="checkbox" name="bett[l_777]" id="l_777" class="bet_chk" value="1.07">
-										
-									</div>
-								</div>								
-								
-							</div>														
-							<!--@보너스 배당@-->
+								case "021":
+									$num = 60;
+									break;
+								case "022":
+									$num = 120;
+									break;
+								case "023":
+									$num = 180;
+									break;
+							}
+							$time = date("Y-m-d H:i:s", strtotime($match['time']) + ($num*2));
+							?>
 							
-							<div class="g_item prematch_div" data-item="1" data-major=""><div class="g_item league_div" data-item="1" data-major="">
-												<img class="sport_img" src="/m/img/game/toto/1.png">
-												<img class="league_img" src="/m/img/game/toto/35704.gif">
-												<span class="league_name">Europe Friendlies</span>
-												<span class="gtime">02월 21일 00:00</span>
-											</div>												
-										<div class="game_div g_item " id="tr_121924" data-item="1" data-major="" data-kind="1" data-sort="1" data-fi="151250564">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Red">승무패</span></div>
-											<div class="game_name">	
-												<input type="hidden" id="timechk_121924" value="1708441200">					
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121924" class="bet_div" onclick="Bett(&#39;w&#39;, 121924)">							
-											
-												<span id="h_121924" class="Left">모스 FK</span>												
-																									<span class="Right odds">5.50</span>
-												<input type="checkbox" name="bett[w_121924]" id="w_121924" class="bet_chk" value="5.50">
-												<input type="checkbox" name="c_divd[121924]" id="cc_121924" value="5.50|4.75|1.40" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121924" class="game_tie bet_div" onclick="Bett(&#39;t&#39;, 121924);">
-												
-													<input type="checkbox" name="bett[t_121924]" id="t_121924" class="bet_chk" value="4.75">
-													<span class="odds">4.75</span>
-																								
-												</div>
-												
-																																							
-											<!--lost-->
-											<div id="tl_121924" class="bet_div" onclick="Bett(&#39;l&#39;, 121924);">
-												
-												<span class="Left odds">1.40</span>
-												<span id="a_121924" class="Right">바이킹 FK</span>		
-																									<input type="checkbox" name="bett[l_121924]" id="l_121924" class="bet_chk" value="1.40">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
+							<div class="g_item prematch_div" data-item="1" data-major="">
+										<div class="g_item league_div" data-item="1" data-major="">
+											<span class="league_name"><?=$match['league_name']?></span>
+											<span class="gtime"><?=$time?></span>
 										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121990" data-item="1" data-major="" data-kind="2" data-sort="1" data-fi="151250564">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Sky">핸디캡</span></div>
-											<div class="game_name">	
-											
-												<input type="hidden" id="timechk_121990" value="1708441200">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121990" class="bet_div" onclick="Bett(&#39;w&#39;, 121990)">							
-											
-												<span id="h_121990" class="Left">모스 FK</span>												
-																									<span class="Right odds">1.80</span>
-												<input type="checkbox" name="bett[w_121990]" id="w_121990" class="bet_chk" value="1.80">
-												<input type="checkbox" name="c_divd[121990]" id="cc_121990" value="1.80|+1.5|2.00" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121990" class="game_tie bet_div not_click">
-													
-													<span class="odds">+1.5</span>
-													<input type="hidden" id="t_121990" value="+1.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121990" class="bet_div" onclick="Bett(&#39;l&#39;, 121990);">
-												
-												<span class="Left odds">2.00</span>
-												<span id="a_121990" class="Right">바이킹 FK</span>		
-																									<input type="checkbox" name="bett[l_121990]" id="l_121990" class="bet_chk" value="2.00">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121989" data-item="1" data-major="" data-kind="3" data-sort="1" data-fi="151250564">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Green1">언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121989" value="1708441200">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121989" class="bet_div" onclick="Bett(&#39;w&#39;, 121989)">							
-											
-												<span id="h_121989" class="Left">모스 FK <font color="#7272ff">[언더]</font></span>												
-																									<span class="Right odds">2.50</span>
-												<input type="checkbox" name="bett[w_121989]" id="w_121989" class="bet_chk" value="2.50">
-												<input type="checkbox" name="c_divd[121989]" id="cc_121989" value="2.50|2.5|1.30" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121989" class="game_tie bet_div not_click">
-													
-													<span class="odds">2.5</span>
-													<input type="hidden" id="t_121989" value="2.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121989" class="bet_div" onclick="Bett(&#39;l&#39;, 121989);">
-												
-												<span class="Left odds">1.30</span>
-												<span id="a_121989" class="Right"><font color="#f41c59">[오버]</font> 바이킹 FK</span>		
-																									<input type="checkbox" name="bett[l_121989]" id="l_121989" class="bet_chk" value="1.30">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-									</div><div class="g_item prematch_div" data-item="1" data-major=""><div class="g_item league_div" data-item="1" data-major="">
-												<img class="sport_img" src="/m/img/game/toto/1.png">
-												<img class="league_img" src="/m/img/game/toto/1090.gif">
-												<span class="league_name">AFC Cup</span>
-												<span class="gtime">02월 21일 01:00</span>
-											</div>												
-										<div class="game_div g_item " id="tr_121668" data-item="1" data-major="" data-kind="1" data-sort="1" data-fi="151248057">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Red">승무패</span></div>
-											<div class="game_name">	
-											
-																							
-												<input type="hidden" id="timechk_121668" value="1708444800">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121668" class="bet_div" onclick="Bett(&#39;w&#39;, 121668)">							
-											
-												<span id="h_121668" class="Left">알카흐라바 FC</span>												
-																									<span class="Right odds">2.00</span>
-												<input type="checkbox" name="bett[w_121668]" id="w_121668" class="bet_chk" value="2.00">
-												<input type="checkbox" name="c_divd[121668]" id="cc_121668" value="2.00|2.90|3.60" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121668" class="game_tie bet_div" onclick="Bett(&#39;t&#39;, 121668);">
-												
-													<input type="checkbox" name="bett[t_121668]" id="t_121668" class="bet_chk" value="2.90">
-													<span class="odds">2.90</span>
-																								
-												</div>
-												
-																																							
-											<!--lost-->
-											<div id="tl_121668" class="bet_div" onclick="Bett(&#39;l&#39;, 121668);">
-												
-												<span class="Left odds">3.60</span>
-												<span id="a_121668" class="Right">알 아헤드 SC</span>		
-																									<input type="checkbox" name="bett[l_121668]" id="l_121668" class="bet_chk" value="3.60">
-												
-											</div>
-											
-											
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121996" data-item="1" data-major="" data-kind="2" data-sort="1" data-fi="151248057">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Sky">핸디캡</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121996" value="1708444800">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121996" class="bet_div" onclick="Bett(&#39;w&#39;, 121996)">							
-											
-												<span id="h_121996" class="Left">알카흐라바 FC</span>												
-																									<span class="Right odds">2.10</span>
-												<input type="checkbox" name="bett[w_121996]" id="w_121996" class="bet_chk" value="2.10">
-												<input type="checkbox" name="c_divd[121996]" id="cc_121996" value="2.10|-0.5|1.70" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121996" class="game_tie bet_div not_click">
-													
-													<span class="odds">-0.5</span>
-													<input type="hidden" id="t_121996" value="-0.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121996" class="bet_div" onclick="Bett(&#39;l&#39;, 121996);">
-												
-												<span class="Left odds">1.70</span>
-												<span id="a_121996" class="Right">알 아헤드 SC</span>		
-																									<input type="checkbox" name="bett[l_121996]" id="l_121996" class="bet_chk" value="1.70">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121992" data-item="1" data-major="" data-kind="3" data-sort="1" data-fi="151248057">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Green1">언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121992" value="1708444800">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121992" class="bet_div" onclick="Bett(&#39;w&#39;, 121992)">							
-											
-												<span id="h_121992" class="Left">알카흐라바 FC <font color="#7272ff">[언더]</font></span>												
-																									<span class="Right odds">2.03</span>
-												<input type="checkbox" name="bett[w_121992]" id="w_121992" class="bet_chk" value="2.03">
-												<input type="checkbox" name="c_divd[121992]" id="cc_121992" value="2.03|2.0|1.77" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121992" class="game_tie bet_div not_click">
-													
-													<span class="odds">2.0</span>
-													<input type="hidden" id="t_121992" value="2.0">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121992" class="bet_div" onclick="Bett(&#39;l&#39;, 121992);">
-												
-												<span class="Left odds">1.77</span>
-												<span id="a_121992" class="Right"><font color="#f41c59">[오버]</font> 알 아헤드 SC</span>		
-																									<input type="checkbox" name="bett[l_121992]" id="l_121992" class="bet_chk" value="1.77">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
+										<?php
 
-										<!-- 분석 -->
-											<div class="analysis">												
-												<span class="multi_game_toggle_flus" onclick="multi_game_toggle(&quot;151248057&quot;)">+ 2 더보기</span> 													
-											</div> 
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121991" data-item="1" data-major="" data-kind="5" data-sort="2" data-fi="151248057">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Blue1">홈승+언오버</span></div>
-											<div class="game_name">	
+										$sql = "SELECT * FROM minigame_odds WHERE match_id = '{$match['match_id']}' AND draw = '' ORDER BY idx ASC ";
+										$sql = sql_query($sql);
+										while($row = sql_fetch_array($sql)){
+											?>
+											<div class="game_div g_item " id="tr_<?=$row['idx']?>" data-item="1" data-major="" data-kind="1" data-sort="1" data-fi="<?=$row['match_id']?>">
 											
-																									
-												<input type="hidden" id="timechk_121991" value="1708444800">
+												<!--win-->
+												<div id="tw_<?=$row['idx']?>" class="bet_div" onclick="Bett('w', <?=$row['idx']?>)">							
 												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121991" class="bet_div" onclick="Bett(&#39;w&#39;, 121991)">							
-											
-												<span id="h_121991" class="Left">알카흐라바 FC <font color="#7272ff">[홈언더]</font></span>												
-																									<span class="Right odds">4.00</span>
-												<input type="checkbox" name="bett[w_121991]" id="w_121991" class="bet_chk" value="4.00">
-												<input type="checkbox" name="c_divd[121991]" id="cc_121991" value="4.00|2.5|3.75" style="display:none;">
+													<span id="h_<?=$row['idx']?>" class="Left"><?=$row['home_name']?></span>												
+																										<span class="Right odds"><?=$row['home']?></span>
+													<input type="checkbox" name="bett[w_<?=$row['idx']?>]" id="w_<?=$row['idx']?>" class="bet_chk" value="<?=$row['home']?>">
+													<input type="checkbox" name="c_divd[<?=$row['idx']?>]" id="cc_<?=$row['idx']?>" value="<?=$row['home']?>|<?=$row['away']?>" style="display:none;">
+														
+												</div>
+												<input type="hidden" id="t_<?=$row['idx']?>" value="">
 													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121991" class="game_tie bet_div not_click">
+																																								
+												<!--lost-->
+												<div id="tl_<?=$row['idx']?>" class="bet_div" onclick="Bett('l', <?=$row['idx']?>);">
 													
-													<span class="odds">2.5</span>
-													<input type="hidden" id="t_121991" value="2.5">
+													<span class="Left odds"><?=$row['away']?></span>
+													<span id="a_<?=$row['idx']?>" class="Right"><?=$row['away_name']?></span>		
+													<input type="checkbox" name="bett[l_<?=$row['idx']?>]" id="l_<?=$row['idx']?>" class="bet_chk" value="<?=$row['away']?>">
 													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121991" class="bet_div" onclick="Bett(&#39;l&#39;, 121991);">
-												
-												<span class="Left odds">3.75</span>
-												<span id="a_121991" class="Right"><font color="#f41c59">[홈오버]</font> 알카흐라바 FC</span>		
-																									<input type="checkbox" name="bett[l_121991]" id="l_121991" class="bet_chk" value="3.75">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121993" data-item="1" data-major="" data-kind="5" data-sort="3" data-fi="151248057">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Black">원정승+언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121993" value="1708444800">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121993" class="bet_div" onclick="Bett(&#39;w&#39;, 121993)">							
-											
-												<span id="h_121993" class="Left">알 아헤드 SC <font color="#7272ff">[원언더]</font></span>												
-																									<span class="Right odds">6.50</span>
-												<input type="checkbox" name="bett[w_121993]" id="w_121993" class="bet_chk" value="6.50">
-												<input type="checkbox" name="c_divd[121993]" id="cc_121993" value="6.50|2.5|7.50" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121993" class="game_tie bet_div not_click">
-													
-													<span class="odds">2.5</span>
-													<input type="hidden" id="t_121993" value="2.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121993" class="bet_div" onclick="Bett(&#39;l&#39;, 121993);">
-												
-												<span class="Left odds">7.50</span>
-												<span id="a_121993" class="Right"><font color="#f41c59">[원오버]</font> 알 아헤드 SC</span>		
-																									<input type="checkbox" name="bett[l_121993]" id="l_121993" class="bet_chk" value="7.50">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-									</div>	 
-																					
-									<div class="g_item prematch_div" data-item="6" data-major="Y"><div class="g_item league_div" data-item="6" data-major="Y">
-												<img class="sport_img" src="/m/img/game/toto/6.png">
-												<img class="league_img" src="/m/img/game/toto/33173.gif">
-												<span class="league_name" style="color:#2dca3f">KHL</span>
-												<span class="gtime">02월 21일 01:10</span>
-											</div>												
-										<div class="game_div g_item " id="tr_121591" data-item="6" data-major="Y" data-kind="1" data-sort="1" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Red">승무패</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121591" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121591" class="bet_div" onclick="Bett(&#39;w&#39;, 121591)">							
-											
-												<span id="h_121591" class="Left">민스크</span>												
-																									<span class="Right odds">2.03</span>
-												<input type="checkbox" name="bett[w_121591]" id="w_121591" class="bet_chk" value="2.03">
-												<input type="checkbox" name="c_divd[121591]" id="cc_121591" value="2.03|3.76|2.85" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121591" class="game_tie bet_div" onclick="Bett(&#39;t&#39;, 121591);">
-												
-													<input type="checkbox" name="bett[t_121591]" id="t_121591" class="bet_chk" value="3.76">
-													<span class="odds">3.76</span>
-																								
 												</div>
 												
-																																							
-											<!--lost-->
-											<div id="tl_121591" class="bet_div" onclick="Bett(&#39;l&#39;, 121591);">
-												
-												<span class="Left odds">2.85</span>
-												<span id="a_121591" class="Right">니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121591]" id="l_121591" class="bet_chk" value="2.85">
-												
+											
 											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-												<span class="multi_game_toggle" onclick="multi_game_toggle(&quot;34334d1&quot;)">+ 5</span> 													
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121590" data-item="6" data-major="Y" data-kind="2" data-sort="1" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Sky">핸디캡</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121590" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121590" class="bet_div" onclick="Bett(&#39;w&#39;, 121590)">							
-											
-												<span id="h_121590" class="Left">민스크</span>												
-																									<span class="Right odds">2.10</span>
-												<input type="checkbox" name="bett[w_121590]" id="w_121590" class="bet_chk" value="2.10">
-												<input type="checkbox" name="c_divd[121590]" id="cc_121590" value="2.10|-0.5|1.70" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121590" class="game_tie bet_div not_click">
-													
-													<span class="odds">-0.5</span>
-													<input type="hidden" id="t_121590" value="-0.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121590" class="bet_div" onclick="Bett(&#39;l&#39;, 121590);">
-												
-												<span class="Left odds">1.70</span>
-												<span id="a_121590" class="Right">니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121590]" id="l_121590" class="bet_chk" value="1.70">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item " id="tr_121589" data-item="6" data-major="Y" data-kind="3" data-sort="1" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Green1">언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121589" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121589" class="bet_div" onclick="Bett(&#39;w&#39;, 121589)">							
-											
-												<span id="h_121589" class="Left">민스크 <font color="#7272ff">[언더]</font></span>												
-																									<span class="Right odds">1.98</span>
-												<input type="checkbox" name="bett[w_121589]" id="w_121589" class="bet_chk" value="1.98">
-												<input type="checkbox" name="c_divd[121589]" id="cc_121589" value="1.98|5|1.82" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121589" class="game_tie bet_div not_click">
-													
-													<span class="odds">5</span>
-													<input type="hidden" id="t_121589" value="5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121589" class="bet_div" onclick="Bett(&#39;l&#39;, 121589);">
-												
-												<span class="Left odds">1.82</span>
-												<span id="a_121589" class="Right"><font color="#f41c59">[오버]</font> 니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121589]" id="l_121589" class="bet_chk" value="1.82">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121592" data-item="6" data-major="Y" data-kind="5" data-sort="2" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Blue1">홈승+언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121592" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121592" class="bet_div" onclick="Bett(&#39;w&#39;, 121592)">							
-											
-												<span id="h_121592" class="Left">민스크 <font color="#7272ff">[홈언더]</font></span>												
-																									<span class="Right odds">4.40</span>
-												<input type="checkbox" name="bett[w_121592]" id="w_121592" class="bet_chk" value="4.40">
-												<input type="checkbox" name="c_divd[121592]" id="cc_121592" value="4.40|4.5|2.63" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121592" class="game_tie bet_div not_click">
-													
-													<span class="odds">4.5</span>
-													<input type="hidden" id="t_121592" value="4.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121592" class="bet_div" onclick="Bett(&#39;l&#39;, 121592);">
-												
-												<span class="Left odds">2.63</span>
-												<span id="a_121592" class="Right"><font color="#f41c59">[홈오버]</font> 민스크</span>		
-																									<input type="checkbox" name="bett[l_121592]" id="l_121592" class="bet_chk" value="2.63">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121588" data-item="6" data-major="Y" data-kind="5" data-sort="3" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Black">원정승+언오버</span></div>
-											<div class="game_name">	
-											
-																								
-												<input type="hidden" id="timechk_121588" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121588" class="bet_div" onclick="Bett(&#39;w&#39;, 121588)">							
-											
-												<span id="h_121588" class="Left">니즈네캄스크 <font color="#7272ff">[원언더]</font></span>												
-																									<span class="Right odds">5.70</span>
-												<input type="checkbox" name="bett[w_121588]" id="w_121588" class="bet_chk" value="5.70">
-												<input type="checkbox" name="c_divd[121588]" id="cc_121588" value="5.70|4.5|3.67" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121588" class="game_tie bet_div not_click">
-													
-													<span class="odds">4.5</span>
-													<input type="hidden" id="t_121588" value="4.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121588" class="bet_div" onclick="Bett(&#39;l&#39;, 121588);">
-												
-												<span class="Left odds">3.67</span>
-												<span id="a_121588" class="Right"><font color="#f41c59">[원오버]</font> 니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121588]" id="l_121588" class="bet_chk" value="3.67">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121587" data-item="6" data-major="Y" data-kind="5" data-sort="4" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Pick">무+언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121587" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121587" class="bet_div" onclick="Bett(&#39;w&#39;, 121587)">							
-											
-												<span id="h_121587" class="Left">민스크 <font color="#7272ff">[무언더]</font></span>												
-																									<span class="Right odds">6.40</span>
-												<input type="checkbox" name="bett[w_121587]" id="w_121587" class="bet_chk" value="6.40">
-												<input type="checkbox" name="c_divd[121587]" id="cc_121587" value="6.40|4.5|9.00" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121587" class="game_tie bet_div not_click">
-													
-													<span class="odds">4.5</span>
-													<input type="hidden" id="t_121587" value="4.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121587" class="bet_div" onclick="Bett(&#39;l&#39;, 121587);">
-												
-												<span class="Left odds">9.00</span>
-												<span id="a_121587" class="Right"><font color="#f41c59">[무오버]</font> 니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121587]" id="l_121587" class="bet_chk" value="9.00">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121586" data-item="6" data-major="Y" data-kind="9" data-sort="3" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Sky">1P핸디캡</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121586" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121586" class="bet_div" onclick="Bett(&#39;w&#39;, 121586)">							
-											
-												<span id="h_121586" class="Left">민스크</span>												
-																									<span class="Right odds">1.69</span>
-												<input type="checkbox" name="bett[w_121586]" id="w_121586" class="bet_chk" value="1.69">
-												<input type="checkbox" name="c_divd[121586]" id="cc_121586" value="1.69|0|2.05" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121586" class="game_tie bet_div not_click">
-													
-													<span class="odds">0</span>
-													<input type="hidden" id="t_121586" value="0">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121586" class="bet_div" onclick="Bett(&#39;l&#39;, 121586);">
-												
-												<span class="Left odds">2.05</span>
-												<span id="a_121586" class="Right">니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121586]" id="l_121586" class="bet_chk" value="2.05">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-																					
-										<div class="game_div g_item2 " id="tr_121585" data-item="6" data-major="Y" data-kind="9" data-sort="4" data-fi="34334d1">
-										
-											<!-- 분류 -->
-											<div class="game_tit"><span class="Green1">1P언오버</span></div>
-											<div class="game_name">	
-											
-																									
-												<input type="hidden" id="timechk_121585" value="1708445400">
-												
-											</div>	
-											
-											<!--win-->
-											<div id="tw_121585" class="bet_div" onclick="Bett(&#39;w&#39;, 121585)">							
-											
-												<span id="h_121585" class="Left">민스크 <font color="#7272ff">[언더]</font></span>												
-																									<span class="Right odds">1.70</span>
-												<input type="checkbox" name="bett[w_121585]" id="w_121585" class="bet_chk" value="1.70">
-												<input type="checkbox" name="c_divd[121585]" id="cc_121585" value="1.70|1.5|2.04" style="display:none;">
-													
-											</div>
-											
-											<!--tie-->
-																							
-												<div id="tt_121585" class="game_tie bet_div not_click">
-													
-													<span class="odds">1.5</span>
-													<input type="hidden" id="t_121585" value="1.5">
-													
-												</div>											
-												  
-																																							
-											<!--lost-->
-											<div id="tl_121585" class="bet_div" onclick="Bett(&#39;l&#39;, 121585);">
-												
-												<span class="Left odds">2.04</span>
-												<span id="a_121585" class="Right"><font color="#f41c59">[오버]</font> 니즈네캄스크</span>		
-																									<input type="checkbox" name="bett[l_121585]" id="l_121585" class="bet_chk" value="2.04">
-												
-											</div>
-											
-											<!-- 분석 -->
-											<div class="analysis">												
-																									
-											</div> 
-										
-										</div>
-														 
-									</div>													 
+											<?php
+										}		
+										?>	
+								</div>										 
 														
 						</div>
 						
@@ -903,7 +385,7 @@
 				<div class="amount-info-cotainer">
 					<div class="amount-info-box">
 						<div class="amount-info-row">
-							<span class="label">보유머니</span><span class="balance-text" style="color:#fff">0 원</span>
+							<span class="label">보유머니</span><span class="balance-text" style="color:#fff"><?=number_format($member['mb_money'])?> 원</span>
 						</div>
 						<div class="amount-info-row">
 							<span class="label">최소 배팅금액</span><span style="color:#fff">5,000 원</span>
@@ -948,7 +430,7 @@
 						<button onclick="selChk(100000)">+10만</button>
 						<button onclick="selChk(500000)">+50만</button>
 						<button onclick="selChk(1000000)">+100만</button>
-						<button onclick="maxBet(2000000,10000000);">MAX</button>
+						<button onclick="maxBet(10000000,100000000);">MAX</button>
 					</div>
 				</div>
 				<div class="keypad-container">
@@ -985,7 +467,7 @@
 					<div class="keypad-box" onClick="number(0)">
 						0
 					</div>
-					<div class="keypad-box submit">
+					<div class="keypad-box submit" onclick="CheckForm(this)">
 						완료
 					</div>
 				</div>
@@ -1020,8 +502,8 @@ $(document).ready(function(){
 });
 
 //prematch.js에도 사용되는 전역변수
-var max_point = "10000000"; //레벨별 최대베팅 상한가
-var mb_point = "0"; 	
+var max_point = "100000000"; //레벨별 최대베팅 상한가
+var mb_point = "<?=$member['mb_money']?>"; 	
 if(!mb_point) mb_point = 0;
 else mb_point = parseInt(mb_point);	
 var max_rate = 100;
@@ -1031,7 +513,7 @@ function CheckForm(smt){
 	var price = parseInt(notComma(fn.price.value));
 	var eprice = parseInt(notComma(fn.eprice.value));
 	var min = parseInt(5000);
-	var max = parseInt(2000000); //레벨별 베팅금액
+	var max = parseInt(10000000); //레벨별 베팅금액
 	var max2 = parseInt(max_point); //레벨별 최대베팅 상한가
 	var totalcnt = document.getElementById("bettcnt").innerHTML;
 	var divd = parseFloat(document.getElementById("divd").value);
@@ -1042,9 +524,9 @@ function CheckForm(smt){
 	}else if(price < min){
 		alert('최소 베팅금액은 5,000 원입니다.'); return false;
 	}else if(max < price){
-		alert('최대 베팅금액은 2,000,000 원입니다.'); return false;
+		alert('최대 베팅금액은 10,000,000 원입니다.'); return false;
 	}else if(max2 < eprice){
-		alert('최대 베팅 상한가는 10,000,000 원입니다.\n예상 적중금을 낮추어 주시기 바랍니다.'); return false;
+		alert('최대 베팅 상한가는 100,000,000 원입니다.\n예상 적중금을 낮추어 주시기 바랍니다.'); return false;
 	}else if(eprice < 0){
 		alert('베팅 상한가가 잘못 되었습니다.\n새로고침 후 다시 베팅해주시기 바랍니다.'); return false;			
 	}else if(totalcnt < 1){			
@@ -1055,43 +537,12 @@ function CheckForm(smt){
 		alert('최대 베팅가능배당은 100배 미만입니다.'); return false;			
 	}else if(mb_point < price){
 		alert('베팅금액보다 보유머니가 작습니다.\n다시 확인해 주시기 바랍니다.'); return false;
-	}else if(odds_checking() == 'change'){//배당체크				
-		alert('배당이 변경된 경기가 있습니다.\n확인을 누르시면 새로운정보로 업데이트 됩니다.'); return false;
-	}else if(totalcnt == 1){
-		if(!confirm('단폴더 베팅시 5% 배당이 하락됩니다.\n이대로 진행 하시겠습니까?'))
-			return false;
-	}        
-
-	var conmsg = "";
-	conmsg = "실시간게임을 제외한 경우 베팅 후 15분이내에 취소가 가능합니다.\n정말 베팅하시겠습니까?";
+	} 
 	
-	if(confirm(conmsg) == false){
-	
-		 return false;
-	
-	}else{
-		if(fn.DS.value == ""){					
-			$.ajax({//토큰생성								
-				type:'POST',
-				cache : false, 
-				async : false,
-				url: './get_token.php',         
-				dataType:'json',
-				success: function(r){
-					fn.token.value = r.token;
-				},
-				error : function(xhr, status, error) {
-					console.log("토큰 에러발생");
-					console.log("code:"+xhr.status+"\n"+"message:"+xhr.responseText+"\n"+"error:"+error);
-				}
-			});
-			fn.DS.value = 'Bett_prematch';
-			fn.action = '../db_save.php';
+	fn.DS.value = 'Bett_minigame';
+			fn.action = '/call_bet.php';
 			fn.submit();
-			document.getElementById("betbtn").style.display='none';				
-			
-		}		
-	};
+			document.getElementById("betbtn").style.display='none';		
 }
 	
 //차트

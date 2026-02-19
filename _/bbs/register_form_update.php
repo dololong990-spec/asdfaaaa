@@ -198,6 +198,8 @@ if ($config['cf_cert_use'] && $cert_type && $md5_cert_no) {
 }
 //===============================================================
 if ($w == '') {
+    //mb_intercept_date = '{$nowday}',
+    $nowday = date("Ymd");
     $sql = " insert into {$g5['member_table']}
                 set mb_id = '{$mb_id}',
                      mb_password = '".get_encrypt_string($mb_password)."',
@@ -220,6 +222,7 @@ if ($w == '') {
                      mb_ip = '{$_SERVER['REMOTE_ADDR']}',
                      mb_level = '{$config['cf_register_level']}',
                      mb_recommend = '{$mb_recommend}',
+                     mb_intercept_date = '{$nowday}',
                      mb_login_ip = '{$_SERVER['REMOTE_ADDR']}',
                      mb_mailling = '{$mb_mailling}',
                      mb_sms = '{$mb_sms}',
@@ -242,6 +245,33 @@ if ($w == '') {
         $sql .= " , mb_email_certify = '".G5_TIME_YMDHIS."' ";
     sql_query($sql);
 
+    $me_recv_mb_id = $mb_id;
+    $me_send_mb_id = "admin";
+    $me_send_datetime = date("Y-m-d H:i:s");
+    $me_read_datetime = "0000-00-00 00:00:00";
+    $me_memo        = "저희 베어에 가입해주셔서 진심으로 감사드립니다<Br>
+    규정 및 이벤트는 \"필히\" 확인 후 이용 부탁드립니다<br>    
+    저희 베어는 게임의 재미를 한층 더 높이기 위해 항상 노력하며, 최고 자본력을 자랑합니다<Br>    
+    스포츠 및 미니게임은 높은 배당률로 업데이트 되며, 고액배팅의 최적한 환경을 제공합니다<br>   
+    언제나 회원님의 건승을 기원합니다.";
+    $me_type        = 'send';
+    $me_send_ip     = "127.0.0.1";
+    
+    
+    $sql = "
+    INSERT INTO g5_memo SET
+    me_recv_mb_id = '$me_recv_mb_id',
+    me_send_mb_id = '$me_send_mb_id',
+    me_send_datetime = '$me_send_datetime',
+    me_read_datetime = '{$me_read_datetime}',
+    me_subject = '저희 BEARS 가족이 되신걸 환영합니다.',
+    me_memo          = '{$me_memo}',
+    me_type          = '{$me_type}',
+    me_send_ip      = '{$me_send_ip}'
+    ";
+    
+    sql_query($sql);
+    sql_query("UPDATE live_message_alarm SET new_member_alarm = new_member_alarm + 1");
     // 회원가입 포인트 부여
     insert_point($mb_id, $config['cf_register_point'], '회원가입 축하', '@member', $mb_id, '회원가입');
 

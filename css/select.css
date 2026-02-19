@@ -28,13 +28,13 @@
     text-align: right;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 10px;a
     align-items: center;
     padding-top: 10px
 }
 
 .slot-select-container .selected-box .selected-item {
-    background: linear-gradient(#670000, #000001);
+    background: linear-gradient(#028f8a, #028f8a);
     width: 100px;
     height: 100px;
     border-radius: 20px;
@@ -55,7 +55,7 @@
 
 .slot-select-container .selected-box .title {
     text-align: center;
-    color: #fff;
+    color: #000;
 }
 
 .slot-select-container .select-container {
@@ -89,7 +89,7 @@
 }
 
 .slot-select-container .select-container .select-box .select-item.active,.slot-select-container .select-container .select-box .select-item:hover {
-    background: linear-gradient(#670000, #000001);
+    background: linear-gradient(#028f8a, #028f8a);
 }
 
 .slot-select-container .select-container .select-box .select-item img {

@@ -7,23 +7,20 @@ $w == r : 추가질문
 $w == u : 수정
 ==========================*/
 
+if(sql_fetch("SELECT * FROM g5_qa_content WHERE mb_id = '{$member['mb_id']}' AND qa_status = 0") && $member['mb_level'] != 10) {
+    alert("대기중인 문의가 있습니다.");
+    die();
+}
 if($is_guest)
     alert('회원이시라면 로그인 후 이용해 보십시오.', './login.php?url='.urlencode(G5_BBS_URL.'/qalist.php'));
 
 $msg = array();
 
-$write_token = get_session('ss_qa_write_token');
-set_session('ss_qa_write_token', '');
 
-$token = isset($_POST['token']) ? clean_xss_tags($_POST['token'], 1, 1) : '';
-
-//모든 회원의 토큰을 검사합니다.
-if (!($token && $write_token === $token))
-    alert('올바른 방법으로 이용해 주십시오.');
 
 // 1:1문의 설정값
 $qaconfig = get_qa_config();
-$qa_id = isset($_POST['qa_id']) ? (int) $_POST['qa_id'] : 0;
+$qa_id = isset($_REQUEST['qa_id']) ? (int) $_REQUEST['qa_id'] : 0;
 
 if(trim($qaconfig['qa_category'])) {
     if($w != 'a') {
@@ -37,15 +34,15 @@ if(trim($qaconfig['qa_category'])) {
 
 // e-mail 체크
 $qa_email = '';
-if(isset($_POST['qa_email']) && $_POST['qa_email'])
-    $qa_email = get_email_address(trim($_POST['qa_email']));
+if(isset($_REQUEST['qa_email']) && $_REQUEST['qa_email'])
+    $qa_email = get_email_address(trim($_REQUEST['qa_email']));
 
 if($w != 'a' && $qaconfig['qa_req_email'] && !$qa_email)
     $msg[] = '이메일을 입력하세요.';
 
 $qa_subject = '';
-if (isset($_POST['qa_subject'])) {
-    $qa_subject = substr(trim($_POST['qa_subject']),0,255);
+if (isset($_REQUEST['qa_subject'])) {
+    $qa_subject = substr(trim($_REQUEST['qa_subject']),0,255);
     $qa_subject = preg_replace("#[\\\]+$#", "", $qa_subject);
 }
 if ($qa_subject == '') {
@@ -53,20 +50,19 @@ if ($qa_subject == '') {
 }
 
 $qa_content = '';
-if (isset($_POST['qa_content'])) {
-    $qa_content = substr(trim($_POST['qa_content']),0,65536);
+if (isset($_REQUEST['qa_content'])) {
+    $qa_content = substr(trim($_REQUEST['qa_content']),0,65536);
     $qa_content = preg_replace("#[\\\]+$#", "", $qa_content);
 }
 if ($qa_content == '') {
     $msg[] = '<strong>내용</strong>을 입력하세요.';
 }
-
 if (!empty($msg)) {
     $msg = implode('<br>', $msg);
     alert($msg);
 }
 
-$qa_hp = isset($_POST['qa_hp']) ? preg_replace('/[^0-9\-]/', '', $_POST['qa_hp']) : '';
+$qa_hp = isset($_REQUEST['qa_hp']) ? preg_replace('/[^0-9\-]/', '', $_REQUEST['qa_hp']) : '';
 
 // 090710
 if (substr_count($qa_content, '&#') > 50) {
@@ -76,23 +72,23 @@ if (substr_count($qa_content, '&#') > 50) {
 
 $upload_max_filesize = ini_get('upload_max_filesize');
 
-if (empty($_POST)) {
+if (empty($_REQUEST)) {
     alert("파일 또는 글내용의 크기가 서버에서 설정한 값을 넘어 오류가 발생하였습니다.\\npost_max_size=".ini_get('post_max_size')." , upload_max_filesize=".$upload_max_filesize."\\n게시판관리자 또는 서버관리자에게 문의 바랍니다.");
 }
 
 $qa_type = 0;
 $qa_parent = 0;
 $qa_related = 0;
-$qa_email_recv = (isset($_POST['qa_email_recv']) && $_POST['qa_email_recv']) ? 1 : 0;
-$qa_sms_recv = (isset($_POST['qa_sms_recv']) && $_POST['qa_sms_recv']) ? 1 : 0;
+$qa_email_recv = (isset($_REQUEST['qa_email_recv']) && $_REQUEST['qa_email_recv']) ? 1 : 0;
+$qa_sms_recv = (isset($_REQUEST['qa_sms_recv']) && $_REQUEST['qa_sms_recv']) ? 1 : 0;
 $qa_status = 0;
 $answer_id = null;
 
 for ($i=1; $i<=5; $i++) {
     $var = "qa_$i";
     $$var = "";
-    if (isset($_POST['qa_'.$i]) && $_POST['qa_'.$i]) {
-        $$var = trim($_POST['qa_'.$i]);
+    if (isset($_REQUEST['qa_'.$i]) && $_REQUEST['qa_'.$i]) {
+        $$var = trim($_REQUEST['qa_'.$i]);
     }
 }
 
@@ -104,7 +100,6 @@ if($w == 'u' || $w == 'a' || $w == 'r') {
     if(!$is_admin) {
         $sql .= " and mb_id = '{$member['mb_id']}' ";
     }
-
     $write = sql_fetch($sql);
 
     if($w == 'u') {
@@ -156,7 +151,7 @@ for ($i=1; $i<=$upload_count; $i++) {
     $upload[$i]['del_check'] = false;
 
     // 삭제에 체크가 되어있다면 파일을 삭제합니다.
-    if (isset($_POST['bf_file_del'][$i]) && $_POST['bf_file_del'][$i]) {
+    if (isset($_REQUEST['bf_file_del'][$i]) && $_REQUEST['bf_file_del'][$i]) {
         $upload[$i]['del_check'] = true;
         @unlink(G5_DATA_PATH.'/qa/'.clean_relative_paths($write['qa_file'.$i]));
         // 썸네일삭제
@@ -285,6 +280,7 @@ if($w == '' || $w == 'a' || $w == 'r') {
                     qa_5            = '$qa_5' ";
     sql_query($sql);
 
+
     if($w == '' || $w == 'r') {
         $qa_id = sql_insert_id();
 
@@ -299,14 +295,19 @@ if($w == '' || $w == 'a' || $w == 'r') {
                         qa_related  = '$qa_related'
                     where qa_id = '$qa_id' ";
         sql_query($sql);
+        sql_query("UPDATE live_message_alarm SET customer_alarm = customer_alarm + 1");
     }
 
     if($w == 'a') {
         $answer_id = (int) sql_insert_id();
         $sql = " update {$g5['qa_content_table']}
                     set qa_status = '1'
-                    where qa_id = '{$write['qa_parent']}' ";
+                    where qa_id = '{$qa_parent}' ";
         sql_query($sql);
+                
+        if($member['mb_level'] == 10){
+            sql_query("UPDATE live_message_alarm SET customer_alarm = 0");
+        }
     }
 } else if($w == 'u') {
     if(!$upload[1]['file'] && !$upload[1]['del_check']) {
@@ -470,13 +471,15 @@ if(($w == '' || $w == 'r') && trim($qaconfig['qa_admin_email'])) {
 
     mailer($config['cf_admin_email_name'], $qa_email, $qaconfig['qa_admin_email'], $subject, $content, 1);
 }
-
+if($adminshow){
+    $adminshow = "&adminshow=Y";
+}
 if($w == 'a')
-    $result_url = G5_BBS_URL.'/qaview.php?qa_id='.$qa_id.$qstr;
+    $result_url = G5_BBS_URL.'/qaview.php?qa_id='.$qa_id.$qstr.$adminshow;
 else if($w == 'u' && $write['qa_type'])
-    $result_url = G5_BBS_URL.'/qaview.php?qa_id='.$write['qa_parent'].$qstr;
+    $result_url = G5_BBS_URL.'/qalist.php'.preg_replace('/^&amp;/', '?', $qstr)."?".$adminshow;
 else
-    $result_url = G5_BBS_URL.'/qalist.php'.preg_replace('/^&amp;/', '?', $qstr);
+    $result_url = G5_BBS_URL.'/qalist.php'.preg_replace('/^&amp;/', '?', $qstr)."?".$adminshow;
 
 if ($file_upload_msg)
     alert($file_upload_msg, $result_url);

@@ -1,6 +1,10 @@
 <?php
 include_once("/var/www/toto/_/common.php");
 include_once("./common.php");
+if(!$member['mb_id']){
+    alert("로그인 후 이용 가능합니다.","/");
+    die();
+}
 ?>
 								<?php 
 								$data = post_acc("http://api.vendor-khan.com/Games","thirdparty={$id}");

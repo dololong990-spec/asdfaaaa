@@ -88,7 +88,7 @@
 		<img src="/img/foot/gray_logo.png">
 	<div>
 		<p>Gaming License Provided under the law of media - MGA/B2C/S43/2019 issued on the 7/01/2019</p>
-		<p>COPYLIGHT @ BELLYGOM ALL RIGHTS RESERVED</p>
+		<p>COPYLIGHT @ BEARS ALL RIGHTS RESERVED</p>
 	</div>
 </div>
 </footer>  
@@ -141,7 +141,7 @@
 				</script>
                <div class="auth-bottom-text-box">
                   <div>회원이 되고 놀라운 혜택을 경험하세요!</div>
-                  <div class="link-text">회원가입</div>
+                  <div class="link-text" onclick="$('.regcode').show();$('.loginbox').hide();">회원가입</div>
                </div>
             </div>
          </div>
@@ -171,13 +171,13 @@
                   </div>
                </div>
                <div>
-                  <div class="auth-input-box"><input class="auth-input" name="signupCode" placeholder="가입코드 입력"></div>
+                  <div class="auth-input-box"><input class="auth-input" name="signupCode" id="signupCode" value="<?=$key?>" placeholder="가입코드 입력"></div>
                   <div class="auth-btn-box"><button onclick="regcodecheck()">다음</button></div>
                </div>
                <!----><!---->
                <div class="auth-bottom-text-box">
                   <div>이미 계정이 있으신가요?</div>
-                  <div class="link-text">로그인</div>
+                  <div class="link-text" onclick="$('.regcode').hide();$('.loginbox').show();">로그인</div>
                </div>
             </div>
          </div>
@@ -215,8 +215,9 @@
 					<input type="hidden" name="cert_type" value="">
 					<input type="hidden" name="cert_no" value="">
 					<input type="hidden" name="mb_email" id="reg_mb_email"  value="tmp<?=time()?><?=mt_rand(0,100)?>@tempmail.com">
-				
-                  <div class="auth-input-box"><input class="auth-input" required name="mb_id" id="reg_mb_id" placeholder="아이디를 입력해주세요"></div>
+                    
+					<input type="hidden" name="mb_recommend" id="reg_mb_recommend" value="">
+                  <div class="auth-input-box"><input class="auth-input" required name="mb_id" id="reg_mb_id" minlength="4" placeholder="아이디를 입력해주세요"></div>
                   <div class="auth-input-box"><input class="auth-input" required name="mb_password" id="reg_mb_password" type="password" placeholder="비밀번호를 입력해주세요"></div>
                   <div class="auth-input-box"><input class="auth-input" required name="mb_password_re" type="password" placeholder="비밀번호 확인"></div>
                   <div class="auth-input-box"><input class="auth-input" required name="mb_name" id="reg_mb_password_re" placeholder="이름을 입력해주세요"></div>
@@ -250,8 +251,8 @@
                         <option value="케이뱅크">케이뱅크</option>
                      </select>
                   </div>
-                  <div class="auth-input-box"><input class="auth-input" name="mb_2" placeholder="계좌번호를 입력해주세요 ('-' 하이픈 제외)"></div>
-                  <div class="auth-input-box"><input class="auth-input" name="mb_3" placeholder="예금주를 입력해주세요"></div>
+                  <div class="auth-input-box"><input class="auth-input" required name="mb_2" placeholder="계좌번호를 입력해주세요 ('-' 하이픈 제외)"></div>
+                  <div class="auth-input-box"><input class="auth-input" required name="mb_3" placeholder="예금주를 입력해주세요"></div>
                   <div class="auth-btn-box"><button type="submit">회원가입</button></div>
 				</form>
                </div>
@@ -267,8 +268,20 @@
 </div>
 <script>
 	function regcodecheck(){
-		$(".regcode").hide();
-		$(".register").show();
+        $.ajax({
+            type: "post",
+            url: "/api/resellcheck.php",
+            data: {"recom":$("#signupCode").val()},
+            success: function (response) {
+                if(response == 'success'){
+                    $(".regcode").hide();
+                    $("#reg_mb_recommend").val($("#signupCode").val());
+		            $(".register").show();
+                } else {
+                    alert(response);
+                }
+            }
+        });
 	}
 
 	var reg_mb_id_check = function() {

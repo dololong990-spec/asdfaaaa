@@ -5,28 +5,37 @@ include_once(G5_LIB_PATH.'/thumbnail.lib.php');
 // add_stylesheet('css 구문', 출력순서); 숫자가 작을 수록 먼저 출력됨
 add_stylesheet('<link rel="stylesheet" href="'.$qa_skin_url.'/style.css">', 0);
 ?>
+<style>
+    article#bo_v header {
+    background: none;
+    color: #000;
+}
 
+div#bo_v_con * {
+    color: #000;
+}
+
+span.tit_cnt {
+    color: #000;
+}
+
+div#ans_con * {
+    color: #000;
+}
+
+span.bo_v_cate {
+    display: none;
+}
+
+article#bo_v {
+    margin-top: 82px;
+}
+</style>
+<link rel="stylesheet" href="<?=$qa_skin_url?>/style.css">
+<link rel="stylesheet" href="/_/theme/basic/css/mobile.css?ver=<?=time()?>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <script src="<?php echo G5_JS_URL; ?>/viewimageresize.js"></script>
 
-<ul class="btn_top top btn_bo_user"> 
-	<li><a href="<?php echo $list_href ?>" class="btn_b03 btn"><i class="fa fa-list" aria-hidden="true"></i><span class="sound_only">목록</span></a></li>
-    <?php if ($write_href) { ?>
-    <li><a href="<?php echo $write_href ?>" class="btn_b03 btn"><i class="fa fa-pencil" aria-hidden="true"></i><span class="sound_only">글쓰기</a></li>
-    <?php } ?>
-	<li>
-		<button type="button" class="btn_more_opt btn_b03 btn"><i class="fa fa-ellipsis-v" aria-hidden="true"></i><span class="sound_only">게시판 리스트 옵션</span></button>
-        <ul class="more_opt">
-            <?php if ($update_href) { ?><li><a href="<?php echo $update_href ?>"><i class="fa fa-pencil-square-o" aria-hidden="true"></i> 수정</a></li><?php } ?>
-        	<?php if ($delete_href) { ?><li><a href="<?php echo $delete_href ?>" onclick="del(this.href); return false;"><i class="fa fa-trash-o" aria-hidden="true"></i> 삭제</a></li><?php } ?>
-		</ul>
-	</li>
-</ul>
-<script>
-// 글쓰기 관리자 옵션
-$(".btn_more_opt").on("click", function() {
-    $(".more_opt").toggle();
-})
-</script>
     
 <!-- 게시물 읽기 시작 { -->
 <article id="bo_v">
@@ -105,13 +114,6 @@ $(".btn_more_opt").on("click", function() {
         <!-- } 첨부파일 끝 -->
         <?php } ?>
     </section>
-    
-    <?php if ($prev_href || $next_href) { ?>
-    <ul class="bo_v_nb">
-        <?php if ($prev_href) { ?><li class="bo_v_prev"><a href="<?php echo $prev_href ?>"><i class="fa fa-chevron-up" aria-hidden="true"></i><span class="sound_only">이전글</span> <?php echo $prev_qa_subject;?></a></li><?php } ?>
-        <?php if ($next_href) { ?><li class="bo_v_next"><a href="<?php echo $next_href ?>"><i class="fa fa-chevron-down" aria-hidden="true"></i><span class="sound_only">다음글</span> <?php echo $next_qa_subject;?></a></li><?php } ?>
-    </ul>
-    <?php } ?>
 </article>
 <!-- } 게시판 읽기 끝 -->
 

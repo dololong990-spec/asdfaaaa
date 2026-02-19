@@ -60,57 +60,46 @@ sql_query("INSERT INTO minigame_odds SET
 sql_query("INSERT INTO minigame_odds SET
                           match_id = '{$match_id}',
                           league_name = '{$league_name}',
-                          market_name = '파워볼홀언더',
-                          home = '4.12',
-                          home_name = '홀 언더',
-                          draw = '',
-                          draw_name = '',
-                          away = '1.95',
-                          away_name = '홀 오버'
-                          ");
-sql_query("INSERT INTO minigame_odds SET
-                          match_id = '{$match_id}',
-                          league_name = '{$league_name}',
                           market_name = '파워볼홀언더오버',
                           home = '4.12',
-                          home_name = '홀 언더',
+                          home_name = '파워볼 홀 언더',
                           draw = '',
                           draw_name = '',
                           away = '3.02',
-                          away_name = '홀 오버'
+                          away_name = '파워볼 홀 오버'
                           ");
 sql_query("INSERT INTO minigame_odds SET
                           match_id = '{$match_id}',
                           league_name = '{$league_name}',
                           market_name = '파워볼짝언더오버',
                           home = '3.02',
-                          home_name = '짝 언더',
+                          home_name = '파워볼 짝 언더',
                           draw = '',
                           draw_name = '',
                           away = '4.12',
-                          away_name = '짝 오버'
+                          away_name = '파워볼 짝 오버'
                           ");
 sql_query("INSERT INTO minigame_odds SET
                           match_id = '{$match_id}',
                           league_name = '{$league_name}',
                           market_name = '일반볼짝언더오버',
                           home = '3.70',
-                          home_name = '짝 언더',
+                          home_name = '일반볼 짝 언더',
                           draw = '',
                           draw_name = '',
                           away = '3.70',
-                          away_name = '짝 오버'
+                          away_name = '일반볼 짝 오버'
                           ");
 sql_query("INSERT INTO minigame_odds SET
                           match_id = '{$match_id}',
                           league_name = '{$league_name}',
                           market_name = '일반볼홀언더오버',
                           home = '3.70',
-                          home_name = '홀 언더',
+                          home_name = '일반볼 홀 언더',
                           draw = '',
                           draw_name = '',
                           away = '3.70',
-                          away_name = '홀 오버'
+                          away_name = '일반볼 홀 오버'
                           ");
 
 sql_query("INSERT INTO minigame_odds SET
@@ -123,6 +112,18 @@ sql_query("INSERT INTO minigame_odds SET
                           draw_name = '',
                           away = '3.20',
                           away_name = '파홀일짝'
+                          ");
+
+sql_query("INSERT INTO minigame_odds SET
+                          match_id = '{$match_id}',
+                          league_name = '{$league_name}',
+                          market_name = '파워볼짝일반홀짝',
+                          home = '3.20',
+                          home_name = '파짝일홀',
+                          draw = '',
+                          draw_name = '',
+                          away = '3.20',
+                          away_name = '파짝일짝'
                           ");
 
 sql_query("INSERT INTO minigame_odds SET

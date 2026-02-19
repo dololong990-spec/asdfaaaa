@@ -103,9 +103,9 @@
     height: 45px;
     padding: 0 0 0 22px;
     font-size: 24px;
-    color: #fff;
+    color: #028f8a;
     line-height: 41px;
-    border-left: 8px solid #fff;
+    border-left: 8px solid #028f8a;
     font-weight: 700
 }
 
@@ -855,7 +855,7 @@
 .game_list_wrap .gameInfo {
     position: relative;
     height: 32px;
-    background: #222
+    background: #9d9d9d;
 }
 
 .game_list_wrap .gameInfo p {
@@ -867,7 +867,7 @@
 
 .game_list_wrap .gameInfo p.gameTitle {
     font-size: 14px;
-    color: #fff;
+    color: #ffffff;
     font-weight: 700;
     padding: 6px 16px
 }
@@ -920,7 +920,7 @@
 .game_list_wrap .big_banner .gameInfo {
     position: relative;
     height: 58px;
-    background: #222
+    background: #9d9d9d;
 }
 
 .game_list_wrap .big_banner .gameInfo p.gameTitle {
@@ -2378,6 +2378,6 @@
 	z-index:1;
 }
 
-.swiper-slide.swiper-slide-prev img,.swiper-slide.swiper-slide-next img {
+.caSwiper .swiper-slide.swiper-slide-prev img,.caSwiper .swiper-slide.swiper-slide-next img {
     display: none;
 }

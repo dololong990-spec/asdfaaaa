@@ -124,7 +124,7 @@ if(is_file($skin_file)) {
     $answer = array();
     $answer_update_href = '';
     $answer_delete_href = '';
-    if(!$view['qa_type'] && $view['qa_status']) {
+    if($view['qa_status']) {
         $sql = " select *
                     from {$g5['qa_content_table']}
                     where qa_type = '1'

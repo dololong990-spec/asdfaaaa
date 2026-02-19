@@ -1,5 +1,7 @@
 <?php
 if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
+
+$macro = sql_fetch("SELECT * FROM macro LIMIT 0,1");
 ?>
 
 <section id="bo_v_ans_form">
@@ -9,6 +11,40 @@ if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
     ?>
     <h2>답변등록</h2>
 
+    <div style="display:flex">
+    <form action="/api/macro.php" style="width:25%" id="one" method="post">
+        <input type="hidden" name="num" value="one">
+        <textarea name="content"  onchange="form1update()"  style="width:100%;height:200px;" ><?=$macro['one']?></textarea>
+    </form>
+    <form action="/api/macro.php" style="width:25%" id="two" method="post">
+        <input type="hidden" name="num" value="two">
+        <textarea name="content"  onchange="form2update()"  style="width:100%;height:200px;" ><?=$macro['two']?></textarea>
+    </form> 
+    
+    <form action="/api/macro.php" style="width:25%" id="three" method="post">
+        <input type="hidden" name="num" value="three">
+        <textarea name="content"  onchange="form3update()"  style="width:100%;height:200px;" ><?=$macro['three']?></textarea>
+    </form>
+    
+    <form action="/api/macro.php" style="width:25%" id="four" method="post">
+        <input type="hidden" name="num" value="four">
+        <textarea name="content"  onchange="form4update()"  style="width:100%;height:200px;" ><?=$macro['four']?></textarea>
+    </form>
+    
+    <form action="/api/macro.php" style="width:25%" id="five" method="post">
+        <input type="hidden" name="num" value="five">
+        <textarea name="content"  onchange="form1update()"  style="width:100%;height:200px;" ><?=$macro['five']?></textarea>
+    </form>
+    
+    </div>
+    
+    <div style="display:flex">
+    <button type="button" style="width:20%;height:50px;" onclick="useForm1()">1번 매크로 사용</button>
+    <button type="button" style="width:20%;height:50px;" onclick="useForm2()">2번 매크로 사용</button>
+    <button type="button" style="width:20%;height:50px;" onclick="useForm3()">3번 매크로 사용</button>
+    <button type="button" style="width:20%;height:50px;" onclick="useForm4()">4번 매크로 사용</button>
+    <button type="button" style="width:20%;height:50px;" onclick="useForm5()">5번 매크로 사용</button>
+    </div>
     <form name="fanswer" method="post" action="./qawrite_update.php" onsubmit="return fwrite_submit(this);" enctype="multipart/form-data" autocomplete="off">
     <input type="hidden" name="qa_id" value="<?php echo $view['qa_id']; ?>">
     <input type="hidden" name="w" value="a">
@@ -16,6 +52,7 @@ if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
     <input type="hidden" name="stx" value="<?php echo $stx; ?>">
     <input type="hidden" name="page" value="<?php echo $page; ?>">
     <input type="hidden" name="token" value="<?php echo $token ?>">
+    <input type="hidden" name="adminshow" value="Y">
     <?php
     $option = '';
     $option_hidden = '';
@@ -29,7 +66,63 @@ if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
 
     echo $option_hidden;
     ?>
-
+    <script>
+        function form1update(){
+            $.ajax({
+                type: "post",
+                url: "/api/macro.php",
+                data: {num:$("#one input[name='num']").val(), content:$("#one textarea[name='content']").val()}
+            });
+        }
+        function form2update(){
+            $.ajax({
+                type: "post",
+                url: "/api/macro.php",
+                data: {num:$("#two input[name='num']").val(), content:$("#two textarea[name='content']").val()}
+            });
+        }
+        function form3update(){
+            $.ajax({
+                type: "post",
+                url: "/api/macro.php",
+                data: {num:$("#three input[name='num']").val(), content:$("#three textarea[name='content']").val()}
+            });
+        }
+        function form4update(){
+            $.ajax({
+                type: "post",
+                url: "/api/macro.php",
+                data: {num:$("#four input[name='num']").val(), content:$("#four textarea[name='content']").val()}
+            });
+        }
+        function form5update(){
+            $.ajax({
+                type: "post",
+                url: "/api/macro.php",
+                data: {num:$("#five input[name='num']").val(), content:$("#five textarea[name='content']").val()}
+            });
+        }
+        function useForm1(){
+            $("#qa_subject").val("관리자 답변입니다.");
+            oEditors.getById["qa_content"].exec("PASTE_HTML", [$("#one textarea").val().replace(/(\n|\r\n)/g, '<br>')]);
+        }
+        function useForm2(){
+            $("#qa_subject").val("관리자 답변입니다.");
+            oEditors.getById["qa_content"].exec("PASTE_HTML", [$("#two textarea").val().replace(/(\n|\r\n)/g, '<br>')]);
+        }
+        function useForm3(){
+            $("#qa_subject").val("관리자 답변입니다.");
+            oEditors.getById["qa_content"].exec("PASTE_HTML", [$("#three textarea").val().replace(/(\n|\r\n)/g, '<br>')]);
+        }
+        function useForm4(){
+            $("#qa_subject").val("관리자 답변입니다.");
+            oEditors.getById["qa_content"].exec("PASTE_HTML", [$("#four textarea").val().replace(/(\n|\r\n)/g, '<br>')]);
+        }
+        function useForm5(){
+            $("#qa_subject").val("관리자 답변입니다.");
+            oEditors.getById["qa_content"].exec("PASTE_HTML", [$("#five textarea").val().replace(/(\n|\r\n)/g, '<br>')]);
+        }
+    </script>
     <div class="form_01">
         <ul>
             <?php if ($option) { ?>

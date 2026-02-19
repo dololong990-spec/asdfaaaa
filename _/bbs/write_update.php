@@ -3,9 +3,6 @@ include_once('./_common.php');
 include_once(G5_LIB_PATH.'/naver_syndi.lib.php');
 include_once(G5_CAPTCHA_PATH.'/captcha.lib.php');
 
-// 토큰체크
-check_write_token($bo_table);
-
 $g5['title'] = '게시글 저장';
 
 $msg = array();
@@ -319,9 +316,6 @@ if ($w == '' || $w == 'r') {
         insert_point($member['mb_id'], $board['bo_comment_point'], "{$board['bo_subject']} {$wr_id} 글답변", $bo_table, $wr_id, '쓰기');
     }
 }  else if ($w == 'u') {
-    if (get_session('ss_bo_table') != $_POST['bo_table'] || get_session('ss_wr_id') != $_POST['wr_id']) {
-        alert('올바른 방법으로 수정하여 주십시오.', get_pretty_url($bo_table));
-    }
 
     $return_url = get_pretty_url($bo_table, $wr_id);
 
@@ -760,7 +754,10 @@ $redirect_url = run_replace('write_update_move_url', short_url_clean(G5_HTTP_BBS
 
 run_event('write_update_after', $board, $wr_id, $w, $qstr, $redirect_url);
 
+if($adminshow){
+    $adminshow = "&adminshow=Y";
+}
 if ($file_upload_msg)
-    alert($file_upload_msg, $redirect_url);
+    alert($file_upload_msg, $redirect_url.$adminshow);
 else
-    goto_url($redirect_url);
+    goto_url($redirect_url.$adminshow);

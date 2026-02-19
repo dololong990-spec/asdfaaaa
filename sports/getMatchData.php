@@ -4,6 +4,14 @@ $db_name = "bellygom";
 
 $db_id = 'root';
 $db_pw = '1Q2w3e4r!';
+
+
+$db_host2 = "localhost";
+$db_name2 = "bellygon_dev";
+
+$db_id2 = 'root';
+$db_pw2 = '1Q2w3e4r!';
+
 while(true){
 $dbconn = mysqli_connect("$db_host", "$db_id", "$db_pw", "$db_name");
 $data = file_get_contents("https://odds.api-77.com/{$argv[1]}/list?token=Vp6UBgOMOHELI4iDk9eMolygzvuf8qkI");

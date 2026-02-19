@@ -1,6 +1,6 @@
 <script src="/js/sweetalert.min.js"></script>
 <script src="/js/kan.js"></script>
-<script src="/js/bett_prematch.js" defer></script>
+<script src="/js/bett_prematch.js?<?=time()?>" defer></script>
 <link href="/m/css/toto.css" rel="stylesheet">
 
 <form name="frm" method="post" onsubmit="return false;">	
@@ -15,10 +15,14 @@
 <div class="loader" style="margin-top: 250px; position: absolute; z-index: 100; width: 100%; display: none;">
 	<img src="/m/img/game/toto/loader.gif">
 </div>
-
+<style>
+	p.sports-name {
+    color: #000;
+}
+</style>
 <div class="ContentLeft mob-sports-container">		
 	<div class="game-type-container">
-		<div class="game-type-box active">
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php'">
 			<div class="img-box">
 				<img src="/m/img/game/toto/all.png">
 			</div>
@@ -26,7 +30,7 @@
 				전체
 			</p>
 		</div>
-		<div class="game-type-box">
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=soccer'">
 			<div class="img-box">
 				<img src="/m/img/game/toto/soccer.png">
 			</div>
@@ -34,26 +38,94 @@
 				축구
 			</p>
 		</div>
-		<div class="game-type-box">
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=baseball'">
 			<div class="img-box">
-				<img src="/m/img/game/toto/basketball.png">
+				<img src="/img/game/toto/baseball.png">
+			</div>
+			<p class="sports-name">
+				야구
+			</p>
+		</div>	
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=basketball'">
+			<div class="img-box">
+				<img src="/img/game/toto/basketball.png">
 			</div>
 			<p class="sports-name">
 				농구
 			</p>
-		</div>
-		<div class="game-type-box">
+		</div>	
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=volleyball'">
 			<div class="img-box">
-				<img src="/m/img/game/toto/icehockey.png">
+				<img src="/img/game/toto/volleyball.png">
+			</div>
+			<p class="sports-name">
+				배구
+			</p>
+		</div>	
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=icehockey'">
+			<div class="img-box">
+				<img src="/img/game/toto/icehockey.png">
 			</div>
 			<p class="sports-name">
 				아이스하키
 			</p>
-		</div>		
-	</div>
+		</div>	
+		<div class="game-type-box" onclick="location.href='/m/game_toto.php?sport=esports'">
+			<div class="img-box">
+				<img src="/img/game/toto/lol.png">
+			</div>
+			<p class="sports-name">
+				이스포츠
+			</p>
+		</div>	
+	</div> 
 										 
 					<div class="BoxA">
+					<div class="prematch_div">
+							
+							<div class="league_div">
+								<img class="league_img" src="/m/img/game/toto/22792.gif">
+								<span class="league_name">★보너스배당★ 1.30 이하 배당 제외</span>
+							</div>
+							
+							<div class="game_div g_item" id="tr_777" data-item="777" data-fi="777" data-major="" data-marketid="" data-sport="" data-kind="" data-sort="">
+																			
+								<!-- 분류 -->
 
+								<div class="game_tit"><span class="black">보너스</span></div>
+								<div class="game_name">
+									<input type="hidden" id="timechk_777" value="9999999999">								
+								</div>	
+
+								
+																	
+								<div id="tw_777" class="bonus_div" onclick="Bett('w', 777)">
+									
+									<span id="777_w">♣ 4폴더 이상 조합 ♣</span>
+									<span class="odds">1.03</span>
+									<input type="checkbox" name="bett[w_777]" id="w_777" class="bet_chk" value="1.03">
+									<input type="checkbox" name="c_divd[777]" id="cc_777" value="1.03|1.05|1.07" style="display:none;">
+									
+								</div>
+																		
+								<div id="tt_777" class="bonus_div " onclick="Bett('t', 777);" style="margin-top: 5px;margin-left: 2px;">
+								
+									<span id="777_t">♣ 5폴더 이상 조합 ♣</span>
+									<span class="odds">1.05</span>
+									<input type="checkbox" name="bett[t_777]" id="t_777" class="bet_chk" value="1.05">
+																				
+								</div>									
+										
+								<div id="tl_777" class="bonus_div" onclick="Bett('l', 777);" style="margin-top: 5px;margin-left: 2px;">
+									
+									<span id="777_l">♣ 6폴더 이상 조합 ♣</span>
+									<span class="odds">1.07</span>
+									<input type="checkbox" name="bett[l_777]" id="l_777" class="bet_chk" value="1.07">
+									
+								</div>
+							</div>								
+							
+						</div>
                         <div id="prematch">
 
                             <?php
@@ -66,14 +138,17 @@
                             $dbconn = mysqli_connect("$db_host", "$db_id", "$db_pw", "$db_name");
                             if($_GET['sport']) $where = ' AND sport = "'.$_GET['sport'].'"';
                             $now = date("Y-m-d H:i:s");
-                            $sql = mysqli_query($dbconn,"SELECT * FROM sports_data WHERE status_id = 0 {$where} AND `time` > '{$now}' AND sport != 'tabletennis' ORDER BY `time` ASC LIMIT 0,300");
+							if($_GET['sport']){
+								$typeck = " AND sport = '{$_GET['sport']}'";
+							}
+                            $sql = mysqli_query($dbconn,"SELECT * FROM sports_data WHERE status_id = 0 {$where} AND `time` > '{$now}' AND sport != 'tabletennis' $typeck ORDER BY `time` ASC LIMIT 0,600");
                             while($row = mysqli_fetch_array($sql)){
                                 $date = strtotime($row['time']);
                                 $date = date("m-d H:i",$date);
 
 
                                 $tmprow[$row['time'].$row['league_id']][$row['match_id']] = $row;
-                                $tmprow[$row['time'].$row['league_id']]['리그정보'] = $row['league_name'];
+                                $tmprow[$row['time'].$row['league_id']]['리그정보'] = cut_str($row['league_name'],13,"...");
                                 $tmprow[$row['time'].$row['league_id']]['국가이미지'] = $row['cc_image'];
                                 $tmprow[$row['time'].$row['league_id']]['국가정보'] = $row['cc_kr'];
                                 $tmprow[$row['time'].$row['league_id']]['시간'] = $row['time'];
@@ -97,7 +172,7 @@
                                 foreach($league as $key => $matchdata){
                                     if(in_array($key,["리그정보","국가이미지","국가정보","시간","스포츠"])) continue;
 
-                                    $sql = "SELECT * FROM sport_odds WHERE match_id = {$matchdata['match_id']} AND display = 1 AND market_id IN (11001,12001,13001,14001,15001,16001,18001,20001)";
+                                    $sql = "SELECT * FROM sport_odds WHERE match_id = {$matchdata['match_id']} AND display = 1 AND market_id IN (11001,12001,13001,14001,15004,16001,18001,20001)";
                                     $data = mysqli_fetch_array(mysqli_query($dbconn,$sql));
                                     if(!$data) {
                                         $sql = "SELECT * FROM sport_odds WHERE match_id = {$matchdata['match_id']} AND display = 1 AND market_id IN (10001,17001)";
@@ -106,15 +181,16 @@
                                     if($data) {
                                         if($data['draw'] == 0){
                                             ?>
-                                            <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="1" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
+                                            <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="1" data-marketid="<?=$data['market_id']?>" data-sport="<?=$league['스포츠']?>" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
                                                 <!-- 분류 -->
-                                                <div class="game_name">
+												<span id="l_name_<?=$data['idx']?>" style="display:none"><?=$league['리그정보']?></span>
+                                                <div class="game_name" id="name_<?=$data['idx']?>">
                                                     <span class="Red">승패</span>
                                                     <input type="hidden" id="timechk_<?=$data['idx']?>" value="<?=time()?>">
                                                 </div>
                                                 <!--win-->
                                                 <div id="tw_<?=$data['idx']?>" class="bet_div" onclick="Bett('w', <?=$data['idx']?>)">
-                                                    <span id="h_<?=$data['idx']?>" class="Left"><?=$matchdata['home_name']?></span>
+                                                    <span id="h_<?=$data['idx']?>" class="Left"><?=cut_str($matchdata['home_name'],8,"..")?></span>
                                                     <span class="Right odds"><?=$data['home']?></span>
                                                     <input type="checkbox" name="bett[w_<?=$data['idx']?>]" id="w_<?=$data['idx']?>" class="bet_chk" value="<?=$data['home']?>">
                                                     <input type="checkbox" name="c_divd[<?=$data['idx']?>]" id="cc_<?=$data['idx']?>" value="<?=$data['home']?>|<?=$data['away']?>" style="display:none;">
@@ -128,7 +204,7 @@
                                                 <!--lost-->
                                                 <div id="tl_<?=$data['idx']?>" class="bet_div" onclick="Bett('l', <?=$data['idx']?>);">
                                                     <span class="Left odds"><?=$data['away']?></span>
-                                                    <span id="a_<?=$data['idx']?>" class="Right"><?=$matchdata['away_name']?></span>
+                                                    <span id="a_<?=$data['idx']?>" class="Right"><?=cut_str($matchdata['away_name'],8,"..")?></span>
                                                     <input type="checkbox" name="bett[l_<?=$data['idx']?>]" id="l_<?=$data['idx']?>" class="bet_chk" value="<?=$data['away']?>">
                                                 </div>
 
@@ -148,15 +224,16 @@
                                             <?php
                                         } else {
                                             ?>
-                                            <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="1" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
+                                            <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="1" data-marketid="<?=$data['market_id']?>" data-sport="<?=$league['스포츠']?>" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
                                                 <!-- 분류 -->
-                                                <div class="game_name">
+												<span id="l_name_<?=$data['idx']?>" style="display:none"><?=$league['리그정보']?></span>
+                                                <div class="game_name" id="name_<?=$data['idx']?>">
                                                     <span class="Red">승무패</span>
                                                     <input type="hidden" id="timechk_<?=$data['idx']?>" value="<?=time()?>">
                                                 </div>
                                                 <!--win-->
                                                 <div id="tw_<?=$data['idx']?>" class="bet_div" onclick="Bett('w', <?=$data['idx']?>)">
-                                                    <span id="h_<?=$data['idx']?>" class="Left"><?=$matchdata['home_name']?></span>
+                                                    <span id="h_<?=$data['idx']?>" class="Left"><?=cut_str($matchdata['home_name'],8,"..")?></span>
                                                     <span class="Right odds"><?=$data['home']?></span>
                                                     <input type="checkbox" name="bett[w_<?=$data['idx']?>]" id="w_<?=$data['idx']?>" class="bet_chk" value="<?=$data['home']?>">
                                                     <input type="checkbox" name="c_divd[<?=$data['idx']?>]" id="cc_<?=$data['idx']?>" value="<?=$data['home']?>|<?=$data['draw']?>|<?=$data['away']?>" style="display:none;">
@@ -169,7 +246,7 @@
                                                 <!--lost-->
                                                 <div id="tl_<?=$data['idx']?>" class="bet_div" onclick="Bett('l', <?=$data['idx']?>);">
                                                     <span class="Left odds"><?=$data['away']?></span>
-                                                    <span id="a_<?=$data['idx']?>" class="Right"><?=$matchdata['away_name']?></span>
+                                                    <span id="a_<?=$data['idx']?>" class="Right"><?=cut_str($matchdata['away_name'],8,"..")?></span>
                                                     <input type="checkbox" name="bett[l_<?=$data['idx']?>]" id="l_<?=$data['idx']?>" class="bet_chk" value="<?=$data['away']?>">
                                                 </div>
                                                 <div class="analysis">
@@ -197,14 +274,15 @@
                                         if($data) {
                                             if($data['draw'] == 0){
                                                 ?>
-                                                <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="
+												<span id="l_name_<?=$data['idx']?>" style="display:none"><?=$league['리그정보']?></span>
+                                                <div class="game_div g_item " id="tr_<?=$data['idx']?>" data-marketid="<?=$data['market_id']?>" data-sport="<?=$league['스포츠']?>" data-item="" data-major="" data-kind="
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
                                                     echo 2;
                                                 } if(mb_strpos($data['market_name'],"언더오버",0,"UTF-8") !== false) {
                                                     echo 3;
                                                 } ?>" data-sort="<?=$a?>" data-fi="<?=$matchdata['match_id']?>">
                                                     <!-- 분류 -->
-                                                    <div class="game_name">
+                                                    <div class="game_name" id="name_<?=$data['idx']?>">
 										<span class="
 
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
@@ -214,12 +292,12 @@
                                         } else {
                                             echo "Blue1";
                                         }?>
-										"><?=$data['market_name']?></span>
+										"><?=str_replace("(추가기준점)","",$data['market_name'])?></span>
                                                         <input type="hidden" id="timechk_<?=$data['idx']?>" value="<?=time()?>">
                                                     </div>
                                                     <!--win-->
                                                     <div id="tw_<?=$data['idx']?>" class="bet_div" onclick="Bett('w', <?=$data['idx']?>)">
-                                                        <span id="h_<?=$data['idx']?>" class="Left"><?=$matchdata['home_name']?></span>
+                                                        <span id="h_<?=$data['idx']?>" class="Left"><?=getBetName($data['home_name'])?></span>
                                                         <span class="Right odds"><?=$data['home']?></span>
                                                         <input type="checkbox" name="bett[w_<?=$data['idx']?>]" id="w_<?=$data['idx']?>" class="bet_chk" value="<?=$data['home']?>">
                                                         <input type="checkbox" name="c_divd[<?=$data['idx']?>]" id="cc_<?=$data['idx']?>" value="<?=$data['home']?>|<?=$data['point']?>|<?=$data['away']?>" style="display:none;">
@@ -233,7 +311,7 @@
                                                     <!--lost-->
                                                     <div id="tl_<?=$data['idx']?>" class="bet_div" onclick="Bett('l', <?=$data['idx']?>);">
                                                         <span class="Left odds"><?=$data['away']?></span>
-                                                        <span id="a_<?=$data['idx']?>" class="Right"><?=$matchdata['away_name']?></span>
+                                                        <span id="a_<?=$data['idx']?>" class="Right"><?=getBetName($data['away_name'])?></span>
                                                         <input type="checkbox" name="bett[l_<?=$data['idx']?>]" id="l_<?=$data['idx']?>" class="bet_chk" value="<?=$data['away']?>">
                                                     </div>
                                                 </div>
@@ -242,7 +320,7 @@
                                         }
                                         $a++;
                                     }
-                                    $sql = "SELECT * FROM sport_odds WHERE match_id = '{$matchdata['match_id']}' AND display = 1 AND market_id NOT IN (18005,18014,18013,15052,15054,16024,10036,10011,10012,10037,10052,15006,15005,10010,10013,10050,13002,13007,14002,14003,15002,15003,16002,16003,17002,17003,18002,18003,20002,20003,11001,12001,13001,14001,15001,16001,18001,20001,10001,17001)";
+                                    $sql = "SELECT * FROM sport_odds WHERE match_id = '{$matchdata['match_id']}' AND display = 1 AND market_id NOT IN (14026, 20004,20005,20006,20007,20008,20009,20010,20011,18007,18008,18005,18014,18013,15052,15054,16024,10036,10011,10012,10037,10052,15006,15005,10010,10013,10050,13002,13007,14002,14003,15002,15003,16002,16003,17002,17003,18002,18003,20002,20003,11001,12001,13001,14001,15004,16001,18001,20001,10001,17001)";
 
                                     $res = mysqli_query($dbconn,$sql);
                                     $a = 2;
@@ -251,7 +329,8 @@
                                         if($data) {
                                             if($data['draw'] == 0){
                                                 ?>
-                                                <div class="game_div g_item2  " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="
+												<span id="l_name_<?=$data['idx']?>" style="display:none"><?=$league['리그정보']?></span>
+                                                <div class="game_div g_item2  " id="tr_<?=$data['idx']?>" data-marketid="<?=$data['market_id']?>" data-sport="<?=$league['스포츠']?>" data-item="" data-major="" data-kind="
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
                                                     echo "2";
                                                 }else  if(mb_strpos($data['market_name'],"언더오버",0,"UTF-8") !== false) {
@@ -260,7 +339,7 @@
                                                     echo "4";
                                                 } ?>" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
                                                     <!-- 분류 -->
-                                                    <div class="game_name">
+                                                    <div class="game_name" id="name_<?=$data['idx']?>">
 									<span class="
 
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
@@ -269,12 +348,12 @@
                                         echo "Green1";
                                     }  else {
                                         echo "Blue1";
-                                    }?>"><?=$data['market_name']?></span>
+                                    }?>"><?=str_replace("(추가기준점)","",$data['market_name'])?></span>
                                                         <input type="hidden" id="timechk_<?=$data['idx']?>" value="<?=time()?>">
                                                     </div>
                                                     <!--win-->
                                                     <div id="tw_<?=$data['idx']?>" class="bet_div" onclick="Bett('w', <?=$data['idx']?>)">
-                                                        <span id="h_<?=$data['idx']?>" class="Left"><?=$matchdata['home_name']?></span>
+                                                        <span id="h_<?=$data['idx']?>" class="Left"><?=getBetName($data['home_name'])?></span>
                                                         <span class="Right odds"><?=$data['home']?></span>
                                                         <input type="checkbox" name="bett[w_<?=$data['idx']?>]" id="w_<?=$data['idx']?>" class="bet_chk" value="<?=$data['home']?>">
                                                         <input type="checkbox" name="c_divd[<?=$data['idx']?>]" id="cc_<?=$data['idx']?>" value="<?=$data['home']?>|<?=$data['away']?>" style="display:none;">
@@ -288,13 +367,14 @@
                                                     <!--lost-->
                                                     <div id="tl_<?=$data['idx']?>" class="bet_div" onclick="Bett('l', <?=$data['idx']?>);">
                                                         <span class="Left odds"><?=$data['away']?></span>
-                                                        <span id="a_<?=$data['idx']?>" class="Right"><?=$matchdata['away_name']?></span>
+                                                        <span id="a_<?=$data['idx']?>" class="Right"><?=getBetName($data['away_name'])?></span>
                                                         <input type="checkbox" name="bett[l_<?=$data['idx']?>]" id="l_<?=$data['idx']?>" class="bet_chk" value="<?=$data['away']?>">
                                                     </div>
                                                 </div>
                                                 <?php
-                                            } else {
+                                            } /* else {
                                                 ?>
+												<span id="l_name_<?=$data['idx']?>" style="display:none"><?=$league['리그정보']?></span>
                                                 <div class="game_div g_item2  " id="tr_<?=$data['idx']?>" data-item="" data-major="" data-kind="
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
                                                     echo "2";
@@ -304,7 +384,7 @@
                                                     echo "4";
                                                 } ?>" data-sort="1" data-fi="<?=$matchdata['match_id']?>">
                                                     <!-- 분류 -->
-                                                    <div class="game_name">
+                                                    <div class="game_name" id="name_<?=$data['idx']?>">
 									<span class="
 
 										<?php if(mb_strpos($data['market_name'],"핸디캡",0,"UTF-8") !== false) {
@@ -313,7 +393,7 @@
                                         echo "Green1";
                                     }  else {
                                         echo "Blue1";
-                                    }?>"><?=$data['market_name']?></span>
+                                    }?>"><?=str_replace("(추가기준점)","",$data['market_name'])?></span>
                                                         <input type="hidden" id="timechk_<?=$data['idx']?>" value="<?=time()?>">
                                                     </div>
                                                     <!--win-->
@@ -336,7 +416,7 @@
                                                     </div>
                                                 </div>
                                                 <?
-                                            }
+                                            } */
                                         }
                                     }
                                 }
@@ -380,7 +460,7 @@
 				<div class="amount-info-cotainer">
 					<div class="amount-info-box">
 						<div class="amount-info-row">
-							<span class="label">보유머니</span><span class="balance-text" style="color:#fff">0 원</span>
+							<span class="label">보유머니</span><span class="balance-text" style="color:#fff"><?=number_format($member['mb_money'])?> 원</span>
 						</div>
 						<div class="amount-info-row">
 							<span class="label">최소 배팅금액</span><span style="color:#fff">5,000 원</span>
@@ -425,7 +505,7 @@
 						<button onclick="selChk(100000)">+10만</button>
 						<button onclick="selChk(500000)">+50만</button>
 						<button onclick="selChk(1000000)">+100만</button>
-						<button onclick="maxBet(2000000,10000000);">MAX</button>
+						<button onclick="selChk(10000000)">+1000만</button>
 					</div>
 				</div>
 				<div class="keypad-container">
@@ -462,7 +542,7 @@
 					<div class="keypad-box" onClick="number(0)">
 						0
 					</div>
-					<div class="keypad-box submit">
+					<div class="keypad-box submit" onclick="CheckForm()">
 						완료
 					</div>
 				</div>
@@ -497,18 +577,18 @@ $(document).ready(function(){
 });
 
 //prematch.js에도 사용되는 전역변수
-var max_point = "10000000"; //레벨별 최대베팅 상한가
-var mb_point = "0"; 	
+var max_point = "100000000"; //레벨별 최대베팅 상한가
+var mb_point = "<?=$member['mb_money']?>"; 	
 if(!mb_point) mb_point = 0;
 else mb_point = parseInt(mb_point);	
 var max_rate = 100;
 
-function CheckForm(smt){
+function CheckForm(){
 	var fn = document.frm;
 	var price = parseInt(notComma(fn.price.value));
 	var eprice = parseInt(notComma(fn.eprice.value));
 	var min = parseInt(5000);
-	var max = parseInt(2000000); //레벨별 베팅금액
+	var max = parseInt(10000000); //레벨별 베팅금액
 	var max2 = parseInt(max_point); //레벨별 최대베팅 상한가
 	var totalcnt = document.getElementById("bettcnt").innerHTML;
 	var divd = parseFloat(document.getElementById("divd").value);
@@ -519,9 +599,9 @@ function CheckForm(smt){
 	}else if(price < min){
 		alert('최소 베팅금액은 5,000 원입니다.'); return false;
 	}else if(max < price){
-		alert('최대 베팅금액은 2,000,000 원입니다.'); return false;
+		alert('최대 베팅금액은 10,000,000 원입니다.'); return false;
 	}else if(max2 < eprice){
-		alert('최대 베팅 상한가는 10,000,000 원입니다.\n예상 적중금을 낮추어 주시기 바랍니다.'); return false;
+		alert('최대 베팅 상한가는 100,000,000 원입니다.\n예상 적중금을 낮추어 주시기 바랍니다.'); return false;
 	}else if(eprice < 0){
 		alert('베팅 상한가가 잘못 되었습니다.\n새로고침 후 다시 베팅해주시기 바랍니다.'); return false;			
 	}else if(totalcnt < 1){			
@@ -532,43 +612,13 @@ function CheckForm(smt){
 		alert('최대 베팅가능배당은 100배 미만입니다.'); return false;			
 	}else if(mb_point < price){
 		alert('베팅금액보다 보유머니가 작습니다.\n다시 확인해 주시기 바랍니다.'); return false;
-	}else if(odds_checking() == 'change'){//배당체크				
-		alert('배당이 변경된 경기가 있습니다.\n확인을 누르시면 새로운정보로 업데이트 됩니다.'); return false;
-	}else if(totalcnt == 1){
-		if(!confirm('단폴더 베팅시 5% 배당이 하락됩니다.\n이대로 진행 하시겠습니까?'))
-			return false;
-	}        
+	}       
 
-	var conmsg = "";
-	conmsg = "실시간게임을 제외한 경우 베팅 후 15분이내에 취소가 가능합니다.\n정말 베팅하시겠습니까?";
 	
-	if(confirm(conmsg) == false){
-	
-		 return false;
-	
-	}else{
-		if(fn.DS.value == ""){					
-			$.ajax({//토큰생성								
-				type:'POST',
-				cache : false, 
-				async : false,
-				url: './get_token.php',         
-				dataType:'json',
-				success: function(r){
-					fn.token.value = r.token;
-				},
-				error : function(xhr, status, error) {
-					console.log("토큰 에러발생");
-					console.log("code:"+xhr.status+"\n"+"message:"+xhr.responseText+"\n"+"error:"+error);
-				}
-			});
-			fn.DS.value = 'Bett_prematch';
-			fn.action = '../db_save.php';
+	fn.DS.value = 'Bett_prematch';
+			fn.action = '/call_bet.php';
 			fn.submit();
-			document.getElementById("betbtn").style.display='none';				
-			
-		}		
-	};
+			document.getElementById("betbtn").style.display='none';	
 }
 	
 //차트
@@ -658,8 +708,16 @@ function g_item_sel(item){
 //다중게임
 function multi_game_toggle(fi){
 	$('.g_item2').each(function(){ 		
-		if( $(this).data('fi') == fi ) 
+		if( $(this).data('fi') == fi ) {
+			
+		console.log($(this).css('display'));
+		if($(this).css('display')== "block"){
+			$(this).css('display', 'none');
+		} else {
 			$(this).css('display', 'block');
+
+		}
+		}
 			$('.multi_game_toggle_flus').css('display', 'none');
 	});
 }

@@ -1,6 +1,10 @@
 <?php
 include_once("./common.php");
 include_once("../head.php");
+if(!$member['mb_id']){
+    alert("로그인 후 이용 가능합니다.","/");
+    die();
+}
 if(!$id) $id = "pragmatic_slot";
 ?>
 <link href="/css/can.css" rel="stylesheet">
@@ -24,21 +28,6 @@ if(!$id) $id = "pragmatic_slot";
 				<div class="swiper-slide">
 					  <a class="bannerLink" href="javascript:;">
 						<img src="/img/game/slot/main_banner1.png">						
-					</a> 
-				</div>
-				<div class="swiper-slide">
-					  <a class="bannerLink" href="javascript:;">
-						<img src="/img/game/slot/main_banner2.png">						
-					</a> 
-				</div>
-				<div class="swiper-slide">
-					  <a class="bannerLink" href="javascript:;">
-						<img src="/img/game/slot/main_banner3.png">						
-					</a> 
-				</div>
-				<div class="swiper-slide">
-					  <a class="bannerLink" href="javascript:;">
-						<img src="/img/game/slot/main_banner4.png">						
 					</a> 
 				</div>
 				<div class="swiper-slide">

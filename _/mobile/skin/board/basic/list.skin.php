@@ -9,12 +9,14 @@ if ($is_good) $colspan++;
 if ($is_nogood) $colspan++;
 
 // add_stylesheet('css 구문', 출력순서); 숫자가 작을 수록 먼저 출력됨
-add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0);
+add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css?asdsadsad">', 0);
 ?>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <div class="all-container">
     <div class="main-container-wrap">
         <div class="main-container">
             <div class="main-content">
+                <div class="board-type-box" style="margin-top: 40px;margin-bottom: -55px;"><div class="type-box" style="color:#000">공지사항</div></div>
                 <!-- 게시판 목록 시작 { -->
                 <div id="bo_list" style="width:<?php echo $width; ?>">
 
@@ -42,30 +44,7 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
                         <input type="hidden" name="sw" value="">
 
                         <!-- 게시판 페이지 정보 및 버튼 시작 { -->
-                        <div id="bo_btn_top">
-                            <?php if($member['mb_level'] == 10){ ?>
-                                <ul class="btn_bo_user">
-                                    <?php if ($admin_href) { ?><li><a href="<?php echo $admin_href ?>" class="btn_admin btn" title="관리자"><i class="fa fa-cog fa-spin fa-fw"></i><span class="sound_only">관리자</span></a></li><?php } ?>
-                                    <?php if ($rss_href) { ?><li><a href="<?php echo $rss_href ?>" class="btn_b01 btn" title="RSS"><i class="fa fa-rss" aria-hidden="true"></i><span class="sound_only">RSS</span></a></li><?php } ?>
-                                    <li>
-                                        <button type="button" class="btn_bo_sch btn_b01 btn" title="게시판 검색"><i class="fa fa-search" aria-hidden="true"></i><span class="sound_only">게시판 검색</span></button>
-                                    </li>
-                                    <?php if ($write_href) { ?><li><a href="<?php echo $write_href ?>" class="btn_b01 btn" title="글쓰기"><i class="fa fa-pencil" aria-hidden="true"></i><span class="sound_only">글쓰기</span></a></li><?php } ?>
-                                    <?php if ($is_admin == 'super' || $is_auth) {  ?>
-                                        <li>
-                                            <button type="button" class="btn_more_opt is_list_btn btn_b01 btn" title="게시판 리스트 옵션"><i class="fa fa-ellipsis-v" aria-hidden="true"></i><span class="sound_only">게시판 리스트 옵션</span></button>
-                                            <?php if ($is_checkbox) { ?>
-                                                <ul class="more_opt is_list_btn">
-                                                    <li><button type="submit" name="btn_submit" value="선택삭제" onclick="document.pressed=this.value"><i class="fa fa-trash-o" aria-hidden="true"></i> 선택삭제</button></li>
-                                                    <li><button type="submit" name="btn_submit" value="선택복사" onclick="document.pressed=this.value"><i class="fa fa-files-o" aria-hidden="true"></i> 선택복사</button></li>
-                                                    <li><button type="submit" name="btn_submit" value="선택이동" onclick="document.pressed=this.value"><i class="fa fa-arrows" aria-hidden="true"></i> 선택이동</button></li>
-                                                </ul>
-                                            <?php } ?>
-                                        </li>
-                                    <?php }  ?>
-                                </ul>
-                            <?php } ?>
-                        </div>
+                       
                         <!-- } 게시판 페이지 정보 및 버튼 끝 -->
 
                         <div class="tbl_head01 tbl_wrap">
@@ -90,9 +69,11 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
                                                     <?php
                                                     if (isset($list[$i]['icon_secret'])) echo rtrim($list[$i]['icon_secret']);
                                                     ?>
+                                                    <i class="fa-solid fa-circle-exclamation"></i>
                                                     <?php echo $list[$i]['subject'] ?>
                                                 </a>
                                                 <?php if ($list[$i]['comment_cnt']) { ?><span class="sound_only">댓글</span><span class="cnt_cmt"><?php echo $list[$i]['wr_comment']; ?></span><span class="sound_only">개</span><?php } ?>
+                    <div style="float:right"><i class="fa-solid fa-chevron-right"></i></div>
                                             </div>
                                         </td>
                                     </tr>
@@ -105,17 +86,6 @@ add_stylesheet('<link rel="stylesheet" href="'.$board_skin_url.'/style.css">', 0
                         <?php echo $write_pages; ?>
                         <!-- 페이지 -->
 
-                        <?php if ($list_href || $is_checkbox || $write_href) { ?>
-                            <div class="bo_fx">
-                                <?php if ($list_href || $write_href) { ?>
-                                    <ul class="btn_bo_user">
-                                        <?php if ($admin_href) { ?><li><a href="<?php echo $admin_href ?>" class="btn_admin btn" title="관리자"><i class="fa fa-cog fa-spin fa-fw"></i><span class="sound_only">관리자</span></a></li><?php } ?>
-                                        <?php if ($rss_href) { ?><li><a href="<?php echo $rss_href ?>" class="btn_b01 btn" title="RSS"><i class="fa fa-rss" aria-hidden="true"></i><span class="sound_only">RSS</span></a></li><?php } ?>
-                                        <?php if ($write_href) { ?><li><a href="<?php echo $write_href ?>" class="btn_b01 btn" title="글쓰기"><i class="fa fa-pencil" aria-hidden="true"></i><span class="sound_only">글쓰기</span></a></li><?php } ?>
-                                    </ul>
-                                <?php } ?>
-                            </div>
-                        <?php } ?>
                     </form>
 
                     <!-- 게시판 검색 시작 { -->
